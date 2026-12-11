@@ -1,53 +1,25 @@
 {
- "updated": "2026-12-11 14:24:42",
- "note": "每日榜单原始 JSON；days 为可直接调用目录，cold 为压缩冷存",
+ "updated": "2026-12-11 14:27:36",
+ "alg": "AES-256-GCM",
+ "kdf": "PBKDF2-SHA256",
+ "iter": 200000,
+ "salt": "9f2c1b7a54e0d83c6a91f0b45d7e2a18",
+ "magic": "KPD1",
+ "note": "每日数据打成一个 .enc 包（magic|salt|nonce|ciphertext），密钥由页面端 PBKDF2 派生后解密",
  "raw_base": "https://raw.githubusercontent.com/zzl120111/kpop-daily-data/main/data",
  "cdn_base": "https://cdn.jsdelivr.net/gh/zzl120111/kpop-daily-data@main/data",
  "days": [
   {
    "date": "2026-12-08",
-   "files": [
-    "apple_kr.json",
-    "bugs.json",
-    "flo.json",
-    "genie.json",
-    "melon.json",
-    "spotify_kr.json",
-    "status.json",
-    "vibe.json"
-   ]
+   "bytes": 59277
   },
   {
    "date": "2026-12-09",
-   "files": [
-    "apple_kr.json",
-    "bugs.json",
-    "circle_kr.json",
-    "flo.json",
-    "genie.json",
-    "melon.json",
-    "news.json",
-    "spotify_kr.json",
-    "status.json",
-    "vibe.json"
-   ]
+   "bytes": 136235
   },
   {
    "date": "2026-12-10",
-   "files": [
-    "apple_kr.json",
-    "bugs.json",
-    "circle_global.json",
-    "circle_kr.json",
-    "flo.json",
-    "genie.json",
-    "melon.json",
-    "news.json",
-    "spotify_global.json",
-    "spotify_kr.json",
-    "status.json",
-    "vibe.json"
-   ]
+   "bytes": 140023
   }
  ],
  "cold": []
