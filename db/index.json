@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 14:38:04",
- "latest": "artists-20261211-143804.enc",
+ "updated": "2026-12-11 14:50:06",
+ "latest": "artists-20261211-145006.enc",
  "v": 1,
  "entries": {
   "bio": 93,
@@ -12,7 +12,7 @@
   "membk": 203,
   "mchg": 3
  },
- "alg": "AES-256-GCM",
+ "alg": "AES-256-GCM+gzip",
  "kdf": "PBKDF2-SHA256",
  "iter": 200000,
  "salt": "9f2c1b7a54e0d83c6a91f0b45d7e2a18",
