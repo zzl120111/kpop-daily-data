@@ -1,0 +1,54 @@
+{
+ "updated": "2026-12-11 14:20:44",
+ "note": "每日榜单原始 JSON；days 为可直接调用的日期目录，cold 为已压缩冷存（解压后同构）",
+ "raw_base": "https://raw.githubusercontent.com/zzl120111/kpop-daily-data/main",
+ "cdn_base": "https://cdn.jsdelivr.net/gh/zzl120111/kpop-daily-data@main",
+ "days": [
+  {
+   "date": "2026-12-08",
+   "files": [
+    "apple_kr.json",
+    "bugs.json",
+    "flo.json",
+    "genie.json",
+    "melon.json",
+    "spotify_kr.json",
+    "status.json",
+    "vibe.json"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "files": [
+    "apple_kr.json",
+    "bugs.json",
+    "circle_kr.json",
+    "flo.json",
+    "genie.json",
+    "melon.json",
+    "news.json",
+    "spotify_kr.json",
+    "status.json",
+    "vibe.json"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "files": [
+    "apple_kr.json",
+    "bugs.json",
+    "circle_global.json",
+    "circle_kr.json",
+    "flo.json",
+    "genie.json",
+    "melon.json",
+    "news.json",
+    "spotify_global.json",
+    "spotify_kr.json",
+    "status.json",
+    "vibe.json"
+   ]
+  }
+ ],
+ "cold": []
+}
