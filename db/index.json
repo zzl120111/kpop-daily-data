@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11 19:49:21",
- "latest": "artists-20261211-194921.enc",
- "n": 102,
+ "updated": "2026-12-11 20:10:17",
+ "latest": "artists-20261211-201017.enc",
+ "n": 103,
  "v": 1,
  "entries": {
   "bio": 486,
@@ -11,7 +11,8 @@
   "bk": 84,
   "naver": 365,
   "membk": 203,
-  "mchg": 3
+  "mchg": 3,
+  "songs": 2
  },
  "alg": "AES-256-GCM+gzip",
  "kdf": "PBKDF2-SHA256",
