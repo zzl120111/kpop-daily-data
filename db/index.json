@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11 22:33:37",
- "latest": "artists-20261211-223337.enc",
- "n": 123,
+ "updated": "2026-12-12 02:07:34",
+ "latest": "artists-20261212-020734.enc",
+ "n": 125,
  "v": 1,
  "entries": {
   "bio": 489,
@@ -18,7 +18,7 @@
  "kdf": "PBKDF2-SHA256",
  "iter": 200000,
  "salt": "9f2c1b7a54e0d83c6a91f0b45d7e2a18",
- "raw_base": "https://raw.githubusercontent.com/zzl120111/kpop-daily-data/main/db",
+ "raw_base": "https://raw.githubusercontent.com/zzl120111/kpop-daily-data@main/db",
  "reports": "reports-20261211-205546.enc",
  "reports_updated": "2026-12-11 20:55:46"
 }
