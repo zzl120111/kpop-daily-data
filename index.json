@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 16:29:39",
+ "updated": "2026-12-11 16:43:36",
  "alg": "AES-256-GCM",
  "kdf": "PBKDF2-SHA256",
  "iter": 200000,
@@ -9,6 +9,10 @@
  "raw_base": "https://raw.githubusercontent.com/zzl120111/kpop-daily-data/main/data",
  "cdn_base": "https://cdn.jsdelivr.net/gh/zzl120111/kpop-daily-data@main/data",
  "days": [
+  {
+   "date": "2026-10-10",
+   "bytes": 98
+  },
   {
    "date": "2026-12-08",
    "bytes": 59277
