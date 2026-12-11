@@ -1,0 +1,20 @@
+{
+ "updated": "2026-12-11 14:38:04",
+ "latest": "artists-20261211-143804.enc",
+ "v": 1,
+ "entries": {
+  "bio": 93,
+  "prof": 77,
+  "ex": 86,
+  "memx": 98,
+  "bk": 84,
+  "naver": 365,
+  "membk": 203,
+  "mchg": 3
+ },
+ "alg": "AES-256-GCM",
+ "kdf": "PBKDF2-SHA256",
+ "iter": 200000,
+ "salt": "9f2c1b7a54e0d83c6a91f0b45d7e2a18",
+ "raw_base": "https://raw.githubusercontent.com/zzl120111/kpop-daily-data/main/db"
+}
