@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11 14:20:44",
- "note": "每日榜单原始 JSON；days 为可直接调用的日期目录，cold 为已压缩冷存（解压后同构）",
- "raw_base": "https://raw.githubusercontent.com/zzl120111/kpop-daily-data/main",
- "cdn_base": "https://cdn.jsdelivr.net/gh/zzl120111/kpop-daily-data@main",
+ "updated": "2026-12-11 14:23:21",
+ "note": "每日榜单原始 JSON；days 为可直接调用目录，cold 为压缩冷存",
+ "raw_base": "https://raw.githubusercontent.com/zzl120111/kpop-daily-data/main/data",
+ "cdn_base": "https://cdn.jsdelivr.net/gh/zzl120111/kpop-daily-data@main/data",
  "days": [
   {
    "date": "2026-12-08",
