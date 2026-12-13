@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12 17:49:57",
- "latest": "artists-20261212-174957.enc",
+ "updated": "2026-12-14 05:49:25",
+ "latest": "artists-20261214-054925.enc",
  "n": 1,
- "v": 2,
+ "v": 4,
  "entries": {
   "bio": 489,
   "prof": 510,
@@ -10,7 +10,7 @@
   "memx": 98,
   "bk": 84,
   "naver": 365,
-  "membk": 221,
+  "membk": 220,
   "mchg": 3,
   "songs": 2
  },
