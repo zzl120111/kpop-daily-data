@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15 15:55:48",
- "total": 25,
+ "updated": "2026-12-15 16:47:01",
+ "total": 28,
  "counts": {
   "pending": 0,
   "accepted": 0,
   "resolved": 0,
-  "closed": 24,
+  "closed": 27,
   "rejected": 1,
   "exempt": 0
  },
@@ -284,6 +284,39 @@
    "related_id": "selftest-2312",
    "last_detected_at": "2026-12-15 00:28:46",
    "verified_at": "2026-12-15 00:28:46"
+  },
+  {
+   "report_id": "684d970d-7aa1-4c6e-ae4e-4c6656ad8182",
+   "status": "closed",
+   "dedup_key": "artist|柳智敏（官方翻译刘知珉）|资料缺失",
+   "issue_type": "资料缺失",
+   "title": "柳智敏（官方翻译刘知珉）",
+   "related_type": "artist",
+   "related_id": "柳智敏（官方翻译刘知珉）",
+   "last_detected_at": "2026-12-15 16:39:33",
+   "verified_at": "2026-12-15 16:41:42"
+  },
+  {
+   "report_id": "ad7c8b19-1d25-4cc3-9b53-eb2c744b66e9",
+   "status": "closed",
+   "dedup_key": "artist|用户上报系统不应显示其他人的上报结果|其他",
+   "issue_type": "其他",
+   "title": "用户上报系统不应显示其他人的上报结果",
+   "related_type": "artist",
+   "related_id": "用户上报系统不应显示其他人的上报结果",
+   "last_detected_at": "2026-12-15 16:36:15",
+   "verified_at": "2026-12-15 16:41:42"
+  },
+  {
+   "report_id": "227db68e-757f-499f-a1ee-713ad4ef85af",
+   "status": "closed",
+   "dedup_key": "artist|优化页面刷新，确保不会卡在旧缓存中|其他",
+   "issue_type": "其他",
+   "title": "优化页面刷新，确保不会卡在旧缓存中",
+   "related_type": "artist",
+   "related_id": "优化页面刷新，确保不会卡在旧缓存中",
+   "last_detected_at": "2026-12-15 16:36:15",
+   "verified_at": "2026-12-15 16:41:42"
   }
  ]
 }
