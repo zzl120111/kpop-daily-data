@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15 17:45:16",
- "total": 28,
+ "updated": "2026-12-15 18:28:58",
+ "total": 29,
  "counts": {
   "pending": 0,
   "accepted": 0,
   "resolved": 0,
-  "closed": 27,
+  "closed": 28,
   "rejected": 1,
   "exempt": 0
  },
@@ -317,6 +317,17 @@
    "related_id": "优化页面刷新，确保不会卡在旧缓存中",
    "last_detected_at": "2026-12-15 16:36:15",
    "verified_at": "2026-12-15 16:41:42"
+  },
+  {
+   "report_id": "38056802-7ed5-4205-8b7b-31d6195f0fc3",
+   "status": "closed",
+   "dedup_key": "artist|继续推行universe|其他",
+   "issue_type": "其他",
+   "title": "继续推行 UNIVERSE",
+   "related_type": "artist",
+   "related_id": "继续推行universe",
+   "last_detected_at": "2026-12-15 18:26:04",
+   "verified_at": "2026-12-15 18:26:43"
   }
  ]
 }
