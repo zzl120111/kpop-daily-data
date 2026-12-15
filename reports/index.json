@@ -1,0 +1,289 @@
+{
+ "updated": "2026-12-15 10:32:31",
+ "total": 25,
+ "counts": {
+  "pending": 0,
+  "accepted": 0,
+  "resolved": 0,
+  "closed": 24,
+  "rejected": 1,
+  "exempt": 0
+ },
+ "rows": [
+  {
+   "report_id": "40243df1-1092-454e-8520-dabefb1e7dbf",
+   "status": "closed",
+   "dedup_key": "ui|ymzcwvocanno|其他",
+   "issue_type": "其他",
+   "title": "历史测试条目",
+   "related_type": "ui",
+   "related_id": "ymZCwVOCanNO",
+   "last_detected_at": "2026-12-11 15:03:22",
+   "verified_at": "2026-12-11 15:03:22"
+  },
+  {
+   "report_id": "2e4321d0-acee-4d2f-967a-ede41e0b5941",
+   "status": "closed",
+   "dedup_key": "artist|rmxify6ikmn4h|翻译错误",
+   "issue_type": "翻译错误",
+   "title": "验证通道 · NMIXX",
+   "related_type": "artist",
+   "related_id": "rmxify6ikmn4h",
+   "last_detected_at": "2026-12-11 15:03:22",
+   "verified_at": "2026-12-11 15:03:22"
+  },
+  {
+   "report_id": "809e3ba5-f930-4845-8044-6c41bece489d",
+   "status": "closed",
+   "dedup_key": "artist|rmxigfcskz3rx|资料缺失",
+   "issue_type": "资料缺失",
+   "title": "A2OLITE",
+   "related_type": "artist",
+   "related_id": "rmxigfcskz3rx",
+   "last_detected_at": "2026-12-11 15:03:22",
+   "verified_at": "2026-12-11 15:03:22"
+  },
+  {
+   "report_id": "148c802d-5bbb-4e44-9283-76edaec4241c",
+   "status": "closed",
+   "dedup_key": "artist|rmximv3odr1g8|其他",
+   "issue_type": "其他",
+   "title": "测试增删改查数据库内容（先增加并查询，试修改试查询，后删除，再查询）",
+   "related_type": "artist",
+   "related_id": "rmximv3odr1g8",
+   "last_detected_at": "2026-12-11 15:03:22",
+   "verified_at": "2026-12-11 15:03:22"
+  },
+  {
+   "report_id": "5828f033-5013-4cae-abc3-f7cc9e0a5273",
+   "status": "rejected",
+   "dedup_key": "artist|rmxiz594zwjt3|其他",
+   "issue_type": "其他",
+   "title": "你是谁",
+   "related_type": "artist",
+   "related_id": "rmxiz594zwjt3",
+   "last_detected_at": "2026-12-11 20:46:03",
+   "verified_at": null
+  },
+  {
+   "report_id": "03a5a789-6669-4713-ac7c-cbf00245ffa9",
+   "status": "closed",
+   "dedup_key": "artist|rmxizl7d1wicn|资料缺失",
+   "issue_type": "资料缺失",
+   "title": "TUIDE",
+   "related_type": "artist",
+   "related_id": "rmxizl7d1wicn",
+   "last_detected_at": "2026-12-11 20:55:45",
+   "verified_at": "2026-12-11 20:55:45"
+  },
+  {
+   "report_id": "c614f05f-7efe-49d0-9ab3-2acab279d2d0",
+   "status": "closed",
+   "dedup_key": "artist|rmxizz45dct0k|申请收录",
+   "issue_type": "申请收录",
+   "title": "CLOSE YOUR EYES",
+   "related_type": "artist",
+   "related_id": "rmxizz45dct0k",
+   "last_detected_at": "2026-12-11 21:10:02",
+   "verified_at": "2026-12-11 21:10:02"
+  },
+  {
+   "report_id": "648a8ea1-e3b4-4af1-8184-61981c52835e",
+   "status": "closed",
+   "dedup_key": "artist|rmxj0160az9cc|申请收录",
+   "issue_type": "申请收录",
+   "title": "CLOSE YOUR EYES",
+   "related_type": "artist",
+   "related_id": "rmxj0160az9cc",
+   "last_detected_at": "2026-12-11 21:10:02",
+   "verified_at": "2026-12-11 21:10:02"
+  },
+  {
+   "report_id": "c3c60fe1-b3b6-43f3-8553-081f0a4a091e",
+   "status": "closed",
+   "dedup_key": "artist|rmxj029j8czjv|申请收录",
+   "issue_type": "申请收录",
+   "title": "CLOSE YOUR EYES",
+   "related_type": "artist",
+   "related_id": "rmxj029j8czjv",
+   "last_detected_at": "2026-12-11 21:10:02",
+   "verified_at": "2026-12-11 21:10:02"
+  },
+  {
+   "report_id": "412c516c-0ebd-4a8f-8351-81204ddff472",
+   "status": "closed",
+   "dedup_key": "artist|rmxj02b4je9uz|申请收录",
+   "issue_type": "申请收录",
+   "title": "CLOSE YOUR EYES",
+   "related_type": "artist",
+   "related_id": "rmxj02b4je9uz",
+   "last_detected_at": "2026-12-11 21:10:02",
+   "verified_at": "2026-12-11 21:10:02"
+  },
+  {
+   "report_id": "30ad3636-1a1c-412e-81dc-2bcb7bb1ec8d",
+   "status": "closed",
+   "dedup_key": "artist|rmxj0ec3enav0|资料缺失",
+   "issue_type": "资料缺失",
+   "title": "存在团数据缺失",
+   "related_type": "artist",
+   "related_id": "rmxj0ec3enav0",
+   "last_detected_at": "2026-12-11 21:21:31",
+   "verified_at": "2026-12-11 21:21:31"
+  },
+  {
+   "report_id": "6bc3cf6d-89f0-4fed-9c1a-980eacc0cb4e",
+   "status": "closed",
+   "dedup_key": "artist|rmxj0fzzshiar|申请收录",
+   "issue_type": "申请收录",
+   "title": "Cortis",
+   "related_type": "artist",
+   "related_id": "rmxj0fzzshiar",
+   "last_detected_at": "2026-12-11 21:19:46",
+   "verified_at": "2026-12-11 21:19:46"
+  },
+  {
+   "report_id": "4fcd2d69-f99d-4b70-bd29-2c3fa7537928",
+   "status": "closed",
+   "dedup_key": "ui|t8gaunzsdizd|其他",
+   "issue_type": "其他",
+   "title": "历史测试条目",
+   "related_type": "ui",
+   "related_id": "t8gAUNZsdIZD",
+   "last_detected_at": "2026-12-12 01:04:00",
+   "verified_at": "2026-12-12 01:04:00"
+  },
+  {
+   "report_id": "1da4afc6-6195-4d79-af91-84d7120bc69e",
+   "status": "closed",
+   "dedup_key": "ui|1dbfwqgza8j1|其他",
+   "issue_type": "其他",
+   "title": "历史测试条目",
+   "related_type": "ui",
+   "related_id": "1DbfWqGZa8J1",
+   "last_detected_at": "2026-12-12 01:04:00",
+   "verified_at": "2026-12-12 01:04:00"
+  },
+  {
+   "report_id": "5b741957-9deb-4929-b559-8f67bd240574",
+   "status": "closed",
+   "dedup_key": "ui|zlbpx2hop8wi|其他",
+   "issue_type": "其他",
+   "title": "历史测试条目",
+   "related_type": "ui",
+   "related_id": "Zlbpx2HoP8wi",
+   "last_detected_at": "2026-12-12 01:04:00",
+   "verified_at": "2026-12-12 01:04:00"
+  },
+  {
+   "report_id": "89b91fb4-cd66-4fab-a830-b40032940c50",
+   "status": "closed",
+   "dedup_key": "ui|bn4clvtvszmq|其他",
+   "issue_type": "其他",
+   "title": "历史测试条目",
+   "related_type": "ui",
+   "related_id": "bn4clvTVsZmq",
+   "last_detected_at": "2026-12-12 01:04:00",
+   "verified_at": "2026-12-12 01:04:00"
+  },
+  {
+   "report_id": "27199e3b-aa7f-4108-9d37-5dfa07ed2c62",
+   "status": "closed",
+   "dedup_key": "ui|rmxj8b8pxbpo1|其他",
+   "issue_type": "其他",
+   "title": "历史测试条目",
+   "related_type": "ui",
+   "related_id": "rmxj8b8pxbpo1",
+   "last_detected_at": "2026-12-12 01:04:00",
+   "verified_at": "2026-12-12 01:04:00"
+  },
+  {
+   "report_id": "b8f1e165-d47e-4b8b-9442-26cd554a7cfd",
+   "status": "closed",
+   "dedup_key": "ui|rmxj8c28fvefe|其他",
+   "issue_type": "其他",
+   "title": "历史测试条目",
+   "related_type": "ui",
+   "related_id": "rmxj8c28fvefe",
+   "last_detected_at": "2026-12-12 01:04:00",
+   "verified_at": "2026-12-12 01:04:00"
+  },
+  {
+   "report_id": "7d70d803-de01-4634-84df-628ba5512cb0",
+   "status": "closed",
+   "dedup_key": "ui|rmxj8chon28vp|其他",
+   "issue_type": "其他",
+   "title": "历史测试条目",
+   "related_type": "ui",
+   "related_id": "rmxj8chon28vp",
+   "last_detected_at": "2026-12-12 01:04:00",
+   "verified_at": "2026-12-12 01:04:00"
+  },
+  {
+   "report_id": "d550c446-1476-45a6-a8e7-f7da40a66aa5",
+   "status": "closed",
+   "dedup_key": "ui|i2tluw0cxj34|其他",
+   "issue_type": "其他",
+   "title": "历史测试条目",
+   "related_type": "ui",
+   "related_id": "i2tLuW0cxJ34",
+   "last_detected_at": "2026-12-12 01:07:00",
+   "verified_at": "2026-12-12 01:07:00"
+  },
+  {
+   "report_id": "50452f62-7811-4351-8231-905a8559e48a",
+   "status": "closed",
+   "dedup_key": "ui|rmxj8j92ka1xb|其他",
+   "issue_type": "其他",
+   "title": "历史测试条目",
+   "related_type": "ui",
+   "related_id": "rmxj8j92ka1xb",
+   "last_detected_at": "2026-12-12 01:07:00",
+   "verified_at": "2026-12-12 01:07:00"
+  },
+  {
+   "report_id": "c7ef70ff-994f-40fd-a790-7ff3887540d3",
+   "status": "closed",
+   "dedup_key": "ui|rmxjbcoictiy9|其他",
+   "issue_type": "其他",
+   "title": "历史测试条目",
+   "related_type": "ui",
+   "related_id": "rmxjbcoictiy9",
+   "last_detected_at": "2026-12-12 03:30:51",
+   "verified_at": "2026-12-12 03:30:51"
+  },
+  {
+   "report_id": "96855e34-ad88-49dd-a2f5-8a907b3e233d",
+   "status": "closed",
+   "dedup_key": "ui|rmxjbee0mjv1s|其他",
+   "issue_type": "其他",
+   "title": "历史测试条目",
+   "related_type": "ui",
+   "related_id": "rmxjbee0mjv1s",
+   "last_detected_at": "2026-12-12 03:30:51",
+   "verified_at": "2026-12-12 03:30:51"
+  },
+  {
+   "report_id": "bf86732b-96da-4c02-a0f8-fb1a66776fbc",
+   "status": "closed",
+   "dedup_key": "ui|rmxkeal8fuevh|其他",
+   "issue_type": "其他",
+   "title": "历史测试条目",
+   "related_type": "ui",
+   "related_id": "rmxkeal8fuevh",
+   "last_detected_at": "2026-12-12 21:39:50",
+   "verified_at": "2026-12-12 21:39:50"
+  },
+  {
+   "report_id": "62c02714-32e1-4366-aab5-8a2030d6e3f0",
+   "status": "closed",
+   "dedup_key": "artist|selftest-2312|通道自检",
+   "issue_type": "通道自检",
+   "title": "上报通道",
+   "related_type": "artist",
+   "related_id": "selftest-2312",
+   "last_detected_at": "2026-12-15 00:28:46",
+   "verified_at": "2026-12-15 00:28:46"
+  }
+ ]
+}
