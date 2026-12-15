@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16 00:21:50",
- "total": 29,
+ "updated": "2026-12-16 00:54:56",
+ "total": 30,
  "counts": {
-  "pending": 0,
+  "pending": 1,
   "accepted": 0,
   "resolved": 0,
   "closed": 28,
@@ -328,6 +328,17 @@
    "related_id": "继续推行universe",
    "last_detected_at": "2026-12-15 18:26:04",
    "verified_at": "2026-12-15 18:26:43"
+  },
+  {
+   "report_id": "e1d17f7f-df80-4a4d-8875-70971f3f6938",
+   "status": "pending",
+   "dedup_key": "artist|导航条|其他",
+   "issue_type": "其他",
+   "title": "导航条",
+   "related_type": "artist",
+   "related_id": "导航条",
+   "last_detected_at": "2026-12-16 00:54:56",
+   "verified_at": null
   }
  ]
 }
