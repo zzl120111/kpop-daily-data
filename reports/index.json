@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16 00:54:56",
- "total": 30,
+ "updated": "2026-12-16 01:31:09",
+ "total": 32,
  "counts": {
-  "pending": 1,
+  "pending": 3,
   "accepted": 0,
   "resolved": 0,
   "closed": 28,
@@ -337,7 +337,29 @@
    "title": "导航条",
    "related_type": "artist",
    "related_id": "导航条",
-   "last_detected_at": "2026-12-16 00:54:56",
+   "last_detected_at": "2026-12-16 01:31:09",
+   "verified_at": null
+  },
+  {
+   "report_id": "83a218b9-b753-4de6-9a4c-9ec8c13932d6",
+   "status": "pending",
+   "dedup_key": "artist|字体|其他",
+   "issue_type": "其他",
+   "title": "字体",
+   "related_type": "artist",
+   "related_id": "字体",
+   "last_detected_at": "2026-12-16 01:31:09",
+   "verified_at": null
+  },
+  {
+   "report_id": "ef26a645-31c8-4c86-9fa6-de3ebfdafe39",
+   "status": "pending",
+   "dedup_key": "artist|出现不正常跳转，非这个团体却跳转到该团体。2、存在相同团体被区分成多个独立团体|其他",
+   "issue_type": "其他",
+   "title": "出现不正常跳转，非这个团体却跳转到该团体。2、存在相同团体被区分成多个独立团体",
+   "related_type": "artist",
+   "related_id": "出现不正常跳转，非这个团体却跳转到该团体。2、存在相同团体被区分成多个独立团体",
+   "last_detected_at": "2026-12-16 01:31:09",
    "verified_at": null
   }
  ]
