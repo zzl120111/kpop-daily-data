@@ -193,7 +193,7 @@ db["entity_registry"]={"version":1,"id_policy":"one-to-one exact normalized alia
  for bk_key,pk in bk_to_prof.items()]}
 idx["generation_policy"]={"version":"k-pulse-date-rule-1","basis":"official_group_debut_date","fifth_start":"2018-01-01","fifth_end":"2022-12-31","sixth_start":"2023-01-01","pre_fifth":"五代以前","missing":"待核实"}
 idx["generation_policy_note"]="Generation is assigned only to group entities using the official group debut date. Song release dates and media-generation labels are not used. Multi-group umbrella projects are not classified as a group."
-idx["data_quality"]={"checked_at":datetime.now(timezone.utc).isoformat(),"generation_counts":counts,"missing_group_debut_dates":missing_group_dates,"cross_table_fields_synced":synced_fields,"cross_table_conflicts":cross_table_conflicts,"duplicate_alias_collision_count":len(collisions),"duplicate_alias_collisions":collisions,"auto_merge_performed":True,"merged_duplicate_groups":merged_duplicates,"merge_field_conflicts":merge_conflicts,"note":"Exact shared aliases synchronize non-conflicting profile fields; ambiguous/conflicting values remain flagged. Confirmed duplicate aliases are merged with original aliases retained."}
+idx["data_quality"]={"checked_at":datetime.now(timezone.utc).isoformat(),"generation_counts":counts,"missing_group_debut_dates":missing_group_dates,"cross_table_fields_synced":synced_fields,"cross_table_conflicts":cross_table_conflicts,"duplicate_alias_collision_count":len(collisions),"duplicate_alias_collisions":collisions,"auto_merge_performed":False,"merged_duplicate_groups":merged_duplicates,"merge_field_conflicts":merge_conflicts,"note":"Alias collisions are audit-only. No source rows are automatically merged or deleted; only strict one-to-one cross-table alias links receive a shared entity ID."}
 idx["updated"]=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
 new_name="artists-"+datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")+".enc"
 payload=gzip.compress(json.dumps(db,ensure_ascii=False,separators=(",",":")).encode("utf-8"),mtime=0)
@@ -204,7 +204,7 @@ new_pack=b"KPD2"+os.urandom(16)+nonce+cipher
 idx["latest"]=new_name
 idx["n"]=int(idx.get("n",0))+1
 idx["alg"]="AES-256-GCM+gzip"
-idx["entries"]={k:len(v) for k,v in db.items() if isinstance(v,(dict,list))}
+idx["entries"]={k:(len(v.get("records",[])) if k=="entity_registry" and isinstance(v,dict) else len(v)) for k,v in db.items() if isinstance(v,(dict,list))}
 idx_path.write_text(json.dumps(idx,ensure_ascii=False,indent=2)+"\n","utf-8")
 print("REPAIRED_PACK",new_name,"bytes",len(new_pack))
 print("GENERATION_COUNTS",json.dumps(counts,ensure_ascii=False))
