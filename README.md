@@ -25,3 +25,12 @@ KPD1/KPD2 readers and old manifest fields remain during migration. New policy me
 - Run `python tools/observation_pipeline.py input.json --dry-run` before ingestion. Unit tests run in `data-quality.yml`.
 
 - `schemas/news-article.schema.json`, `schemas/social-account.schema.json`, `schemas/social-content.schema.json`: news verification and public social-account/post/comment snapshots. Collection must respect platform terms and public visibility.
+
+
+## Official API collection
+- Daily GitHub Actions workflow: `.github/workflows/collect-official-data.yml` (02:17 UTC).
+- Apple Music chart ranks require `APPLE_MUSIC_DEVELOPER_TOKEN`.
+- YouTube views/likes/comments require `YOUTUBE_API_KEY` and curated official video mappings in `catalog/youtube-videos.json`.
+- Spotify track popularity requires `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET`; popularity is a 0–100 index, never represented as streams.
+- Populate `catalog/tracks.json` with canonical `entity_id`, ISRC, and platform IDs. The encrypted artist/song package is not automatically decrypted by the collector.
+- Missing credentials or missing mappings produce an explicit no-data message; no synthetic values are written. Add the secrets under Settings → Secrets and variables → Actions. Use platform developer dashboards to issue credentials; do not commit tokens.
