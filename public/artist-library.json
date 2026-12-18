@@ -19,7 +19,8 @@
     "alias": 17,
     "generation_rules": 7,
     "generation_policy": 8,
-    "audit": 20
+    "audit": 23,
+    "group_overrides": 2
   },
   "shards": {
     "bio": "public/artist-library/bio.json",
@@ -35,7 +36,8 @@
     "alias": "public/artist-library/alias.json",
     "generation_rules": "public/artist-library/generation_rules.json",
     "generation_policy": "public/artist-library/generation_policy.json",
-    "audit": "public/artist-library/audit.json"
+    "audit": "public/artist-library/audit.json",
+    "group_overrides": "public/artist-library/group_overrides.json"
   },
   "generation_policy": {
     "basis": "official_group_debut_date",
