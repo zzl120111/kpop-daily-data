@@ -16,18 +16,25 @@ concurrency:
 jobs:
   import:
     runs-on: ubuntu-latest
+    env:
+      ARCHIVE_READ_TOKEN: ${{ secrets.ARCHIVE_READ_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
           repository: zzl120111/kpop-daily-data
           ref: main
           path: data
-      - name: Clone public archive repository without a cross-repository token
-        run: git clone --depth=1 --branch main https://github.com/zzl120111/kpop-daily-archive-001.git archive
+      - name: Clone archive repository using a read-only token
+        if: ${{ env.ARCHIVE_READ_TOKEN != '' }}
+        run: git clone --depth=1 --branch main https://x-access-token:${ARCHIVE_READ_TOKEN}@github.com/zzl120111/kpop-daily-archive-001.git archive
+      - name: Skip until archive access is configured
+        if: ${{ env.ARCHIVE_READ_TOKEN == '' }}
+        run: echo "Set the free ARCHIVE_READ_TOKEN Actions secret with read-only access to kpop-daily-archive-001 to enable scheduled imports."
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Normalize archived raw data
+        if: ${{ env.ARCHIVE_READ_TOKEN != '' }}
         working-directory: data
         run: |
           python tools/collectors/import_archive_json.py --archive-root ../archive --output _archive_observations.json
@@ -38,6 +45,7 @@ jobs:
             echo "Archive already imported; no duplicate observations."
           fi
       - name: Commit archive imports
+        if: ${{ env.ARCHIVE_READ_TOKEN != '' }}
         working-directory: data
         run: |
           rm -f _archive_observations.json
