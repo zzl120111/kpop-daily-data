@@ -66,5 +66,6 @@ for label,table in [("bk",bk),("prof",prof)]:
     for k,v in groups:
         if v.get("deb") and (not re.match(r"^\d{4}([-/]\d{1,2})?([-/]\d{1,2})?$",str(v["deb"]).strip())):
             print("ODD_DEBUT",label,k,repr(v["deb"]))
+print("QUALITY_INDEX",json.dumps(INDEX.get("data_quality",{}),ensure_ascii=False)[:5000])
 print("SAMPLE_BK",json.dumps(list(bk.items())[:5],ensure_ascii=False)[:5000])
 print("SAMPLE_PROF",json.dumps(list(prof.items())[:5],ensure_ascii=False)[:5000])
