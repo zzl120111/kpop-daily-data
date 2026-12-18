@@ -65,8 +65,9 @@ jobs:
             echo "No observations collected. No synthetic data written."
           fi
       - name: Publish dated UNIVERSE snapshot from observed ranks
-        if: github.event_name != 'schedule' || github.event.schedule == '0 15 * * *'
-        run: python -m tools.publish_daily_snapshot | tee -a "$GITHUB_STEP_SUMMARY"
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 15 * * *'
+        shell: bash
+        run: python -m tools.publish_daily_snapshot --date "$(date -u +%F)" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Commit collected observations
         run: |
           rm -f _collector_output.json _collector_input.json
