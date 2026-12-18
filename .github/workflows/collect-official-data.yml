@@ -6,9 +6,17 @@ on:
       - "catalog/**"
       - "tools/collectors/**"
       - "tools/observation_pipeline.py"
+      - "tools/publish_daily_snapshot.py"
       - ".github/workflows/collect-official-data.yml"
   schedule:
     - cron: "17 2 * * *"
+    # 23:00 Singapore time. Public chart sources may publish later.
+    - cron: "0 15 * * *"
+  pull_request:
+    paths:
+      - "tools/publish_daily_snapshot.py"
+      - "tests/test_daily_snapshot.py"
+      - ".github/workflows/collect-official-data.yml"
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,7 +24,19 @@ concurrency:
   group: kpop-official-collector
   cancel-in-progress: false
 jobs:
+  validate-daily:
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -p test_daily_snapshot.py
   collect:
+    if: github.event_name != 'pull_request'
+    needs: validate-daily
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -44,6 +64,10 @@ jobs:
           else
             echo "No observations collected. No synthetic data written."
           fi
+      - name: Publish dated UNIVERSE snapshot from observed ranks
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 15 * * *'
+        shell: bash
+        run: python -m tools.publish_daily_snapshot --date "$(date -u +%F)" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Commit collected observations
         run: |
           rm -f _collector_output.json _collector_input.json
