@@ -73,7 +73,7 @@ def is_group(record):
         return False
     if re.search(r"多团体|厂牌|label", kind):
         return False
-    return bool(re.search(r"男团|女团|混声|乐队|组合|团体|group|band|duo", kind))
+    return bool(re.search(r"男团|女团|混声|乐队|组合|团体|二人组|group|band|duo", kind))
 
 
 def generation(record):
@@ -135,9 +135,14 @@ for key, record in (PUBLIC.get("bk", {}) or {}).items():
             "gen_scope": next(iter(scopes)),
         }))
     else:
-        record.update({"gen_scope": "unverified", "gen": "不适用",
-                       "generation_label": "不适用",
-                       "generation_status": "not_applicable"})
+        if is_group(record):
+            record.update({"gen_scope": "unverified", "gen": "待核实",
+                           "generation_label": "待核实",
+                           "generation_status": "unverified"})
+        else:
+            record.update({"gen_scope": "not_applicable", "gen": "不适用",
+                           "generation_label": "不适用",
+                           "generation_status": "not_applicable"})
 
 POLICY = {
     "basis": "official_group_debut_date",
@@ -169,9 +174,25 @@ PUBLIC["generation_rules"] = {
 # Keep the existing audit trail, but make its policy reference current.
 AUDIT = PUBLIC.get("audit", {})
 if isinstance(AUDIT, dict):
+    KPOP_PROFILES = [r for r in PROFILES.values() if isinstance(r, dict) and r.get("gen_scope") == "kpop_group"]
+    GENERATION_LABELS = ("一代", "二代", "三代", "四代", "五代")
     AUDIT["updated"] = datetime.now(timezone.utc).date().isoformat()
     AUDIT["generation_rule"] = "kpop-generation-fan-consensus-v1"
     AUDIT["generation_policy_source"] = "schemas/generation-policy.json"
+    AUDIT["group_profiles"] = len(KPOP_PROFILES)
+    AUDIT["generation_reclassified"] = len(KPOP_PROFILES)
+    AUDIT["generation_counts"] = {
+        label: sum(1 for r in KPOP_PROFILES if r.get("gen") == label)
+        for label in GENERATION_LABELS
+    }
+    AUDIT["generation_counts"]["待核实"] = sum(1 for r in KPOP_PROFILES if r.get("gen") == "待核实")
+    AUDIT["group_dates_classified"] = sum(AUDIT["generation_counts"][label] for label in GENERATION_LABELS)
+    AUDIT["group_date_pending"] = [
+        str(r.get("zh") or r.get("name") or key)
+        for key, r in PROFILES.items()
+        if isinstance(r, dict) and r.get("gen_scope") == "kpop_group" and r.get("gen") == "待核实"
+    ]
+    AUDIT["non_kpop_excluded"] = sum(1 for r in PROFILES.values() if isinstance(r, dict) and r.get("gen_scope") == "non_kpop")
     AUDIT["note"] = POLICY["note"]
     PUBLIC["audit"] = AUDIT
 
