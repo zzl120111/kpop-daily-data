@@ -43,8 +43,7 @@
         "listeners",
         "chart_score",
         "engagement_rate",
-        "other",
-        "popularity"
+        "other"
       ]
     },
     "value": {
@@ -117,6 +116,13 @@
         "string",
         "null"
       ]
+    },
+    "entity_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Display label from the source snapshot; not a canonical entity mapping."
     }
   },
   "additionalProperties": false
