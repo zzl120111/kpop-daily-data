@@ -17,3 +17,9 @@ Missing values remain missing. Conflicting source fields are preserved and audit
 
 ## Compatibility
 KPD1/KPD2 readers and old manifest fields remain during migration. New policy metadata is added alongside legacy fields; old encrypted packages are retained for rollback and historical recovery.
+
+## Normalized observations
+- `registries/platforms.json` and `registries/sources.json` are the source/platform registries.
+- `observations/index.json` lists immutable date/platform partitions.
+- `tools/observation_pipeline.py` validates normalized JSON/JSONL, rejects duplicate IDs and updates the partition manifest.
+- Run `python tools/observation_pipeline.py input.json --dry-run` before ingestion. Unit tests run in `data-quality.yml`.
