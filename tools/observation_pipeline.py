@@ -45,7 +45,7 @@ def validate(records):
         if not re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,63}",str(r.get("platform_id",""))): errors.append(f"{label}: unsafe platform_id")
     return errors
 
-def ingest(input_path, output_root, dry_run=False):
+def ingest(input_path, output_root, dry_run=False, skip_existing=False):
     records=read_records(Path(input_path))
     errors=validate(records)
     if errors: raise ValueError("\n".join(errors))
@@ -59,7 +59,10 @@ def ingest(input_path, output_root, dry_run=False):
             for line in path.read_text("utf-8").splitlines():
                 if line.strip(): existing.add(json.loads(line).get("observation_id"))
         overlap=existing.intersection(x["observation_id"] for x in items)
-        if overlap: raise ValueError(f"Existing observation IDs; refusing silent overwrite: {sorted(overlap)[:10]}")
+        if overlap and not skip_existing: raise ValueError(f"Existing observation IDs; refusing silent overwrite: {sorted(overlap)[:10]}")
+        if skip_existing:
+            buckets[path]=[x for x in items if x["observation_id"] not in existing]
+    buckets={path:items for path,items in buckets.items() if items}
     if not dry_run:
         for path,items in buckets.items():
             path.parent.mkdir(parents=True,exist_ok=True)
