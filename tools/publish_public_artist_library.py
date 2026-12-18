@@ -39,6 +39,29 @@ SOURCE = json.loads(PLAIN)
 if not isinstance(SOURCE, dict):
     raise SystemExit("Decrypted database is not an object")
 
+# Never replace a newer public snapshot with an older encrypted package.
+CURRENT_MANIFEST = ROOT / "public/artist-library.json"
+if CURRENT_MANIFEST.is_file():
+    try:
+        CURRENT = json.loads(CURRENT_MANIFEST.read_text("utf-8"))
+        current_version = int(CURRENT.get("source_version") or 0)
+        source_version = int(SOURCE.get("v") or 0)
+        current_updated = str(CURRENT.get("source_updated") or "")
+        source_updated = str(SOURCE.get("updated") or "")
+        if current_version > source_version or (
+            current_version == source_version and current_updated and source_updated
+            and current_updated > source_updated
+        ):
+            print("PUBLIC_ARTIST_LIBRARY_SKIPPED_OLDER_SOURCE", json.dumps({
+                "current_version": current_version,
+                "source_version": source_version,
+                "current_updated": current_updated,
+                "source_updated": source_updated,
+            }, ensure_ascii=False))
+            raise SystemExit(0)
+    except (ValueError, json.JSONDecodeError):
+        pass
+
 BLOCKED = re.compile(
     r"(?:^|[_-])(?:password|passwd|secret|token|api[_-]?key|private[_-]?key|"
     r"email|e.?mail|phone|mobile|address|home[_-]?address|personal[_-]?contact|"
