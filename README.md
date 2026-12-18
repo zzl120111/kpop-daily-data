@@ -23,3 +23,5 @@ KPD1/KPD2 readers and old manifest fields remain during migration. New policy me
 - `observations/index.json` lists immutable date/platform partitions.
 - `tools/observation_pipeline.py` validates normalized JSON/JSONL, rejects duplicate IDs and updates the partition manifest.
 - Run `python tools/observation_pipeline.py input.json --dry-run` before ingestion. Unit tests run in `data-quality.yml`.
+
+- `schemas/news-article.schema.json`, `schemas/social-account.schema.json`, `schemas/social-content.schema.json`: news verification and public social-account/post/comment snapshots. Collection must respect platform terms and public visibility.
