@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18 07:52:34 UTC",
-  "latest": "artists-20261218-075234.enc",
-  "n": 6,
+  "updated": "2026-12-18 07:53:41 UTC",
+  "latest": "artists-20261218-075341.enc",
+  "n": 7,
   "v": 6,
   "entries": {
     "bio": 489,
@@ -15,7 +15,7 @@
     "songs": 2,
     "ambig": 1,
     "alias": 17,
-    "entity_registry": 4
+    "entity_registry": 590
   },
   "alg": "AES-256-GCM+gzip",
   "kdf": "PBKDF2-SHA256",
@@ -46,7 +46,7 @@
   },
   "generation_policy_note": "Generation is assigned only to group entities using the official group debut date. Song release dates and media-generation labels are not used. Multi-group umbrella projects are not classified as a group.",
   "data_quality": {
-    "checked_at": "2026-12-18T07:52:34.857497+00:00",
+    "checked_at": "2026-12-18T07:53:41.732680+00:00",
     "generation_counts": {
       "bk": {
         "groups": 38,
@@ -584,9 +584,9 @@
     ],
     "duplicate_alias_collision_count": 0,
     "duplicate_alias_collisions": [],
-    "auto_merge_performed": true,
+    "auto_merge_performed": false,
     "merged_duplicate_groups": [],
     "merge_field_conflicts": [],
-    "note": "Exact shared aliases synchronize non-conflicting profile fields; ambiguous/conflicting values remain flagged. Confirmed duplicate aliases are merged with original aliases retained."
+    "note": "Alias collisions are audit-only. No source rows are automatically merged or deleted; only strict one-to-one cross-table alias links receive a shared entity ID."
   }
 }
