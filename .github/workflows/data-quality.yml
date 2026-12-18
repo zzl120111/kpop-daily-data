@@ -46,6 +46,6 @@ jobs:
           python -m json.tool registries/platforms.json >/dev/null
           python -m json.tool registries/sources.json >/dev/null
       - name: Compile data tools
-        run: python -m py_compile tools/migrate_generation.py tools/observation_pipeline.py tools/collectors/official_api_collector.py
+        run: python -m py_compile tools/migrate_generation.py tools/observation_pipeline.py tools/collectors/official_api_collector.py tools/collectors/import_legacy_history.py
       - name: Run observation pipeline tests
         run: python -m unittest discover -s tests -v
