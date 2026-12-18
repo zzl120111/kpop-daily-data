@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18 07:51:01 UTC",
-  "latest": "artists-20261218-075101.enc",
-  "n": 5,
+  "updated": "2026-12-18 07:52:34 UTC",
+  "latest": "artists-20261218-075234.enc",
+  "n": 6,
   "v": 6,
   "entries": {
     "bio": 489,
@@ -14,7 +14,8 @@
     "mchg": 3,
     "songs": 2,
     "ambig": 1,
-    "alias": 17
+    "alias": 17,
+    "entity_registry": 4
   },
   "alg": "AES-256-GCM+gzip",
   "kdf": "PBKDF2-SHA256",
@@ -45,7 +46,7 @@
   },
   "generation_policy_note": "Generation is assigned only to group entities using the official group debut date. Song release dates and media-generation labels are not used. Multi-group umbrella projects are not classified as a group.",
   "data_quality": {
-    "checked_at": "2026-12-18T07:51:01.379368+00:00",
+    "checked_at": "2026-12-18T07:52:34.857497+00:00",
     "generation_counts": {
       "bk": {
         "groups": 38,
@@ -79,7 +80,7 @@
         "씨야"
       ]
     },
-    "cross_table_fields_synced": 121,
+    "cross_table_fields_synced": 0,
     "cross_table_conflicts": [
       {
         "bk": "IVE(아이브)",
