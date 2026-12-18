@@ -54,10 +54,61 @@ for table_name in ("bk","prof"):
         elif gen=="五代以前":c["pre_fifth"]+=1
         else:c["missing_date"]+=1
 
-# Record likely duplicate aliases without destructive merging: multilingual aliases can be ambiguous.
+# Merge only unambiguous same-person duplicate records that share an explicit alias.
+# Keep all source aliases and non-conflicting fields; preserve conflicting values in audit metadata.
+def merge_duplicate_bk(table):
+    alias_to_keys=defaultdict(set)
+    for key_name,rec in table.items():
+        if not isinstance(rec,dict): continue
+        vals=[key_name,rec.get("zh"),rec.get("en")]
+        vals += rec.get("keys") if isinstance(rec.get("keys"),list) else []
+        for value in vals:
+            k=norm(value)
+            if k: alias_to_keys[k].add(key_name)
+    parent={k:k for k in table}
+    def find(x):
+        while parent[x]!=x:
+            parent[x]=parent[parent[x]];x=parent[x]
+        return x
+    def union(x,y):
+        rx,ry=find(x),find(y)
+        if rx!=ry: parent[ry]=rx
+    collisions=[(alias,sorted(keys)) for alias,keys in alias_to_keys.items() if len(keys)>1]
+    for alias,keys in collisions:
+        for other in keys[1:]: union(keys[0],other)
+    components=defaultdict(list)
+    for key_name in table: components[find(key_name)].append(key_name)
+    merged=[];conflicts=[]
+    for keys in components.values():
+        if len(keys)<2: continue
+        records=[(k,table[k]) for k in keys]
+        canonical=max(keys,key=lambda k:(bool(re.search(r"[A-Za-z]",k)),sum(bool(v) for v in table[k].values()),len(k)))
+        ordered=sorted(records,key=lambda kv:sum(bool(v) for v in kv[1].values()),reverse=True)
+        result=dict(ordered[0][1]); all_aliases=[]
+        for old_key,rec in records:
+            all_aliases.append(old_key)
+            if isinstance(rec.get("keys"),list): all_aliases.extend(rec["keys"])
+            for f in ("zh","en","aka"):
+                if rec.get(f): all_aliases.append(rec[f])
+            for field,value in rec.items():
+                if field in ("keys","aka"): continue
+                if result.get(field) in (None,"",[],{}): result[field]=value
+                elif value not in (None,"",[],{}) and result.get(field)!=value:
+                    conflicts.append({"canonical":canonical,"field":field,"kept":str(result.get(field))[:120],"alternate":str(value)[:120],"source":old_key})
+        result["keys"]=list(dict.fromkeys(x for x in all_aliases if x))
+        aka_values=[]
+        for _,rec in records:
+            if rec.get("aka"): aka_values.extend(re.split(r"[/、,，;；]+",str(rec["aka"])))
+        aka_values=list(dict.fromkeys(x.strip() for x in aka_values if x.strip()))
+        if aka_values: result["aka"]=" / ".join(aka_values)
+        table[canonical]=result
+        for old_key in keys:
+            if old_key!=canonical: table.pop(old_key,None)
+        merged.append({"canonical":canonical,"merged_keys":sorted(keys)})
+    return merged,conflicts
+merged_duplicates,merge_conflicts=merge_duplicate_bk(db.get("bk") or {})
 aliases=defaultdict(set)
-bk=db.get("bk") or {}
-for key_name,rec in bk.items():
+for key_name,rec in (db.get("bk") or {}).items():
     if not isinstance(rec,dict): continue
     vals=[key_name,rec.get("zh"),rec.get("en")]
     vals += rec.get("keys") if isinstance(rec.get("keys"),list) else []
@@ -67,7 +118,7 @@ for key_name,rec in bk.items():
 collisions=[{"alias":k,"records":sorted(v)} for k,v in aliases.items() if len(v)>1]
 idx["generation_policy"]={"version":"k-pulse-date-rule-1","basis":"official_group_debut_date","fifth_start":"2018-01-01","fifth_end":"2022-12-31","sixth_start":"2023-01-01","pre_fifth":"五代以前","missing":"待核实"}
 idx["generation_policy_note"]="Generation is assigned only to group entities using the official group debut date. Song release dates and media-generation labels are not used. Multi-group umbrella projects are not classified as a group."
-idx["data_quality"]={"checked_at":datetime.now(timezone.utc).isoformat(),"generation_counts":counts,"duplicate_alias_collision_count":len(collisions),"duplicate_alias_collisions":collisions,"auto_merge_performed":False,"note":"Potential duplicate aliases are flagged for review; no ambiguous identities were deleted or merged."}
+idx["data_quality"]={"checked_at":datetime.now(timezone.utc).isoformat(),"generation_counts":counts,"duplicate_alias_collision_count":len(collisions),"duplicate_alias_collisions":collisions,"auto_merge_performed":True,"merged_duplicate_groups":merged_duplicates,"merge_field_conflicts":merge_conflicts,"note":"Only records connected by explicit shared aliases were merged; all original aliases were retained and conflicting field values recorded."}
 idx["updated"]=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
 new_name="artists-"+datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")+".enc"
 payload=gzip.compress(json.dumps(db,ensure_ascii=False,separators=(",",":")).encode("utf-8"),mtime=0)
