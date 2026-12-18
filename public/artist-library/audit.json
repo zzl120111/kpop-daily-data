@@ -1,1 +1,128 @@
-{"updated":"2026-12-18","generation_rule":"generation_rules v2.0","group_profiles":95,"generation_reclassified":93,"group_dates_classified":89,"group_date_pending":["nerd connection","official hige dandism","huntr/x","아샤트리","먼데이 키즈"],"bio_duplicate_records_merged":[{"keep":154,"drop":157,"keys":["팀","팀 (Tim)"]},{"keep":165,"drop":166,"keys":["A2O, A2O LITE","A2O & A2O LITE"]},{"keep":174,"drop":252,"keys":["코드 쿤스트 & DPR IAN","코드 쿤스트, DPR IAN"]},{"keep":195,"drop":258,"keys":["리도어","리도어 (Redoor)"]},{"keep":212,"drop":314,"keys":["코드 쿤스트 & Crush","코드 쿤스트, Crush"]},{"keep":242,"drop":317,"keys":["데이먼스 이어","데이먼스 이어 (Damons year)"]},{"keep":262,"drop":344,"keys":["오반(OVAN)","오반 (OVAN)"]},{"keep":322,"drop":189,"keys":["tuide (튜이드)","TUIDE","튜이드"]},{"keep":247,"drop":399,"keys":["빈첸","빈첸 (VINXEN)"]},{"kept":"데이먼스 이어","merged":"데이먼스 이어 Damons year","reason":"same artist aliases; chart snapshot and full profile combined"}],"prof_alias_duplicates_merged":[{"keep":"a2o, a2o lite","drop":"a2o & a2o lite"},["코드 쿤스트 & dpr ian","코드 쿤스트, dpr ian"],["코드 쿤스트 & crush","코드 쿤스트, crush"]],"warnings":["The two Sunsunhee member records (Gitae/Jihwan) were retained separately; parenthetical member identifiers distinguish different people.","Collaboration credits were normalized as aliases, not treated as group entities."],"bio_duplicate_count":0,"generation_policy_source":"db/artists.json#generation_policy","prof_duplicate_count":0}
+{
+  "updated": "2026-12-18",
+  "generation_rule": "kpop-generation-fan-consensus-v1",
+  "group_profiles": 91,
+  "generation_reclassified": 91,
+  "group_dates_classified": 89,
+  "group_date_pending": [
+    "아샤트리",
+    "먼데이 키즈"
+  ],
+  "bio_duplicate_records_merged": [
+    {
+      "keep": 154,
+      "drop": 157,
+      "keys": [
+        "팀",
+        "팀 (Tim)"
+      ]
+    },
+    {
+      "keep": 165,
+      "drop": 166,
+      "keys": [
+        "A2O, A2O LITE",
+        "A2O & A2O LITE"
+      ]
+    },
+    {
+      "keep": 174,
+      "drop": 252,
+      "keys": [
+        "코드 쿤스트 & DPR IAN",
+        "코드 쿤스트, DPR IAN"
+      ]
+    },
+    {
+      "keep": 195,
+      "drop": 258,
+      "keys": [
+        "리도어",
+        "리도어 (Redoor)"
+      ]
+    },
+    {
+      "keep": 212,
+      "drop": 314,
+      "keys": [
+        "코드 쿤스트 & Crush",
+        "코드 쿤스트, Crush"
+      ]
+    },
+    {
+      "keep": 242,
+      "drop": 317,
+      "keys": [
+        "데이먼스 이어",
+        "데이먼스 이어 (Damons year)"
+      ]
+    },
+    {
+      "keep": 262,
+      "drop": 344,
+      "keys": [
+        "오반(OVAN)",
+        "오반 (OVAN)"
+      ]
+    },
+    {
+      "keep": 322,
+      "drop": 189,
+      "keys": [
+        "tuide (튜이드)",
+        "TUIDE",
+        "튜이드"
+      ]
+    },
+    {
+      "keep": 247,
+      "drop": 399,
+      "keys": [
+        "빈첸",
+        "빈첸 (VINXEN)"
+      ]
+    },
+    {
+      "kept": "데이먼스 이어",
+      "merged": "데이먼스 이어 Damons year",
+      "reason": "same artist aliases; chart snapshot and full profile combined"
+    }
+  ],
+  "prof_alias_duplicates_merged": [
+    {
+      "keep": "a2o, a2o lite",
+      "drop": "a2o & a2o lite"
+    },
+    [
+      "코드 쿤스트 & dpr ian",
+      "코드 쿤스트, dpr ian"
+    ],
+    [
+      "코드 쿤스트 & crush",
+      "코드 쿤스트, crush"
+    ]
+  ],
+  "warnings": [
+    "The two Sunsunhee member records (Gitae/Jihwan) were retained separately; parenthetical member identifiers distinguish different people.",
+    "Collaboration credits were normalized as aliases, not treated as group entities."
+  ],
+  "bio_duplicate_count": 0,
+  "generation_policy_source": "schemas/generation-policy.json#kpop-generation-fan-consensus-v1",
+  "prof_duplicate_count": 0,
+  "generation_counts": {
+    "一代": 0,
+    "二代": 21,
+    "三代": 27,
+    "四代": 20,
+    "五代": 21,
+    "待核实": 2
+  },
+  "non_kpop_excluded": 3,
+  "project_parent_excluded": 1,
+  "entity_count_after_safe_alias_merge": 511,
+  "kpop_group_entities_after_merge": 89,
+  "ambiguous_aliases_preserved": [
+    "woody"
+  ],
+  "note": "代际使用团体正式出道日期与粉丝圈/行业常见划分。非 K-pop、个人艺人、企划母体不参与代际。第六代尚无稳定共识，不设为正式代际。"
+}
