@@ -70,7 +70,7 @@ if CURRENT_MANIFEST.is_file():
                 "current_version": current_version,
                 "source_version": source_version,
                 "current_updated": current_updated,
-                "source_updated": source_updated,
+                "source_updated": source_updated,\n                "source_package": FILENAME,
             }, ensure_ascii=False))
             raise SystemExit(0)
     except (ValueError, json.JSONDecodeError):
