@@ -1,25 +1,26 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-18 15:36:00",
-  "source_version": 7,
-  "source_updated": "2026-12-18 15:36:00",
-  "source_repository": "kpop-daily-vault/db/artists.json",
+  "generated_at": "2026-12-18T10:20:52.551015+00:00",
+  "source_version": 6,
+  "source_updated": "2026-12-17 17:59:19",
+  "source_package": "artists-20261218-075341.enc",
   "visibility": "public",
   "tables": {
-    "bio": 479,
-    "prof": 507,
+    "bio": 489,
+    "prof": 510,
     "ex": 86,
     "memx": 98,
-    "bk": 84,
+    "bk": 80,
     "naver": 365,
     "membk": 219,
     "mchg": 3,
     "songs": 843,
     "ambig": 1,
     "alias": 17,
-    "generation_rules": 8,
-    "generation_policy": 5,
-    "audit": 12
+    "generation_rules": 7,
+    "generation_policy": 8,
+    "audit": 4,
+    "entity_registry": 4
   },
   "shards": {
     "bio": "public/artist-library/bio.json",
@@ -35,49 +36,51 @@
     "alias": "public/artist-library/alias.json",
     "generation_rules": "public/artist-library/generation_rules.json",
     "generation_policy": "public/artist-library/generation_policy.json",
-    "audit": "public/artist-library/audit.json"
-  },
-  "privacy_filter": {
-    "removed_private_fields": 0
+    "audit": "public/artist-library/audit.json",
+    "entity_registry": "public/artist-library/entity_registry.json"
   },
   "generation_policy": {
-    "basis": "K-pop fan/industry consensus; group official debut date; K-pop groups only",
+    "basis": "official_group_debut_date",
+    "scope": "K-pop groups only; gen_scope=kpop_group",
+    "non_kpop": "不适用",
+    "individual_artist": "不适用",
+    "project_parent": "不适用",
+    "uncertain": "待核实",
     "generations": [
       {
         "number": 1,
         "label": "一代",
-        "start": "1996",
-        "end": "2002"
+        "start": "1996-01-01",
+        "end": "2002-12-31"
       },
       {
         "number": 2,
         "label": "二代",
-        "start": "2003",
-        "end": "2011"
+        "start": "2003-01-01",
+        "end": "2011-12-31"
       },
       {
         "number": 3,
         "label": "三代",
-        "start": "2012",
-        "end": "2017"
+        "start": "2012-01-01",
+        "end": "2017-12-31"
       },
       {
         "number": 4,
         "label": "四代",
-        "start": "2018",
-        "end": "2022"
+        "start": "2018-01-01",
+        "end": "2022-12-31"
       },
       {
         "number": 5,
         "label": "五代",
-        "start": "2023",
+        "start": "2023-01-01",
         "end": null
       }
     ],
-    "non_kpop": "不适用",
-    "individual_artists": "不适用",
-    "project_parent": "不适用",
-    "uncertain": "待核实",
-    "note": "代际边界为粉丝圈及行业常见工作划分，并非官方统一标准。"
+    "note": "粉丝圈与行业常见工作划分，并非官方统一标准；不建立尚无稳定共识的第六代。"
+  },
+  "privacy_filter": {
+    "removed_private_fields": 0
   }
 }
