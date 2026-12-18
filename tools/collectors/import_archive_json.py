@@ -65,11 +65,11 @@ def import_archive(root,existing_root):
       out.setdefault(oid,make(oid,entity,label,platform,"rank",rank,"chart_position",day,source,url))
      streams=number(row.get("streams"))
      if streams is not None and stem.startswith("spotify_"):
-      oid=f"legacy:{day}:{platform}:cumulative_streams:{entity}"
+      oid=f"archive:{day}:{platform}:cumulative_streams:{entity}"
       out.setdefault(oid,make(oid,entity,label,platform,"cumulative_streams",streams,"cumulative_total",day,source,url))
      score=number(row.get("index"))
      if score is not None:
-      oid=f"legacy:{day}:{platform}:chart_score:{entity}"
+      oid=f"archive:{day}:{platform}:chart_score:{entity}"
       out.setdefault(oid,make(oid,entity,label,platform,"chart_score",score,"chart_index",day,source,url))
    if stem=="youtube":
     for group,videos in obj.items():
@@ -80,7 +80,7 @@ def import_archive(root,existing_root):
       for event_day,value in v["daily"].items():
        val=number(value)
        if val is None:continue
-       oid=f"legacy:{event_day}:youtube:views:{entity}"
+       oid=f"archive:{event_day}:youtube:views:{entity}"
        out.setdefault(oid,make(oid,entity,label,"youtube","views",val,"views_per_day",event_day,source,url))
    if stem=="youtube_top":
     for vid,v in (obj.get("videos") or {}).items():
@@ -88,12 +88,12 @@ def import_archive(root,existing_root):
      entity=video_id(vid);label=str(v.get("title") or vid)
      rank=number(v.get("chartRank"))
      if rank is not None:
-      oid=f"legacy:{day}:youtube:rank:{entity}"
+      oid=f"archive:{day}:youtube:rank:{entity}"
       out.setdefault(oid,make(oid,entity,label,"youtube","rank",rank,"chart_position",day,source,url))
      for event_day,value in (v.get("daily") or {}).items():
       val=number(value)
       if val is None:continue
-      oid=f"legacy:{event_day}:youtube:views:{entity}"
+      oid=f"archive:{event_day}:youtube:views:{entity}"
       out.setdefault(oid,make(oid,entity,label,"youtube","views",val,"views_per_day",event_day,source,url))
    if stem=="youtube_rank":
     for row in obj.get("rows",[]):
@@ -104,11 +104,11 @@ def import_archive(root,existing_root):
      label=f"{title} — {artist}" if artist else title
      rank=number(row.get("rank"))
      if rank is not None:
-      oid=f"legacy:{day}:youtube_asia:rank:{entity}"
+      oid=f"archive:{day}:youtube_asia:rank:{entity}"
       out.setdefault(oid,make(oid,entity,label,"youtube_asia","rank",rank,"chart_position",day,source,url))
      views=number(row.get("streams"))
      if views is not None:
-      oid=f"legacy:{day}:youtube_asia:views:{entity}"
+      oid=f"archive:{day}:youtube_asia:views:{entity}"
       out.setdefault(oid,make(oid,entity,label,"youtube_asia","views",views,"views_per_day",day,source,url))
  existing=set()
  for p in Path(existing_root).rglob("*.jsonl") if Path(existing_root).exists() else []:
