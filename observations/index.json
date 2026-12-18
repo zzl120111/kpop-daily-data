@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-18T08:48:24.459Z",
+  "updated_at": "2026-12-18T08:49:01.756Z",
   "files": [
     {
       "path": "2026/12/apple_music_kr.jsonl",
@@ -12,6 +12,20 @@
         "rank"
       ],
       "entity_count": 108
+    },
+    {
+      "path": "archive/2026-12-17.jsonl",
+      "platform_id": "archive_snapshot",
+      "records": 2633,
+      "min_date": "2026-12-03",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "chart_score",
+        "cumulative_streams",
+        "rank",
+        "views"
+      ],
+      "entity_count": 975
     },
     {
       "path": "2026/12/bugs.jsonl",
