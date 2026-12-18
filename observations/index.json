@@ -1,6 +1,128 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": null,
-  "files": [],
+  "updated_at": "2026-12-18T08:39:15.284529+00:00",
+  "files": [
+    {
+      "path": "2026/12/vibe.jsonl",
+      "platform_id": "vibe",
+      "records": 387,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 102
+    },
+    {
+      "path": "2026/12/spotify_kr.jsonl",
+      "platform_id": "spotify_kr",
+      "records": 398,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 124
+    },
+    {
+      "path": "2026/12/melon.jsonl",
+      "platform_id": "melon",
+      "records": 400,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 112
+    },
+    {
+      "path": "2026/12/genie.jsonl",
+      "platform_id": "genie",
+      "records": 196,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 60
+    },
+    {
+      "path": "2026/12/flo.jsonl",
+      "platform_id": "flo",
+      "records": 400,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 107
+    },
+    {
+      "path": "2026/12/circle_global.jsonl",
+      "platform_id": "circle_global",
+      "records": 36,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 10
+    },
+    {
+      "path": "2026/12/circle_chart.jsonl",
+      "platform_id": "circle_chart",
+      "records": 60,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 16
+    },
+    {
+      "path": "2026/12/bugs.jsonl",
+      "platform_id": "bugs",
+      "records": 391,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 126
+    },
+    {
+      "path": "2026/12/apple_music_kr.jsonl",
+      "platform_id": "apple_music_kr",
+      "records": 396,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 108
+    },
+    {
+      "path": "2026/12/youtube.jsonl",
+      "platform_id": "youtube",
+      "records": 219,
+      "min_date": "2026-12-01",
+      "max_date": "2026-12-15",
+      "metrics": [
+        "views"
+      ],
+      "entity_count": 16
+    },
+    {
+      "path": "2026/11/youtube.jsonl",
+      "platform_id": "youtube",
+      "records": 17,
+      "min_date": "2026-11-29",
+      "max_date": "2026-11-30",
+      "metrics": [
+        "views"
+      ],
+      "entity_count": 10
+    }
+  ],
   "note": "No normalized platform observations have been ingested yet. Empty manifest is intentional; do not populate with synthetic data."
 }
