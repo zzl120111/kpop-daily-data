@@ -28,5 +28,11 @@ jobs:
           python -m json.tool schemas/group.schema.json >/dev/null
           python -m json.tool schemas/observation.schema.json >/dev/null
           python -m json.tool schemas/group-overrides.json >/dev/null
+          python -m json.tool schemas/song.schema.json >/dev/null
+          python -m json.tool schemas/member.schema.json >/dev/null
+          python -m json.tool schemas/platform.schema.json >/dev/null
+          python -m json.tool schemas/source.schema.json >/dev/null
+          python -m json.tool registries/platforms.json >/dev/null
+          python -m json.tool registries/sources.json >/dev/null
       - name: Compile migration
         run: python -m py_compile tools/migrate_generation.py
