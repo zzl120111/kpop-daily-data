@@ -33,7 +33,7 @@ KEY = hashlib.pbkdf2_hmac(
 PLAIN = AESGCM(KEY).decrypt(
     PACK[20:32], PACK[32:], FILENAME.removesuffix(".enc").encode("utf-8")
 )
-if PLAIN[:2] == b"\\x1f\\x8b":
+if PLAIN[:2] == b"\x1f\x8b":
     PLAIN = gzip.decompress(PLAIN)
 SOURCE = json.loads(PLAIN)
 if not isinstance(SOURCE, dict):
@@ -64,7 +64,7 @@ def clean(value, path="$"):
 
 def norm(value):
     value = unicodedata.normalize("NFKC", str(value or "")).lower()
-    return re.sub(r"[^0-9a-z\\u3400-\\u9fff\\uac00-\\ud7a3]", "", value)
+    return re.sub(r"[^0-9a-z\u3400-\u9fff\uac00-\ud7a3]", "", value)
 
 
 def is_group(record):
@@ -89,7 +89,7 @@ def generation(record):
         return {"gen_scope": "unverified", "gen": "待核实",
                 "generation_label": "待核实", "generation_status": "unverified"}
     date = str(record.get("official_debut_date") or record.get("deb") or record.get("debut") or "")
-    match = re.search(r"(?:19|20)\\d{2}", date)
+    match = re.search(r"(?:19|20)\d{2}", date)
     if not match:
         return {"gen_scope": "kpop_group", "gen": "待核实",
                 "generation_label": "待核实", "generation_status": "unverified"}
@@ -196,7 +196,7 @@ for table in TABLES:
     else:
         TABLE_COUNTS[table] = len(value) if isinstance(value, (dict, list)) else 1
     (ROOT / path).write_text(
-        json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\\n", "utf-8"
+        json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8"
     )
 
 MANIFEST = {
@@ -212,7 +212,7 @@ MANIFEST = {
     "privacy_filter": {"removed_private_fields": len(REMOVED)},
 }
 (OUT / "artist-library.json").write_text(
-    json.dumps(MANIFEST, ensure_ascii=False, indent=2) + "\\n", "utf-8"
+    json.dumps(MANIFEST, ensure_ascii=False, indent=2) + "\n", "utf-8"
 )
 SUMMARY = {
     "schema_version": 2,
@@ -224,7 +224,7 @@ SUMMARY = {
     "generation_policy": POLICY,
 }
 (OUT / "artist-library-manifest.json").write_text(
-    json.dumps(SUMMARY, ensure_ascii=False, indent=2) + "\\n", "utf-8"
+    json.dumps(SUMMARY, ensure_ascii=False, indent=2) + "\n", "utf-8"
 )
 print("PUBLIC_ARTIST_LIBRARY_PUBLISHED", json.dumps({
     "source": FILENAME, "tables": TABLE_COUNTS,
