@@ -33,6 +33,7 @@ jobs:
       - name: Validate JSON schemas and policy
         run: |
           python -m json.tool schemas/generation-policy.json >/dev/null
+          python -m json.tool schemas/group-overrides.json >/dev/null
           python -m json.tool public/artist-library.json >/dev/null
           python -m json.tool public/artist-library-manifest.json >/dev/null
           python -m json.tool schemas/group.schema.json >/dev/null
