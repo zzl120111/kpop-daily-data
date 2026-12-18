@@ -78,7 +78,9 @@
         "end": null
       }
     ],
-    "note": "粉丝圈与行业常见工作划分，并非官方统一标准；不建立尚无稳定共识的第六代。"
+    "note": "粉丝圈与行业常见工作划分，并非官方统一标准；不建立尚无稳定共识的第六代。",
+    "override_file": "schemas/group-overrides.json",
+    "override_precedence": "Group-specific verified or review-required overrides take precedence over broad debut-year bands. Review-required groups remain unassigned."
   },
   "privacy_filter": {
     "removed_private_fields": 0
