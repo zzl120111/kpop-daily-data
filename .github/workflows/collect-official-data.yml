@@ -24,7 +24,7 @@ jobs:
           python-version: "3.12"
       - name: Collect from official APIs
         env:
-          APPLE_MUSIC_STOREFRONT: ${{ vars.APPLE_MUSIC_STOREFRONT || 'us' }}
+          APPLE_MUSIC_STOREFRONT: ${{ vars.APPLE_MUSIC_STOREFRONT || 'kr' }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
@@ -39,7 +39,7 @@ jobs:
               json.dump(p.get("observations",[]),f,ensure_ascii=False)
           PY
           if [ "$(python -c 'import json; print(len(json.load(open("_collector_input.json"))))')" -gt 0 ]; then
-            python tools/observation_pipeline.py _collector_input.json
+            python tools/observation_pipeline.py _collector_input.json --skip-existing
           else
             echo "No observations collected. No synthetic data written."
           fi
