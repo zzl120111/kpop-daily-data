@@ -1,0 +1,5 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Manual decisions for borderline group entities. Empty by default; every override must cite a verifiable official debut source.",
+  "overrides": []
+}
