@@ -17,6 +17,8 @@ on:
   pull_request:
     paths:
       - "schemas/**"
+      - "tools/collectors/**"
+      - "tests/**"
       - "tools/migrate_generation.py"
       - ".github/workflows/data-quality.yml"
   workflow_dispatch:
