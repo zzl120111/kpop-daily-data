@@ -21,7 +21,8 @@ jobs:
         run: python -m json.tool schemas/generation-policy.json >/dev/null
       - name: Migrate encrypted artist database
         env:
-          KPD_DATA_PASSWORD: ${{ secrets.KPD_DATA_PASSWORD }}
+          KPD_OLD_PASSWORD: ${{ secrets.KPD_OLD_PASSWORD }}
+          KPD_NEW_PASSWORD: ${{ secrets.KPD_NEW_PASSWORD }}
         run: python tools/migrate_generation.py
       - name: Commit migrated package and manifest
         run: |
