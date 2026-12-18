@@ -1,1 +1,40 @@
-{"fifth_start":"2018-01-01","fifth_end":"2022-12-31","sixth_start":"2023-01-01","basis":"official_group_debut_date","unknown":"do_not_infer"}
+{
+  "basis": "official_group_debut_date",
+  "scope": "K-pop groups only; gen_scope=kpop_group",
+  "non_kpop": "不适用",
+  "individual_artist": "不适用",
+  "project_parent": "不适用",
+  "uncertain": "待核实",
+  "generations": [
+    {
+      "number": 1,
+      "label": "一代",
+      "start": "1996-01-01",
+      "end": "2002-12-31"
+    },
+    {
+      "number": 2,
+      "label": "二代",
+      "start": "2003-01-01",
+      "end": "2011-12-31"
+    },
+    {
+      "number": 3,
+      "label": "三代",
+      "start": "2012-01-01",
+      "end": "2017-12-31"
+    },
+    {
+      "number": 4,
+      "label": "四代",
+      "start": "2018-01-01",
+      "end": "2022-12-31"
+    },
+    {
+      "number": 5,
+      "label": "五代",
+      "start": "2023-01-01",
+      "end": null
+    }
+  ]
+}
