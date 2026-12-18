@@ -1,19 +1,19 @@
 {
   "schema": "k-pulse-public-catalog-traversal.v1",
-  "loader_commit": "c94763357dc1778bd4112f026d62a458adc1acd6",
+  "loader_commit": "f8fd173cea5d2be7de4064e2d828641d6a915efa",
   "method": "Every effective profile, encyclopedia record, bio, and published member record was traversed using the production merge. Existing catalog assertions were not independently reverified; missing links and normalized collisions are queues, not conclusive duplicates.",
   "counts": {
     "base_profiles": 507,
     "base_encyclopedia": 84,
     "base_bios": 479,
-    "effective_profiles": 548,
-    "effective_encyclopedia": 124,
+    "effective_profiles": 551,
+    "effective_encyclopedia": 127,
     "effective_bios": 479,
     "published_member_records": 83,
     "member_groups": 13,
     "member_source_count": 83,
     "member_corrections": 45,
-    "curated_overlays": 51,
+    "curated_overlays": 54,
     "identical_encyclopedia_alias_rows_removed": 4,
     "collision_buckets": 9,
     "unlinked_bios": 1,
@@ -21,7 +21,7 @@
   },
   "profile_scope": {
     "project_parent": 1,
-    "kpop_group": 125,
+    "kpop_group": 128,
     "unverified": 14,
     "not_applicable": 404,
     "non_kpop": 3,
@@ -30,72 +30,17 @@
   "profile_gaps": {
     "encyclopedia_link_not_found": 426,
     "no_curated_fact_source": 497,
-    "bio_link_not_found": 57,
+    "bio_link_not_found": 60,
     "debut_missing": 354,
-    "style_missing": 402,
+    "style_missing": 405,
     "company_missing": 351,
-    "roster_missing": 38
+    "roster_missing": 41
   },
   "duplicate_member_ids": [],
-  "official_library_version": "7.2.0",
+  "official_library_version": "7.2.1",
   "next_review": {
     "status": "source_candidates_not_published",
     "entries": [
-      {
-        "id": "after school",
-        "name": "AFTER SCHOOL",
-        "aliases": [
-          "애프터스쿨"
-        ],
-        "kind": "女团",
-        "co": "PLEDIS Entertainment（出道时）",
-        "date": "2009-01-15",
-        "precision": "release",
-        "works": [
-          {
-            "date": "2009-01-15",
-            "title": "New Schoolgirl",
-            "source": "https://www.melon.com/album/detail.htm?albumId=470153"
-          }
-        ],
-        "additional": [
-          "https://www.melon.com/artist/detail.htm?artistId=322666"
-        ],
-        "note": "采用韩国首支单曲发行日，不把音源发行与初舞台混为一谈；未核定现役阵容。"
-      },
-      {
-        "id": "bbgirls",
-        "name": "BBGIRLS",
-        "aliases": [
-          "브브걸",
-          "BB Girls",
-          "Brave Girls",
-          "브레이브걸스",
-          "브레이브 걸스"
-        ],
-        "kind": "女团",
-        "co": "Brave Entertainment（出道时）",
-        "date": "2011-04-08",
-        "precision": "release",
-        "works": [
-          {
-            "date": "2011-04-08",
-            "title": "Brave Girls : The Difference",
-            "source": "https://music.apple.com/us/album/brave-girls-the-difference-ep/1680173699"
-          },
-          {
-            "date": "2023-08-03",
-            "title": "ONE MORE TIME",
-            "source": "https://www.youtube.com/watch?v=lTkduj1vW7g"
-          }
-        ],
-        "additional": [
-          "https://www.melon.com/artist/detail.htm?artistId=531700",
-          "https://en.yna.co.kr/view/AEN20230530003300315",
-          "https://www.melon.com/musicstory/inform.htm?mstorySeq=14001"
-        ],
-        "note": "2011 年以 Brave Girls 名义发行出道作品；2023 年以 BBGIRLS 名义回归。同一团的更名不重置初次出道日期和代际；未核定现任经纪公司或阵容。"
-      },
       {
         "id": "crayon pop",
         "name": "Crayon Pop",
@@ -119,29 +64,12 @@
           "https://music.apple.com/us/album/crayon-pop-1st-mini-ep/1515639639"
         ],
         "note": "采用韩国首张迷你专辑发行日；未核定首次演出或现役阵容。"
-      },
-      {
-        "id": "fiestar",
-        "name": "FIESTAR",
-        "aliases": [
-          "피에스타"
-        ],
-        "kind": "女团",
-        "co": "LOEN Entertainment（出道时）",
-        "date": "2012-08-31",
-        "precision": "day",
-        "works": [
-          {
-            "date": "2012-08-31",
-            "title": "VISTA",
-            "source": "https://www.melon.com/album/detail.htm?albumId=2146567"
-          }
-        ],
-        "additional": [
-          "https://www.melon.com/artist/detail.htm?artistId=686679"
-        ],
-        "note": "出道单曲为《VISTA》；《Wicked》为先行公开曲，不用先行曲日期替代正式出道日期。"
       }
     ]
-  }
+  },
+  "reviewed_this_release": [
+    "after school",
+    "bbgirls",
+    "fiestar"
+  ]
 }
