@@ -40,7 +40,9 @@ jobs:
           python -m json.tool schemas/news-article.schema.json >/dev/null
           python -m json.tool schemas/social-account.schema.json >/dev/null
           python -m json.tool schemas/social-content.schema.json >/dev/null
-          python -m json.tool observations/index.json >/dev/null\n          python -m json.tool catalog/tracks.json >/dev/null\n          python -m json.tool catalog/youtube-videos.json >/dev/null
+          python -m json.tool observations/index.json >/dev/null
+          python -m json.tool catalog/tracks.json >/dev/null
+          python -m json.tool catalog/youtube-videos.json >/dev/null
           python -m json.tool registries/platforms.json >/dev/null
           python -m json.tool registries/sources.json >/dev/null
       - name: Compile data tools
