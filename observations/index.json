@@ -1,7 +1,21 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-18T08:49:01.756Z",
+  "updated_at": "2026-12-18T08:49:25.623Z",
   "files": [
+    {
+      "path": "archive/2026-12-18.jsonl",
+      "platform_id": "archive_snapshot",
+      "records": 2334,
+      "min_date": "2026-12-18",
+      "max_date": "2026-12-18",
+      "metrics": [
+        "chart_score",
+        "cumulative_streams",
+        "rank",
+        "views"
+      ],
+      "entity_count": 951
+    },
     {
       "path": "2026/12/apple_music_kr.jsonl",
       "platform_id": "apple_music_kr",
@@ -262,5 +276,5 @@
       "entity_count": 10
     }
   ],
-  "note": "Raw archive snapshots imported. Rank, YouTube daily views, Spotify cumulative totals, and chart indices are separate metrics; no synthetic values."
+  "note": "Imported from archived raw snapshots 2026-12-08 through 2026-12-18. Charts are platform-specific; Spotify totals use cumulative_streams, YouTube counts use views/views_per_day, Circle uses chart_score/rank. No synthetic values."
 }
