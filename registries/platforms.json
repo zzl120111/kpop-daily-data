@@ -25,9 +25,9 @@
         "rank",
         "plays_if_published"
       ],
-      "collection_status": "not_connected",
+      "collection_status": "live_free_rss",
       "official_url": "https://music.apple.com",
-      "notes": "播放量并非所有地区公开。"
+      "notes": "Apple public RSS chart feed; no paid developer membership or token required."
     },
     {
       "platform_id": "youtube",
@@ -192,9 +192,9 @@
         "rank",
         "plays_if_published"
       ],
-      "collection_status": "historical_snapshot_only",
+      "collection_status": "live_free_rss",
       "official_url": "https://music.apple.com/kr",
-      "notes": "Korean storefront chart snapshot."
+      "notes": "Apple public RSS chart feed; no paid developer membership or token required."
     },
     {
       "platform_id": "circle_global",
