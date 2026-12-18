@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-18",
   "generation_rule": "kpop-generation-fan-consensus-v1",
-  "group_profiles": 91,
-  "generation_reclassified": 91,
-  "group_dates_classified": 89,
+  "group_profiles": 90,
+  "generation_reclassified": 90,
+  "group_dates_classified": 88,
   "group_date_pending": [
     "아샤트리",
     "먼데이 키즈"
@@ -110,7 +110,7 @@
   "generation_policy_source": "schemas/generation-policy.json#kpop-generation-fan-consensus-v1",
   "prof_duplicate_count": 0,
   "generation_counts": {
-    "五代": 21,
+    "五代": 20,
     "三代": 27,
     "四代": 20,
     "二代": 21,
@@ -123,5 +123,16 @@
   ],
   "note": "粉丝圈与行业常见工作划分，并非官方统一标准；不建立尚无稳定共识的第六代。",
   "entity_count_after_safe_alias_merge": 511,
-  "kpop_group_entities_after_merge": 89
+  "kpop_group_entities_after_merge": 88,
+  "bk_group_profiles": 26,
+  "bk_generation_counts": {
+    "四代": 8,
+    "三代": 7,
+    "二代": 3,
+    "五代": 8
+  },
+  "bk_group_date_pending": [],
+  "review_required_groups": [
+    "KATSEYE"
+  ]
 }
