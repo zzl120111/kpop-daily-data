@@ -1,0 +1,40 @@
+name: Publish public artist library
+on:
+  push:
+    branches: [main]
+    paths:
+      - "db/index.json"
+      - "db/*.enc"
+      - "tools/publish_public_artist_library.py"
+      - ".github/workflows/publish-public-artist-library.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-public-artist-library
+  cancel-in-progress: false
+jobs:
+  decrypt-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install decryption dependency
+        run: python -m pip install --upgrade cryptography
+      - name: Decrypt and generate public JSON
+        env:
+          KPD_DATA_PASSWORD: \${{ secrets.KPD_DATA_PASSWORD }}
+        run: python tools/publish_public_artist_library.py
+      - name: Commit public snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/artist-library.json public/artist-library-manifest.json
+          if git diff --cached --quiet; then
+            echo "Public artist library is already up to date."
+          else
+            git commit -m "publish: refresh public artist library JSON"
+            git push
+          fi
