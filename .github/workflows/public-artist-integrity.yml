@@ -44,6 +44,7 @@ jobs:
           PY
           python tools/artists/audit_artist.py "$RUNNER_TEMP/artist-input" "$RUNNER_TEMP/artist-audit" --base-ref "$GITHUB_SHA"
           python tools/artists/audit_member_names.py "$RUNNER_TEMP/artist-input/membk.json" baike/member_fix.json "$RUNNER_TEMP/artist-audit/member-review-queue.json"
+          python tools/artists/validate_member_directory.py public/artist-library/member-profiles.json
       - uses: actions/upload-artifact@v4
         with:
           name: public-artist-integrity-audit
