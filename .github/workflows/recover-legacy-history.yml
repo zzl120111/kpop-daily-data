@@ -1,0 +1,55 @@
+name: Recover archived daily chart history
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/collectors/import_legacy_history.py"
+      - ".github/workflows/recover-legacy-history.yml"
+  schedule:
+    - cron: "43 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: legacy-history-recovery
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: zzl120111/kpop-daily-data
+          ref: main
+          path: data
+      - uses: actions/checkout@v4
+        with:
+          repository: zzl120111/kpop-daily-board
+          ref: main
+          path: board
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recover only published historical values
+        working-directory: data
+        run: |
+          python tools/collectors/import_legacy_history.py --board-root ../board --output _legacy_history.json
+          python -m json.tool _legacy_history.json >/dev/null
+          if [ "$(python -c 'import json; print(len(json.load(open("_legacy_history.json",encoding="utf-8"))))')" -gt 0 ]; then
+            python tools/observation_pipeline.py _legacy_history.json
+          else
+            echo "No new archived observations. No synthetic history created."
+          fi
+      - name: Commit recovered history
+        working-directory: data
+        run: |
+          rm -f _legacy_history.json
+          if [ -n "$(git status --porcelain observations)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add observations/
+            git commit -m "data: recover archived daily chart and video-view history"
+            git push origin HEAD:main
+          else
+            echo "No additional archived observations to commit."
+          fi
