@@ -245,7 +245,9 @@ PUBLIC["generation_rules"] = {
     "generations": POLICY["generations"],
     "excluded": ["non_kpop", "solo_artist", "fictional_act", "project_parent"],
     "unknown": "待核实",
-    "override_file": POLICY["override_file"],\n    "override_precedence": POLICY["override_precedence"],\n    "note": POLICY["note"],
+    "override_file": POLICY["override_file"],
+    "override_precedence": POLICY["override_precedence"],
+    "note": POLICY["note"],
 }
 
 # Keep the existing audit trail, but make its policy reference current.
