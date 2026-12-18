@@ -660,6 +660,9 @@
   "entity_schemas": {
     "group": "schemas/group.schema.json",
     "member": "schemas/member.schema.json",
-    "song": "schemas/song.schema.json"
+    "song": "schemas/song.schema.json",
+    "news_article": "schemas/news-article.schema.json",
+    "social_account": "schemas/social-account.schema.json",
+    "social_content": "schemas/social-content.schema.json"
   }
 }
