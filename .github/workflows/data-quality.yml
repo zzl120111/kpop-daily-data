@@ -33,6 +33,9 @@ jobs:
           python -m json.tool schemas/platform.schema.json >/dev/null
           python -m json.tool schemas/source.schema.json >/dev/null
           python -m json.tool schemas/observation-manifest.schema.json >/dev/null
+          python -m json.tool schemas/news-article.schema.json >/dev/null
+          python -m json.tool schemas/social-account.schema.json >/dev/null
+          python -m json.tool schemas/social-content.schema.json >/dev/null
           python -m json.tool observations/index.json >/dev/null
           python -m json.tool registries/platforms.json >/dev/null
           python -m json.tool registries/sources.json >/dev/null
