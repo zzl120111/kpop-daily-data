@@ -10,7 +10,8 @@
         "rank",
         "streams",
         "listeners",
-        "followers"
+        "followers",
+        "popularity"
       ],
       "collection_status": "not_connected",
       "official_url": "https://open.spotify.com",
