@@ -137,7 +137,10 @@ def merge_duplicate_bk(table):
             if old_key!=canonical: table.pop(old_key,None)
         merged.append({"canonical":canonical,"merged_keys":sorted(keys)})
     return merged,conflicts
-merged_duplicates,merge_conflicts=merge_duplicate_bk(db.get("bk") or {})
+# Alias collisions are audit-only: never merge records on alias similarity alone.
+merged_duplicates=[]
+merge_conflicts=[]
+
 aliases=defaultdict(set)
 for key_name,rec in (db.get("bk") or {}).items():
     if not isinstance(rec,dict): continue
@@ -147,6 +150,47 @@ for key_name,rec in (db.get("bk") or {}).items():
         k=norm(value)
         if k: aliases[k].add(key_name)
 collisions=[{"alias":k,"records":sorted(v)} for k,v in aliases.items() if len(v)>1]
+# Build a non-destructive cross-table identity registry. Only one-to-one exact
+# normalized alias matches create links; ambiguous matches remain separate.
+bk=db.get("bk") or {}; prof=db.get("prof") or {}
+def aliases_for(key,rec):
+    vals=[key,rec.get("name"),rec.get("zh"),rec.get("en")]
+    if isinstance(rec.get("keys"),list): vals += rec["keys"]
+    if rec.get("aka"): vals += re.split(r"[/、,，;；]+",str(rec["aka"]))
+    return sorted({norm(x) for x in vals if norm(x)})
+bk_alias={k:set(aliases_for(k,v)) for k,v in bk.items() if isinstance(v,dict)}
+prof_alias={k:set(aliases_for(k,v)) for k,v in prof.items() if isinstance(v,dict)}
+prof_by_alias=defaultdict(set); bk_by_alias=defaultdict(set)
+for k,als in prof_alias.items():
+    for a in als: prof_by_alias[a].add(k)
+for k,als in bk_alias.items():
+    for a in als: bk_by_alias[a].add(k)
+bk_to_prof={}; prof_to_bk={}
+for bk_key,als in bk_alias.items():
+    matches=set().union(*(prof_by_alias.get(a,set()) for a in als)) if als else set()
+    if len(matches)==1:
+        pk=next(iter(matches))
+        reverse=set().union(*(bk_by_alias.get(a,set()) for a in prof_alias.get(pk,set()))) if prof_alias.get(pk) else set()
+        if len(reverse)==1: bk_to_prof[bk_key]=pk; prof_to_bk[pk]=bk_key
+def stable_id(prefix,key):
+    slug=norm(key) or hashlib.sha1(str(key).encode()).hexdigest()[:12]
+    return "kp:"+prefix+":"+slug
+registry=[]; id_map={}
+for table_name,table in (("bk",bk),("prof",prof)):
+    for key_name,rec in table.items():
+        if not isinstance(rec,dict): continue
+        linked=bk_to_prof.get(key_name) if table_name=="bk" else prof_to_bk.get(key_name)
+        canonical=(key_name if table_name=="bk" else linked) if linked else key_name
+        eid=stable_id("artist",canonical) if linked else stable_id(table_name,key_name)
+        id_map[(table_name,key_name)]=eid
+        registry.append({"entity_id":eid,"source_table":table_name,"source_key":key_name,
+          "canonical_key":canonical,"aliases":sorted(aliases_for(key_name,rec)),
+          "name":str(rec.get("name") or rec.get("en") or rec.get("zh") or key_name),
+          "type":rec.get("type"),"debut":rec.get("deb") or rec.get("debut") or rec.get("official_debut_date"),
+          "generation":rec.get("gen")})
+db["entity_registry"]={"version":1,"id_policy":"one-to-one exact normalized alias crosswalk; no destructive merge",
+ "records":registry,"links":[{"entity_id":id_map[("bk",bk_key)],"bk":bk_key,"prof":pk}
+ for bk_key,pk in bk_to_prof.items()]}
 idx["generation_policy"]={"version":"k-pulse-date-rule-1","basis":"official_group_debut_date","fifth_start":"2018-01-01","fifth_end":"2022-12-31","sixth_start":"2023-01-01","pre_fifth":"五代以前","missing":"待核实"}
 idx["generation_policy_note"]="Generation is assigned only to group entities using the official group debut date. Song release dates and media-generation labels are not used. Multi-group umbrella projects are not classified as a group."
 idx["data_quality"]={"checked_at":datetime.now(timezone.utc).isoformat(),"generation_counts":counts,"missing_group_debut_dates":missing_group_dates,"cross_table_fields_synced":synced_fields,"cross_table_conflicts":cross_table_conflicts,"duplicate_alias_collision_count":len(collisions),"duplicate_alias_collisions":collisions,"auto_merge_performed":True,"merged_duplicate_groups":merged_duplicates,"merge_field_conflicts":merge_conflicts,"note":"Exact shared aliases synchronize non-conflicting profile fields; ambiguous/conflicting values remain flagged. Confirmed duplicate aliases are merged with original aliases retained."}
