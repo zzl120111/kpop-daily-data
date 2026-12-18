@@ -6,6 +6,7 @@ on:
       - "schemas/**"
       - "tools/migrate_generation.py"
       - "tools/collectors/**"
+      - "tests/**"
       - "catalog/**"
       - "observations/**"
       - ".github/workflows/data-quality.yml"
@@ -43,6 +44,6 @@ jobs:
           python -m json.tool registries/platforms.json >/dev/null
           python -m json.tool registries/sources.json >/dev/null
       - name: Compile data tools
-        run: python -m py_compile tools/migrate_generation.py tools/observation_pipeline.py
+        run: python -m py_compile tools/migrate_generation.py tools/observation_pipeline.py tools/collectors/official_api_collector.py
       - name: Run observation pipeline tests
         run: python -m unittest discover -s tests -v
