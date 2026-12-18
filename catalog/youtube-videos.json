@@ -1,5 +1,188 @@
 {
   "schema_version": "1.0.0",
-  "description": "Curated official video/audio IDs only. Each video_id must map to a canonical song entity_id. Do not add fan uploads.",
-  "videos": []
+  "description": "Curated video ID mapping derived from archived K-pop video-view snapshots. Recheck channel ownership before expanding collection.",
+  "videos": [
+    {
+      "video_id": "TQTlCHxyuu8",
+      "entity_id": "youtube-video-TQTlCHxyuu8",
+      "title": "Stray Kids \"神메뉴(God's Menu)\" M/V",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube.json"
+    },
+    {
+      "video_id": "EaswWiwMVs8",
+      "entity_id": "youtube-video-EaswWiwMVs8",
+      "title": "Stray Kids \"소리꾼(Thunderous)\" M/V",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube.json"
+    },
+    {
+      "video_id": "sVTy_wmn5SU",
+      "entity_id": "youtube-video-sVTy_wmn5SU",
+      "title": "NewJeans (뉴진스) 'OMG' Official MV (Performance ver.1)",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube.json"
+    },
+    {
+      "video_id": "ArmDp-zijuc",
+      "entity_id": "youtube-video-ArmDp-zijuc",
+      "title": "NewJeans (뉴진스) 'Super Shy' Official MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube.json"
+    },
+    {
+      "video_id": "6ZUIwj3FgUY",
+      "entity_id": "youtube-video-6ZUIwj3FgUY",
+      "title": "IVE 아이브 'I AM' MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube.json"
+    },
+    {
+      "video_id": "F0B7HDiY-10",
+      "entity_id": "youtube-video-F0B7HDiY-10",
+      "title": "IVE 아이브 'After LIKE' MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube.json"
+    },
+    {
+      "video_id": "wXFLzODIdUI",
+      "entity_id": "youtube-video-wXFLzODIdUI",
+      "title": "ENHYPEN (엔하이픈) 'Bite Me' Official MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube.json"
+    },
+    {
+      "video_id": "Fc7-Oe0tj5k",
+      "entity_id": "youtube-video-Fc7-Oe0tj5k",
+      "title": "ENHYPEN (엔하이픈) 'Drunk-Dazed' Official MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube.json"
+    },
+    {
+      "video_id": "ZJaKdBBzUYk",
+      "entity_id": "youtube-video-ZJaKdBBzUYk",
+      "title": "TREASURE - '직진 (JIKJIN)' M/V",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube.json"
+    },
+    {
+      "video_id": "JSAfPh1A25E",
+      "entity_id": "youtube-video-JSAfPh1A25E",
+      "title": "TREASURE - 'BOY' M/V",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube.json"
+    },
+    {
+      "video_id": "fE2h3lGlOsk",
+      "entity_id": "youtube-video-fE2h3lGlOsk",
+      "title": "ITZY \"WANNABE\" M/V @ITZY",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube.json"
+    },
+    {
+      "video_id": "pNfTK39k55U",
+      "entity_id": "youtube-video-pNfTK39k55U",
+      "title": "ITZY \"달라달라(DALLA DALLA)\" M/V @ITZY",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube.json"
+    },
+    {
+      "video_id": "V2V9-9VhYJo",
+      "entity_id": "youtube-video-V2V9-9VhYJo",
+      "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)’ Official MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube_top.json"
+    },
+    {
+      "video_id": "D968qfUZMUE",
+      "entity_id": "youtube-video-D968qfUZMUE",
+      "title": "A2O LITE 'NEON' Official Video",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube_top.json"
+    },
+    {
+      "video_id": "kRpaqR5sbf0",
+      "entity_id": "youtube-video-kRpaqR5sbf0",
+      "title": "CORTIS 'TNT' Official MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube.json"
+    },
+    {
+      "video_id": "FyS5dAywkEo",
+      "entity_id": "youtube-video-FyS5dAywkEo",
+      "title": "LISA - SaWaDiKa (Official Music Video)",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube_top.json"
+    },
+    {
+      "video_id": "bMhDJ0S0OBA",
+      "entity_id": "youtube-video-bMhDJ0S0OBA",
+      "title": "ILLIT (아일릿) ‘It’s Me’ Official MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube_top.json"
+    },
+    {
+      "video_id": "m7k9UMcHbr0",
+      "entity_id": "youtube-video-m7k9UMcHbr0",
+      "title": "KATSEYE (캣츠아이) \"Animal\" Official MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube_top.json"
+    },
+    {
+      "video_id": "_gyultVTesk",
+      "entity_id": "youtube-video-_gyultVTesk",
+      "title": "BTS (방탄소년단) '2.0' Official MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube_top.json"
+    },
+    {
+      "video_id": "27C4pfRsf9g",
+      "entity_id": "youtube-video-27C4pfRsf9g",
+      "title": "LE SSERAFIM (르세라핌) x ILLIT (아일릿) x KATSEYE (캣츠아이) 'ICONIC BY MISTAKE' Official MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube_top.json"
+    },
+    {
+      "video_id": "is8UDe2PhKQ",
+      "entity_id": "youtube-video-is8UDe2PhKQ",
+      "title": "KATSEYE (캣츠아이) 'Hootie Frutti' Official MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube_top.json"
+    },
+    {
+      "video_id": "-bC4iak3kxg",
+      "entity_id": "youtube-video--bC4iak3kxg",
+      "title": "KATSEYE (캣츠아이) \"Gameboy” Official MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube_top.json"
+    },
+    {
+      "video_id": "-q_S27LbNKU",
+      "entity_id": "youtube-video--q_S27LbNKU",
+      "title": "ATEEZ(에이티즈) - 'BAD' Official MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube_top.json"
+    },
+    {
+      "video_id": "-5ZXrO_lYSA",
+      "entity_id": "youtube-video--5ZXrO_lYSA",
+      "title": "LISA - Tarantino (Official Music Video)",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-17/youtube_top.json"
+    },
+    {
+      "video_id": "32si5cfrCNc",
+      "entity_id": "youtube-video-32si5cfrCNc",
+      "title": "BLACKPINK - 'How You Like That' DANCE PERFORMANCE VIDEO",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-13/youtube_top.json"
+    },
+    {
+      "video_id": "gdZLi9oWNZg",
+      "entity_id": "youtube-video-gdZLi9oWNZg",
+      "title": "BTS (방탄소년단) 'Dynamite' Official MV",
+      "source_status": "archived_curated",
+      "source_url": "https://github.com/zzl120111/kpop-daily-archive-001/blob/main/data/2026-12-13/youtube_top.json"
+    }
+  ]
 }
