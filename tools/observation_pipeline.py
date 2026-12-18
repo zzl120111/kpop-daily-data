@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT=Path(__file__).resolve().parents[1]
-ALLOWED_METRICS={"rank","streams","views","likes","followers","sales","chart_score","other"}
+ALLOWED_METRICS={"rank","streams","views","likes","comments","followers","subscribers","reposts","replies","shares","video_views","hashtag_views","community_members","sales","downloads","listeners","chart_score","engagement_rate","other"}
 ALLOWED_STATUS={"verified","estimated","not_published","unavailable","failed","disputed"}
 ALLOWED_CONFIDENCE={"high","medium","low",None}
 REQUIRED={"observation_id","entity_id","platform_id","metric","event_date","collected_at","status","schema_version"}
