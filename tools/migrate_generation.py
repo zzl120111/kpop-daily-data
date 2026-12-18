@@ -8,17 +8,18 @@ from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 ROOT=Path(__file__).resolve().parents[1]
 idx_path=ROOT/"db/index.json"
 idx=json.loads(idx_path.read_text("utf-8"))
-password=os.environ.get("KPD_DATA_PASSWORD")
-if not password:
-    raise SystemExit("KPD_DATA_PASSWORD secret is required; no hard-coded fallback is allowed.")
+old_password=os.environ.get("KPD_OLD_PASSWORD")
+new_password=os.environ.get("KPD_NEW_PASSWORD")
+if not old_password or not new_password or old_password==new_password:
+    raise SystemExit("Set distinct KPD_OLD_PASSWORD and KPD_NEW_PASSWORD Actions secrets; no hard-coded fallback is allowed.")
 old_name=idx.get("latest")
 if not old_name: raise SystemExit("db/index.json has no latest package")
 old_path=ROOT/"db"/old_name
 pack=old_path.read_bytes()
 if pack[:4] not in (b"KPD1",b"KPD2") or len(pack)<48: raise SystemExit("Unsupported or truncated KPD package")
 salt=bytes.fromhex(idx["salt"]); iterations=int(idx.get("iter",200000))
-key=hashlib.pbkdf2_hmac("sha256",password.encode(),salt,iterations,dklen=32)
-plain=AESGCM(key).decrypt(pack[20:32],pack[32:],old_name.removesuffix(".enc").encode())
+old_key=hashlib.pbkdf2_hmac("sha256",old_password.encode(),salt,iterations,dklen=32)
+plain=AESGCM(old_key).decrypt(pack[20:32],pack[32:],old_name.removesuffix(".enc").encode())
 if plain[:2]==b"\x1f\x8b": plain=gzip.decompress(plain)
 db=json.loads(plain)
 
@@ -59,10 +60,14 @@ for table_name in ("bk","prof"):
 stamp=datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
 new_name=f"artists-ordinal-{stamp}.enc"
 payload=gzip.compress(json.dumps(db,ensure_ascii=False,separators=(",",":")).encode("utf-8"),mtime=0)
+new_salt=secrets.token_bytes(16)
+new_key=hashlib.pbkdf2_hmac("sha256",new_password.encode(),new_salt,iterations,dklen=32)
 nonce=secrets.token_bytes(12)
-cipher=AESGCM(key).encrypt(nonce,payload,new_name.removesuffix(".enc").encode())
+cipher=AESGCM(new_key).encrypt(nonce,payload,new_name.removesuffix(".enc").encode())
 new_pack=pack[:20]+nonce+cipher
 (ROOT/"db"/new_name).write_bytes(new_pack)
+idx["legacy_encryption"]={"algorithm":idx.get("alg","AES-256-GCM+gzip"),"kdf":idx.get("kdf","PBKDF2-SHA256"),"salt":idx["salt"],"iterations":iterations,"previous_latest":old_name,"note":"Historical encrypted packages remain under the previous key; retain the old passphrase securely for archival recovery."}
+idx["salt"]=new_salt.hex()
 idx["latest"]=new_name
 idx["updated"]=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
 idx["ordinal_generation_policy"]=policy
