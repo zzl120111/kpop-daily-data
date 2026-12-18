@@ -1,51 +1,66 @@
 {
-  "schema_version": "1.0.0",
-  "policy_id": "kpop-generation-standard-v1",
+  "schema_version": "1.1.0",
+  "policy_id": "kpop-generation-ordinal-v2",
   "effective_from": "2026-12-18",
-  "description": "Unofficial configurable working convention; boundaries are not an official industry standard.",
+  "description": "Ordinal generation labels. Preserve the user's established 5th/6th-generation boundaries. Earlier generation boundaries remain unassigned until explicitly defined; do not infer or shift them.",
   "date_basis": "group_official_debut_date",
   "generations": [
     {
       "number": 1,
       "label_zh": "第1代",
       "label_en": "1st Gen",
-      "start": "1996-01-01",
-      "end": "2002-12-31"
+      "start": null,
+      "end": null,
+      "status": "pending_boundary"
     },
     {
       "number": 2,
       "label_zh": "第2代",
       "label_en": "2nd Gen",
-      "start": "2003-01-01",
-      "end": "2011-12-31"
+      "start": null,
+      "end": null,
+      "status": "pending_boundary"
     },
     {
       "number": 3,
       "label_zh": "第3代",
       "label_en": "3rd Gen",
-      "start": "2012-01-01",
-      "end": "2017-12-31"
+      "start": null,
+      "end": null,
+      "status": "pending_boundary"
     },
     {
       "number": 4,
       "label_zh": "第4代",
       "label_en": "4th Gen",
-      "start": "2018-01-01",
-      "end": "2022-12-31"
+      "start": null,
+      "end": null,
+      "status": "pending_boundary"
     },
     {
       "number": 5,
       "label_zh": "第5代",
       "label_en": "5th Gen",
+      "start": "2018-01-01",
+      "end": "2022-12-31",
+      "status": "defined"
+    },
+    {
+      "number": 6,
+      "label_zh": "第6代",
+      "label_en": "6th Gen",
       "start": "2023-01-01",
-      "end": null
+      "end": null,
+      "status": "defined"
     }
   ],
   "future_generation_rule": "Add a new generation only through a reviewed policy version; do not infer from calendar year alone.",
   "unknown_date": "unverified",
+  "unassigned_date": "unverified",
   "borderline_policy": "Keep official debut date and source; mark review_required where credible sources or industry classifications conflict.",
   "legacy_mapping": {
-    "legacy_5th_2018_2022": 4,
-    "legacy_6th_2023_onward": 5
-  }
+    "legacy_5th_2018_2022": 5,
+    "legacy_6th_2023_onward": 6
+  },
+  "note": "The user has explicitly defined 5th generation as official group debut 2018-01-01 through 2022-12-31, and 6th generation as 2023-01-01 onward. Boundaries for generations 1–4 have not been supplied in the current specification and are intentionally not guessed."
 }
