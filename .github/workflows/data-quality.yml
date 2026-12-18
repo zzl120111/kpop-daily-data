@@ -51,7 +51,22 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Validate every stored observation partition
         run: |
-          find observations -type f -name '*.jsonl' -print0 | while IFS= read -r -d '' file; do
-            python tools/observation_pipeline.py "$file" --dry-run >/dev/null || exit 1
-          done
-          echo "All observation partitions passed normalization validation."
+          python - <<'PY'
+          import sys
+          from pathlib import Path
+          sys.path.insert(0, "tools")
+          from observation_pipeline import read_records, validate
+          seen = set()
+          files = sorted(Path("observations").rglob("*.jsonl"))
+          for path in files:
+              records = read_records(path)
+              errors = validate(records)
+              if errors:
+                  raise SystemExit(f"{path}: " + "; ".join(errors[:10]))
+              for row in records:
+                  oid = row["observation_id"]
+                  if oid in seen:
+                      raise SystemExit(f"duplicate observation_id across partitions: {oid}")
+                  seen.add(oid)
+          print(f"Validated {len(files)} partitions and {len(seen)} unique observations.")
+          PY
