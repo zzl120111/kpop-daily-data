@@ -23,19 +23,33 @@ PASSWORD = os.environ.get("KPD_DATA_PASSWORD", "")
 if not PASSWORD:
     raise SystemExit("Missing repository Actions secret KPD_DATA_PASSWORD; visitor access is unaffected")
 
-PACK = (ROOT / "db" / FILENAME).read_bytes()
-if PACK[:4] not in (b"KPD1", b"KPD2"):
-    raise SystemExit("Unsupported KPD package format")
 KEY = hashlib.pbkdf2_hmac(
     "sha256", PASSWORD.encode("utf-8"), bytes.fromhex(INDEX["salt"]),
     int(INDEX.get("iter", 200000)), dklen=32
 )
-PLAIN = AESGCM(KEY).decrypt(
-    PACK[20:32], PACK[32:], FILENAME.removesuffix(".enc").encode("utf-8")
-)
-if PLAIN[:2] == b"\x1f\x8b":
-    PLAIN = gzip.decompress(PLAIN)
-SOURCE = json.loads(PLAIN)
+DECRYPTED = []
+for candidate_path in sorted((ROOT / "db").glob("artists-*.enc")):
+    candidate_name = candidate_path.name
+    try:
+        pack = candidate_path.read_bytes()
+        if pack[:4] not in (b"KPD1", b"KPD2"):
+            continue
+        plain = AESGCM(KEY).decrypt(
+            pack[20:32], pack[32:], candidate_name.removesuffix(".enc").encode("utf-8")
+        )
+        if plain[:2] == b"\x1f\x8b":
+            plain = gzip.decompress(plain)
+        candidate_data = json.loads(plain)
+        if isinstance(candidate_data, dict):
+            DECRYPTED.append((int(candidate_data.get("v") or 0),
+                              str(candidate_data.get("updated") or ""),
+                              candidate_name, candidate_data))
+    except Exception:
+        # Different/obsolete package parameters are ignored; no plaintext is logged.
+        continue
+if not DECRYPTED:
+    raise SystemExit("No decryptable artists-*.enc package found with the configured backend key")
+_, _, FILENAME, SOURCE = max(DECRYPTED, key=lambda x: (x[0], x[1], x[2]))
 if not isinstance(SOURCE, dict):
     raise SystemExit("Decrypted database is not an object")
 
