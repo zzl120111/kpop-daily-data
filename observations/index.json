@@ -1,83 +1,17 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-18T08:39:15.284529+00:00",
+  "updated_at": "2026-12-18T08:45:29.180Z",
   "files": [
     {
-      "path": "2026/12/vibe.jsonl",
-      "platform_id": "vibe",
-      "records": 387,
+      "path": "2026/12/apple_music_kr.jsonl",
+      "platform_id": "apple_music_kr",
+      "records": 396,
       "min_date": "2026-12-14",
       "max_date": "2026-12-17",
       "metrics": [
         "rank"
       ],
-      "entity_count": 102
-    },
-    {
-      "path": "2026/12/spotify_kr.jsonl",
-      "platform_id": "spotify_kr",
-      "records": 398,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-17",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 124
-    },
-    {
-      "path": "2026/12/melon.jsonl",
-      "platform_id": "melon",
-      "records": 400,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-17",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 112
-    },
-    {
-      "path": "2026/12/genie.jsonl",
-      "platform_id": "genie",
-      "records": 196,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-17",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 60
-    },
-    {
-      "path": "2026/12/flo.jsonl",
-      "platform_id": "flo",
-      "records": 400,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-17",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 107
-    },
-    {
-      "path": "2026/12/circle_global.jsonl",
-      "platform_id": "circle_global",
-      "records": 36,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-17",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 10
-    },
-    {
-      "path": "2026/12/circle_chart.jsonl",
-      "platform_id": "circle_chart",
-      "records": 60,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-17",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 16
+      "entity_count": 108
     },
     {
       "path": "2026/12/bugs.jsonl",
@@ -91,15 +25,81 @@
       "entity_count": 126
     },
     {
-      "path": "2026/12/apple_music_kr.jsonl",
-      "platform_id": "apple_music_kr",
-      "records": 396,
+      "path": "2026/12/circle_chart.jsonl",
+      "platform_id": "circle_chart",
+      "records": 60,
       "min_date": "2026-12-14",
       "max_date": "2026-12-17",
       "metrics": [
         "rank"
       ],
-      "entity_count": 108
+      "entity_count": 16
+    },
+    {
+      "path": "2026/12/circle_global.jsonl",
+      "platform_id": "circle_global",
+      "records": 36,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 10
+    },
+    {
+      "path": "2026/12/flo.jsonl",
+      "platform_id": "flo",
+      "records": 400,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 107
+    },
+    {
+      "path": "2026/12/genie.jsonl",
+      "platform_id": "genie",
+      "records": 196,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 60
+    },
+    {
+      "path": "2026/12/melon.jsonl",
+      "platform_id": "melon",
+      "records": 400,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 112
+    },
+    {
+      "path": "2026/12/spotify_kr.jsonl",
+      "platform_id": "spotify_kr",
+      "records": 398,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 124
+    },
+    {
+      "path": "2026/12/vibe.jsonl",
+      "platform_id": "vibe",
+      "records": 387,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 102
     },
     {
       "path": "2026/12/youtube.jsonl",
@@ -113,6 +113,18 @@
       "entity_count": 16
     },
     {
+      "path": "archive/2026-12-08.jsonl",
+      "platform_id": "archive_snapshot",
+      "records": 944,
+      "min_date": "2026-12-08",
+      "max_date": "2026-12-08",
+      "metrics": [
+        "cumulative_streams",
+        "rank"
+      ],
+      "entity_count": 453
+    },
+    {
       "path": "2026/11/youtube.jsonl",
       "platform_id": "youtube",
       "records": 17,
@@ -124,5 +136,5 @@
       "entity_count": 10
     }
   ],
-  "note": "Recovered from archived K-PULSE daily report snapshots. Current archive coverage: chart ranks 2026-12-14 to 2026-12-17; YouTube daily-view series 2026-11-29 to 2026-12-15. These are historical snapshots, not a complete continuous backfill. No synthetic values are included."
+  "note": "Archived daily raw snapshots imported into date-partitioned files. Chart ranks and cumulative Spotify stream totals remain separate metrics; no synthetic values."
 }
