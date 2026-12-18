@@ -1,0 +1,32 @@
+name: Migrate artist generations to ordinal policy
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ordinal-generation-migration
+  cancel-in-progress: false
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: rebuild/2026-12-18
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install cryptography
+      - name: Validate policy JSON
+        run: python -m json.tool schemas/generation-policy.json >/dev/null
+      - name: Migrate encrypted artist database
+        env:
+          KPD_DATA_PASSWORD: ${{ secrets.KPD_DATA_PASSWORD }}
+        run: python tools/migrate_generation.py
+      - name: Commit migrated package and manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add db/index.json db/artists-ordinal-*.enc
+          git commit -m "data: migrate artist generation labels to ordinal policy"
+          git push origin HEAD:rebuild/2026-12-18
