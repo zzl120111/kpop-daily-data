@@ -206,6 +206,30 @@
       "collection_status": "historical_snapshot_only",
       "official_url": "https://circlechart.kr",
       "notes": "Weekly chart rank from archived report snapshots."
+    },
+    {
+      "platform_id": "spotify_global",
+      "name": "Spotify Global",
+      "region": "global",
+      "metric_types": [
+        "rank",
+        "cumulative_streams"
+      ],
+      "collection_status": "historical_snapshot_only",
+      "official_url": "https://kworb.net/spotify/country/global_daily.html",
+      "notes": "Imported from archived public chart snapshots; not a direct API feed."
+    },
+    {
+      "platform_id": "youtube_asia",
+      "name": "YouTube Asia Daily Chart",
+      "region": "global",
+      "metric_types": [
+        "rank",
+        "views"
+      ],
+      "collection_status": "historical_snapshot_only",
+      "official_url": "https://kworb.net/youtube/realtime_asian.html",
+      "notes": "Imported from archived public chart snapshots; not a direct API feed."
     }
   ]
 }
