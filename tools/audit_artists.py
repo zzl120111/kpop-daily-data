@@ -1,12 +1,12 @@
-import base64, gzip, hashlib, json, re, urllib.request
+import base64, gzip, hashlib, json, re, time, urllib.request
 from collections import Counter, defaultdict
 from pathlib import Path
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 ROOT="https://raw.githubusercontent.com/zzl120111/kpop-daily-data/main"
-INDEX=json.load(urllib.request.urlopen(ROOT+"/db/index.json"))
+INDEX=json.load(urllib.request.urlopen(ROOT+"/db/index.json?t="+str(time.time())))
 name=INDEX["latest"]
-raw=urllib.request.urlopen(ROOT+"/db/"+name).read()
+raw=urllib.request.urlopen(ROOT+"/db/"+name+"?t="+str(time.time())).read()
 assert raw[:4] in (b"KPD1",b"KPD2"), "unknown encrypted format"
 password=b"KPL-data-26x"
 salt=bytes.fromhex(INDEX["salt"])
