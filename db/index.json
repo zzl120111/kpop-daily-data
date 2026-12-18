@@ -648,5 +648,18 @@
       "legacy_5th_2018_2022": 4,
       "legacy_6th_2023_onward": 5
     }
+  },
+  "schema_version": "1.0.0",
+  "registries": {
+    "platforms": "registries/platforms.json",
+    "sources": "registries/sources.json",
+    "generation_policy": "schemas/generation-policy.json",
+    "group_overrides": "schemas/group-overrides.json"
+  },
+  "observation_contract": "schemas/observation.schema.json",
+  "entity_schemas": {
+    "group": "schemas/group.schema.json",
+    "member": "schemas/member.schema.json",
+    "song": "schemas/song.schema.json"
   }
 }
