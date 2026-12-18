@@ -38,6 +38,8 @@ for label,table in [("bk",bk),("prof",prof)]:
             if a: aliases[norm(a)].append(k)
     dup={k:sorted(set(v)) for k,v in aliases.items() if k and len(set(v))>1}
     print("ALIAS_COLLISIONS",label,len(dup),json.dumps(list(dup.items())[:50],ensure_ascii=False))
+    for alias, keys in dup.items():
+        print("DUPLICATE_DETAIL", label, alias, json.dumps({k:table[k] for k in keys if k in table},ensure_ascii=False))
     dates=Counter(str(v.get("deb") or "")[:4] for _,v in groups)
     gens=Counter(str(v.get("gen") or "") for _,v in groups)
     print("DEBUT_YEARS",label,dates.most_common(30))
