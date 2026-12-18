@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Platform registry item",
+  "type": "object",
+  "required": [
+    "platform_id",
+    "name",
+    "metric_types",
+    "collection_status",
+    "schema_version"
+  ],
+  "properties": {
+    "platform_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "region": {
+      "type": "string"
+    },
+    "metric_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "collection_status": {
+      "type": "string",
+      "enum": [
+        "automated",
+        "manual",
+        "not_connected",
+        "restricted",
+        "retired"
+      ]
+    },
+    "official_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "schema_version": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
