@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-18T08:46:04.899Z",
+  "updated_at": "2026-12-18T08:46:34.136Z",
   "files": [
     {
       "path": "2026/12/apple_music_kr.jsonl",
@@ -113,6 +113,20 @@
       "entity_count": 16
     },
     {
+      "path": "archive/2026-12-11.jsonl",
+      "platform_id": "archive_snapshot",
+      "records": 2554,
+      "min_date": "2026-11-26",
+      "max_date": "2026-12-11",
+      "metrics": [
+        "chart_score",
+        "cumulative_streams",
+        "rank",
+        "views"
+      ],
+      "entity_count": 967
+    },
+    {
       "path": "archive/2026-12-10.jsonl",
       "platform_id": "archive_snapshot",
       "records": 2498,
@@ -164,5 +178,5 @@
       "entity_count": 10
     }
   ],
-  "note": "Archived daily raw snapshots imported into date-partitioned files. Korean/global chart ranks, YouTube daily views, and cumulative Spotify totals are separate metrics. Historical coverage follows available archived dates; no synthetic values."
+  "note": "Raw archive snapshots imported. Rank, YouTube daily views, Spotify cumulative totals, and chart indices are separate metrics; no synthetic values."
 }
