@@ -1,0 +1,50 @@
+name: Public artist library integrity
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/artists/**'
+      - 'public/artist-library.json'
+      - 'public/artist-library/**'
+      - '.github/workflows/public-artist-integrity.yml'
+  workflow_dispatch:
+  schedule:
+    # 23:35 Singapore time. Audit only; never promotes source guesses.
+    - cron: '35 15 * * *'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Scan every public library shard without using secrets
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/artist-input" "$RUNNER_TEMP/artist-audit"
+          cp public/artist-library.json "$RUNNER_TEMP/artist-input/manifest.json"
+          python - "$RUNNER_TEMP/artist-input" <<'PY'
+          import json, re, shutil, sys
+          from pathlib import Path
+          dest = Path(sys.argv[1])
+          manifest = json.loads((dest / "manifest.json").read_text("utf-8"))
+          assert manifest.get("visibility") == "public"
+          for name, path in manifest["shards"].items():
+              assert re.fullmatch(r"[a-z_]+", name)
+              assert path == f"public/artist-library/{name}.json"
+              shutil.copyfile(path, dest / f"{name}.json")
+          PY
+          python tools/artists/audit_artist.py "$RUNNER_TEMP/artist-input" "$RUNNER_TEMP/artist-audit" --base-ref "$GITHUB_SHA"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-artist-integrity-audit
+          path: ${{ runner.temp }}/artist-audit/
+          if-no-files-found: error
+          retention-days: 14
