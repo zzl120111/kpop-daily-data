@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T10:20:52.551015+00:00",
+  "generated_at": "2026-12-18T10:21:19.839234+00:00",
   "source_version": 6,
   "source_updated": "2026-12-17 17:59:19",
   "tables": {
@@ -17,7 +17,7 @@
     "alias": 17,
     "generation_rules": 7,
     "generation_policy": 8,
-    "audit": 4,
+    "audit": 10,
     "entity_registry": 4
   },
   "privacy_filter": {
