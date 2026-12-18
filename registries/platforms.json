@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2026-12-18",
+  "platforms": [
+    {
+      "platform_id": "spotify",
+      "name": "Spotify",
+      "region": "global",
+      "metric_types": [
+        "rank",
+        "streams",
+        "listeners",
+        "followers"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://open.spotify.com",
+      "notes": "需确认可用 API、榜单权限与历史数据覆盖。"
+    },
+    {
+      "platform_id": "apple_music",
+      "name": "Apple Music",
+      "region": "global",
+      "metric_types": [
+        "rank",
+        "plays_if_published"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://music.apple.com",
+      "notes": "播放量并非所有地区公开。"
+    },
+    {
+      "platform_id": "youtube",
+      "name": "YouTube",
+      "region": "global",
+      "metric_types": [
+        "views",
+        "likes",
+        "comments",
+        "subscribers"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://www.youtube.com",
+      "notes": "MV、官方音频、Shorts 应分别建模。"
+    },
+    {
+      "platform_id": "melon",
+      "name": "Melon",
+      "region": "korea",
+      "metric_types": [
+        "rank",
+        "listeners_if_published",
+        "likes"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://www.melon.com"
+    },
+    {
+      "platform_id": "genie",
+      "name": "Genie",
+      "region": "korea",
+      "metric_types": [
+        "rank",
+        "plays_if_published"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://www.genie.co.kr"
+    },
+    {
+      "platform_id": "bugs",
+      "name": "Bugs!",
+      "region": "korea",
+      "metric_types": [
+        "rank"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://music.bugs.co.kr"
+    },
+    {
+      "platform_id": "flo",
+      "name": "FLO",
+      "region": "korea",
+      "metric_types": [
+        "rank"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://www.music-flo.com"
+    },
+    {
+      "platform_id": "vibe",
+      "name": "VIBE",
+      "region": "korea",
+      "metric_types": [
+        "rank"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://vibe.naver.com"
+    },
+    {
+      "platform_id": "circle_chart",
+      "name": "Circle Chart",
+      "region": "korea",
+      "metric_types": [
+        "weekly_rank",
+        "monthly_rank",
+        "streaming_index",
+        "download_index"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://circlechart.kr"
+    },
+    {
+      "platform_id": "hanteo",
+      "name": "Hanteo",
+      "region": "global",
+      "metric_types": [
+        "album_sales",
+        "daily_sales"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://www.hanteochart.com"
+    },
+    {
+      "platform_id": "instagram",
+      "name": "Instagram",
+      "region": "global",
+      "metric_types": [
+        "followers",
+        "likes",
+        "comments",
+        "posts"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://www.instagram.com"
+    },
+    {
+      "platform_id": "tiktok",
+      "name": "TikTok",
+      "region": "global",
+      "metric_types": [
+        "followers",
+        "likes",
+        "video_views",
+        "hashtags"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://www.tiktok.com"
+    },
+    {
+      "platform_id": "x",
+      "name": "X",
+      "region": "global",
+      "metric_types": [
+        "followers",
+        "likes",
+        "reposts",
+        "replies"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://x.com"
+    },
+    {
+      "platform_id": "weverse",
+      "name": "Weverse",
+      "region": "global",
+      "metric_types": [
+        "community_members",
+        "posts"
+      ],
+      "collection_status": "not_connected",
+      "official_url": "https://weverse.io"
+    }
+  ]
+}
