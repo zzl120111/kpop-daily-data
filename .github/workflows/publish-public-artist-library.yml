@@ -25,7 +25,7 @@ jobs:
         run: python -m pip install --upgrade cryptography
       - name: Decrypt and generate public JSON
         env:
-          KPD_DATA_PASSWORD: \${{ secrets.KPD_DATA_PASSWORD }}
+          KPD_DATA_PASSWORD: ${{ secrets.KPD_DATA_PASSWORD }}
         run: python tools/publish_public_artist_library.py
       - name: Commit public snapshot
         run: |
