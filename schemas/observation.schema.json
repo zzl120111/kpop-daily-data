@@ -43,7 +43,8 @@
         "listeners",
         "chart_score",
         "engagement_rate",
-        "other"
+        "other",
+        "cumulative_streams"
       ]
     },
     "value": {
