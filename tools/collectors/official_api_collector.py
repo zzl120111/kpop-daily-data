@@ -9,7 +9,7 @@ Supported:
 No HTML scraping, login automation, token bypass, or inferred play counts.
 """
 from __future__ import annotations
-import base64, hashlib, json, os, sys, urllib.error, urllib.parse, urllib.request
+import base64, hashlib, json, os, re, sys, unicodedata, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -40,22 +40,24 @@ def load_json(path, key):
     if not isinstance(rows,list): raise ValueError(f"{path}: {key} must be a list")
     return rows
 
-def apple_music(records):
-    token=os.getenv("APPLE_MUSIC_DEVELOPER_TOKEN")
-    if not token: return [],"APPLE_MUSIC_DEVELOPER_TOKEN not configured"
-    storefront=os.getenv("APPLE_MUSIC_STOREFRONT","us")
-    url=f"https://api.music.apple.com/v1/catalog/{urllib.parse.quote(storefront)}/charts?types=songs&limit=200"
-    payload=request_json(url,{"Authorization":f"Bearer {token}"})
-    by_isrc={str(x.get("isrc","")).upper():x["entity_id"] for x in records if x.get("isrc") and x.get("entity_id")}
+def apple_music_rss(records):
+    storefront=os.getenv("APPLE_MUSIC_STOREFRONT","kr").lower()
+    url=f"https://rss.applemarketingtools.com/api/v2/{urllib.parse.quote(storefront)}/music/most-played/100/songs.json"
+    payload=request_json(url)
+    def key(value):
+        value=unicodedata.normalize("NFKC",str(value or "")).casefold()
+        return re.sub(r"[^\\w]+","",value,flags=re.UNICODE)
+    mapping={}
+    for row in records:
+        if row.get("entity_id") and row.get("title") and row.get("artist"):
+            mapping[(key(row["title"]),key(row["artist"]))]=row["entity_id"]
     output=[]
-    for chart in payload.get("results",{}).get("songs",[]):
-        for rank,item in enumerate(chart.get("data",[]),start=1):
-            attrs=item.get("attributes",{})
-            isrc=str(attrs.get("isrc","")).upper()
-            entity=by_isrc.get(isrc)
-            if not entity: continue
-            output.append(observation(entity,"apple_music","rank",rank,"position","Apple Music Catalog API",attrs.get("url") or url))
-    return output,f"Apple Music chart rows matched: {len(output)}"
+    platform="apple_music_kr" if storefront=="kr" else "apple_music"
+    for rank,item in enumerate(payload.get("feed",{}).get("results",[]),start=1):
+        entity=mapping.get((key(item.get("name")),key(item.get("artistName"))))
+        if entity:
+            output.append(observation(entity,platform,"rank",rank,"position","Apple Music RSS Chart",item.get("url") or url))
+    return output,f"Apple Music RSS rows matched: {len(output)} (free public feed)"
 
 def youtube(records):
     key=os.getenv("YOUTUBE_API_KEY")
@@ -99,7 +101,7 @@ def spotify(records):
 def main():
     records=load_json(CATALOG/"tracks.json","tracks")
     observations=[]; messages=[]
-    for name,fn,args in (("apple_music",apple_music,(records,)),("youtube",youtube,(records,)),("spotify",spotify,(records,))):
+    for name,fn,args in (("apple_music_rss",apple_music_rss,(records,)),("youtube",youtube,(records,)),("spotify",spotify,(records,))):
         try:
             rows,msg=fn(*args); observations.extend(rows); messages.append(name+": "+msg)
         except urllib.error.HTTPError as e:
