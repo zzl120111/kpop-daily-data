@@ -9,7 +9,7 @@ Supported:
 No HTML scraping, login automation, token bypass, or inferred play counts.
 """
 from __future__ import annotations
-import base64, json, os, sys, urllib.error, urllib.parse, urllib.request
+import base64, hashlib, json, os, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -27,7 +27,7 @@ def request_json(url, headers=None, data=None):
         return json.loads(response.read().decode("utf-8"))
 
 def observation(entity_id,platform,metric,value,unit,source,source_url):
-    return {"observation_id":f"{platform}:{entity_id}:{metric}:{TODAY}:{str(value)}",
+    return {"observation_id":f"{platform}:{entity_id}:{metric}:{TODAY}:{hashlib.sha256(source_url.encode()).hexdigest()[:10]}:{str(value)}",
             "entity_id":entity_id,"platform_id":platform,"metric":metric,"value":value,
             "unit":unit,"event_date":TODAY,"collected_at":NOW,"source":source,
             "source_url":source_url,"status":"verified","confidence":"high",
