@@ -1,0 +1,51 @@
+import base64, gzip, hashlib, json, re, urllib.request
+from collections import Counter, defaultdict
+from pathlib import Path
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+
+ROOT="https://raw.githubusercontent.com/zzl120111/kpop-daily-data/main"
+INDEX=json.load(urllib.request.urlopen(ROOT+"/db/index.json"))
+name=INDEX["latest"]
+raw=urllib.request.urlopen(ROOT+"/db/"+name).read()
+assert raw[:4] in (b"KPD1",b"KPD2"), "unknown encrypted format"
+password=b"KPL-data-26x"
+salt=bytes.fromhex(INDEX["salt"])
+key=hashlib.pbkdf2_hmac("sha256",password,salt,INDEX["iter"],dklen=32)
+plain=AESGCM(key).decrypt(raw[20:32],raw[32:],name.removesuffix(".enc").encode())
+if plain[:2]==b"\x1f\x8b": plain=gzip.decompress(plain)
+db=json.loads(plain)
+print("PACK",name,"bytes",len(raw),"db_version",db.get("v"))
+print("TOP_KEYS",sorted(db.keys()))
+for k,v in db.items():
+    if isinstance(v,dict): print("TABLE",k,"records",len(v),"sample_keys",list(v)[:3])
+    elif isinstance(v,list): print("TABLE",k,"records",len(v),"sample",v[:1])
+    else: print("FIELD",k,type(v).__name__,str(v)[:100])
+bk=db.get("bk") or {}; prof=db.get("prof") or {}; bio=db.get("bio") or []
+print("COUNTS","bk",len(bk),"prof",len(prof),"bio",len(bio),"membk",len(db.get("membk") or {}),"naver",len(db.get("naver") or {}))
+def norm(s):
+    return re.sub(r"[^0-9a-z\u3400-\u9fff\uac00-\ud7a3]","",str(s or "").casefold())
+for label,table in [("bk",bk),("prof",prof)]:
+    groups=[]
+    for k,v in table.items():
+        if not isinstance(v,dict): continue
+        typ=str(v.get("type") or "")
+        if label=="bk" or any(x in typ.lower() for x in ("团","group","乐队","组合")):
+            groups.append((k,v))
+    print("GROUP_CANDIDATES",label,len(groups))
+    aliases=defaultdict(list)
+    for k,v in groups:
+        for a in [k,v.get("zh"),v.get("en"),*(v.get("keys") or [])]:
+            if a: aliases[norm(a)].append(k)
+    dup={k:sorted(set(v)) for k,v in aliases.items() if k and len(set(v))>1}
+    print("ALIAS_COLLISIONS",label,len(dup),json.dumps(list(dup.items())[:50],ensure_ascii=False))
+    dates=Counter(str(v.get("deb") or "")[:4] for _,v in groups)
+    gens=Counter(str(v.get("gen") or "") for _,v in groups)
+    print("DEBUT_YEARS",label,dates.most_common(30))
+    print("LEGACY_GENERATIONS",label,gens.most_common(20))
+    missing=[k for k,v in groups if not v.get("deb")]
+    print("MISSING_DEBUT",label,len(missing),missing[:80])
+    for k,v in groups:
+        if v.get("deb") and (not re.match(r"^\d{4}([-/]\d{1,2})?([-/]\d{1,2})?$",str(v["deb"]).strip())):
+            print("ODD_DEBUT",label,k,repr(v["deb"]))
+print("SAMPLE_BK",json.dumps(list(bk.items())[:5],ensure_ascii=False)[:5000])
+print("SAMPLE_PROF",json.dumps(list(prof.items())[:5],ensure_ascii=False)[:5000])
