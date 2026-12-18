@@ -1,5 +1,11 @@
 name: K-POP official platform data collection
 on:
+  push:
+    branches: [main]
+    paths:
+      - "catalog/**"
+      - "tools/collectors/**"
+      - ".github/workflows/collect-official-data.yml"
   schedule:
     - cron: "17 2 * * *"
   workflow_dispatch:
