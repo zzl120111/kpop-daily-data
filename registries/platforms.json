@@ -169,6 +169,43 @@
       ],
       "collection_status": "not_connected",
       "official_url": "https://weverse.io"
+    },
+    {
+      "platform_id": "spotify_kr",
+      "name": "Spotify Korea",
+      "region": "korea",
+      "metric_types": [
+        "rank",
+        "streams",
+        "listeners",
+        "popularity"
+      ],
+      "collection_status": "historical_snapshot_only",
+      "official_url": "https://open.spotify.com",
+      "notes": "Korean storefront chart snapshot; streams only when published by a source."
+    },
+    {
+      "platform_id": "apple_music_kr",
+      "name": "Apple Music Korea",
+      "region": "korea",
+      "metric_types": [
+        "rank",
+        "plays_if_published"
+      ],
+      "collection_status": "historical_snapshot_only",
+      "official_url": "https://music.apple.com/kr",
+      "notes": "Korean storefront chart snapshot."
+    },
+    {
+      "platform_id": "circle_global",
+      "name": "Circle Global K-pop Chart",
+      "region": "global",
+      "metric_types": [
+        "rank"
+      ],
+      "collection_status": "historical_snapshot_only",
+      "official_url": "https://circlechart.kr",
+      "notes": "Weekly chart rank from archived report snapshots."
     }
   ]
 }
