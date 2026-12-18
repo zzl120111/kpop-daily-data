@@ -287,5 +287,5 @@
       "entity_count": 10
     }
   ],
-  "note": "Deduplicated archive snapshots imported from 2026-12-08 through 2026-12-18. Each platform metric is retained separately; overlapping daily YouTube observations keep the latest captured snapshot. Spotify totals are cumulative_streams, not daily streams. No synthetic values."
+  "note": "Deduplicated archive snapshots imported from 2026-12-08 through 2026-12-18, plus live Apple Music RSS chart ranks. Platform metrics remain separate; Spotify totals are cumulative_streams, not daily streams. YouTube counts are views/views_per_day. No synthetic values."
 }
