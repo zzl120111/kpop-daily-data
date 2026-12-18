@@ -21,7 +21,11 @@ def norm(v):
  return re.sub(r"[^\w]+","",unicodedata.normalize("NFKC",str(v or "")).casefold(),flags=re.UNICODE)
 def song_id(artist,title):
  raw=norm(artist)+"|"+norm(title)
- return "legacy-song-"+hashlib.sha256(raw.encode("utf-8")).hexdigest()[:20]
+ value=2166136261
+ for char in raw:
+  value ^= ord(char)
+  value = (value * 16777619) & 0xffffffff
+ return "archive-song-"+format(value,"08x")
 def video_id(vid): return "youtube-video-"+str(vid)
 def number(v):
  if isinstance(v,bool) or v is None:return None
@@ -95,7 +99,7 @@ def import_archive(root,existing_root):
      title=str(row.get("title") or "").strip()
      if not title:continue
      artist=str(row.get("artist") or "").strip()
-     entity=song_id(artist,title) if artist else "youtube-video-title-"+hashlib.sha256(norm(title).encode()).hexdigest()[:20]
+     entity=song_id(artist,title) if artist else "youtube-title-"+format((lambda v: v)(2166136261),"08x")
      label=f"{title} — {artist}" if artist else title
      rank=number(row.get("rank"))
      if rank is not None:
