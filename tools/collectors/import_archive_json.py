@@ -18,7 +18,7 @@ PLATFORM_MAP={
 }
 SCHEMA="1.0.0"
 def norm(v):
- return re.sub(r"[^\\w]+","",unicodedata.normalize("NFKC",str(v or "")).casefold(),flags=re.UNICODE)
+ return re.sub(r"[^\w]+","",unicodedata.normalize("NFKC",str(v or "")).casefold(),flags=re.UNICODE)
 def song_id(artist,title):
  raw=norm(artist)+"|"+norm(title)
  return "legacy-song-"+hashlib.sha256(raw.encode("utf-8")).hexdigest()[:20]
