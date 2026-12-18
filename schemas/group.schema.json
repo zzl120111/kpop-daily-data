@@ -28,7 +28,7 @@
         "string",
         "null"
       ],
-      "format": "date"
+      "pattern": "^(19|20)\\\\d{2}(-\\\\d{2}(-\\\\d{2})?)?$"
     },
     "debut_date_status": {
       "type": "string",
@@ -92,6 +92,18 @@
     },
     "schema_version": {
       "type": "string"
+    },
+    "debut_date_precision": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "year",
+        "month",
+        "day",
+        null
+      ]
     }
   },
   "additionalProperties": false
