@@ -49,3 +49,9 @@ jobs:
         run: python -m py_compile tools/migrate_generation.py tools/observation_pipeline.py tools/collectors/official_api_collector.py tools/collectors/import_legacy_history.py tools/collectors/import_archive_json.py
       - name: Run observation pipeline tests
         run: python -m unittest discover -s tests -v
+      - name: Validate every stored observation partition
+        run: |
+          find observations -type f -name '*.jsonl' -print0 | while IFS= read -r -d '' file; do
+            python tools/observation_pipeline.py "$file" --dry-run >/dev/null || exit 1
+          done
+          echo "All observation partitions passed normalization validation."
