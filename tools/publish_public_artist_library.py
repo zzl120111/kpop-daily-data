@@ -272,7 +272,9 @@ if isinstance(AUDIT, dict):
         if isinstance(r, dict) and r.get("gen_scope") == "kpop_group" and r.get("gen") == "待核实"
     ]
     AUDIT["non_kpop_excluded"] = sum(1 for r in PROFILES.values() if isinstance(r, dict) and r.get("gen_scope") == "non_kpop")
-    AUDIT["note"] = POLICY["note"]\n    AUDIT["group_override_count"] = len(OVERRIDES)\n    AUDIT["review_required_groups"] = [o.get("entity_id") for o in OVERRIDES if o.get("status") == "review_required"]
+    AUDIT["note"] = POLICY["note"]
+    AUDIT["group_override_count"] = len(OVERRIDES)
+    AUDIT["review_required_groups"] = [o.get("entity_id") for o in OVERRIDES if o.get("status") == "review_required"]
     PUBLIC["audit"] = AUDIT
 
 TABLES = [
