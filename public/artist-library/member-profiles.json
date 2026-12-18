@@ -916,6 +916,64 @@
       "public_skill": null,
       "publisher": "THE MUZE Entertainment",
       "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=449638&lang=e"
+    },
+    {
+      "id": "and2ble-zhang-hao",
+      "group_id": "and2ble",
+      "group": "AND2BLE",
+      "stage": "ZHANG HAO",
+      "native": "장하오",
+      "birthday": "2000-07-25",
+      "public_skill": null,
+      "publisher": "AND2BLE 官方网站",
+      "source": "https://and2ble-official.jp/s/n219o/page/profile",
+      "aliases": [
+        "章昊"
+      ]
+    },
+    {
+      "id": "and2ble-yoo-seungeon",
+      "group_id": "and2ble",
+      "group": "AND2BLE",
+      "stage": "YOO SEUNGEON",
+      "native": "유승언",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "AND2BLE 官方网站",
+      "source": "https://and2ble-official.jp/s/n219o/page/profile"
+    },
+    {
+      "id": "and2ble-ricky",
+      "group_id": "and2ble",
+      "group": "AND2BLE",
+      "stage": "RICKY",
+      "native": "리키",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "AND2BLE 官方网站",
+      "source": "https://and2ble-official.jp/s/n219o/page/profile"
+    },
+    {
+      "id": "and2ble-kim-gyuvin",
+      "group_id": "and2ble",
+      "group": "AND2BLE",
+      "stage": "KIM GYUVIN",
+      "native": "김규빈",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "AND2BLE 官方网站",
+      "source": "https://and2ble-official.jp/s/n219o/page/profile"
+    },
+    {
+      "id": "and2ble-han-yujin",
+      "group_id": "and2ble",
+      "group": "AND2BLE",
+      "stage": "HAN YUJIN",
+      "native": "한유진",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "AND2BLE 官方网站",
+      "source": "https://and2ble-official.jp/s/n219o/page/profile"
     }
   ],
   "groups": {
@@ -1988,6 +2046,27 @@
           "date": "2021-12-01",
           "title": "ELEVEN",
           "source": "https://www.starship-ent.com/board/newrelease/466"
+        }
+      ]
+    },
+    "and2ble": {
+      "group_id": "and2ble",
+      "name": "AND2BLE",
+      "aliases": [
+        "앤더블"
+      ],
+      "anchor": "artist-and2ble",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=4934676",
+      "publisher": "YH Entertainment",
+      "roster_source": "https://and2ble-official.jp/s/n219o/page/profile",
+      "roster_label": "公开阵容（团体官网）",
+      "works": [
+        {
+          "date": "2026-05-26",
+          "title": "Sequence 01: Curiosity",
+          "source": "https://music.apple.com/us/album/sequence-01-curiosity-ep/1895917256"
         }
       ]
     }

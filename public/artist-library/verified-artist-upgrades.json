@@ -1966,6 +1966,48 @@
           "source": "https://www.melon.com/album/detail.htm?albumId=2146567"
         }
       ]
+    },
+    {
+      "id": "and2ble",
+      "display_name": "AND2BLE",
+      "aliases": [
+        "앤더블"
+      ],
+      "type": "男团",
+      "company_credit": "YH Entertainment",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "verified_work": "Sequence 01: Curiosity",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://music.apple.com/us/album/sequence-01-curiosity-ep/1895917256",
+        "https://www.melon.com/artist/detail.htm?artistId=4934676",
+        "https://and2ble-official.jp/s/n219o/page/profile"
+      ],
+      "note": "团体出道日、阵容和首张发行各有资料来源；不混同成员个人出道。",
+      "profile_key": "and2ble",
+      "bk_key": "AND2BLE",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [
+        "ZHANG HAO",
+        "YOO SEUNGEON",
+        "RICKY",
+        "KIM GYUVIN",
+        "HAN YUJIN"
+      ],
+      "roster_source": "https://and2ble-official.jp/s/n219o/page/profile",
+      "roster_label": "公开阵容（团体官网）",
+      "verified_works": [
+        {
+          "date": "2026-05-26",
+          "title": "Sequence 01: Curiosity",
+          "source": "https://music.apple.com/us/album/sequence-01-curiosity-ep/1895917256"
+        }
+      ]
     }
   ],
   "duplicate_profiles": [

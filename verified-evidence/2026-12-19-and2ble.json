@@ -1,0 +1,58 @@
+{
+  "schema": "kpulse-artist-addition-evidence.v1",
+  "group": {
+    "id": "and2ble",
+    "display_name": "AND2BLE",
+    "aliases": [
+      "앤더블"
+    ],
+    "type": "男团",
+    "company_credit": "YH Entertainment",
+    "date": "2026-05-26",
+    "date_precision": "day",
+    "verified_work": "Sequence 01: Curiosity",
+    "gen_scope": "kpop_group",
+    "generation": 5,
+    "sources": [
+      "https://music.apple.com/us/album/sequence-01-curiosity-ep/1895917256",
+      "https://www.melon.com/artist/detail.htm?artistId=4934676",
+      "https://and2ble-official.jp/s/n219o/page/profile"
+    ],
+    "note": "团体出道日、阵容和首张发行各有资料来源；不混同成员个人出道。",
+    "profile_key": "and2ble",
+    "bk_key": "AND2BLE",
+    "existing": {
+      "bk": [],
+      "prof": []
+    },
+    "official_roster": [
+      "ZHANG HAO",
+      "YOO SEUNGEON",
+      "RICKY",
+      "KIM GYUVIN",
+      "HAN YUJIN"
+    ],
+    "roster_source": "https://and2ble-official.jp/s/n219o/page/profile",
+    "roster_label": "公开阵容（团体官网）",
+    "verified_works": [
+      {
+        "date": "2026-05-26",
+        "title": "Sequence 01: Curiosity",
+        "source": "https://music.apple.com/us/album/sequence-01-curiosity-ep/1895917256"
+      }
+    ]
+  },
+  "individual_work_evidence": [
+    {
+      "display_name": "章昊",
+      "record_id": "and2ble-zhang-hao",
+      "credit": "ZHANG HAO",
+      "date": "2024-01-19",
+      "title": "I WANNA KNOW",
+      "type": "个人署名 OST",
+      "source": "https://music.apple.com/us/song/1726127048",
+      "note": "个人作品，不等同于个人正式出道，不进团体榜。"
+    }
+  ],
+  "note": "现役及历史阵容不要混算。此批仅发布新增团体与成员，不改已有团体条目。"
+}
