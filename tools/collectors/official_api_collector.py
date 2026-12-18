@@ -52,14 +52,35 @@ def apple_music_rss(records):
     mapping={}
     for row in records:
         if row.get("entity_id") and row.get("title") and row.get("artist"):
-            mapping[(key(row["title"]),key(row["artist"]))]=row["entity_id"]
+            mapping.setdefault((key(row["title"]),key(row["artist"])),set()).add(row["entity_id"])
     output=[]
     platform="apple_music_kr" if storefront=="kr" else "apple_music"
-    for rank,item in enumerate(payload.get("feed",{}).get("results",[]),start=1):
-        entity=mapping.get((key(item.get("name")),key(item.get("artistName"))))
-        if entity:
-            output.append(observation(entity,platform,"rank",rank,"position","Apple Music RSS Chart",item.get("url") or url,str(item.get("name",""))+" — "+str(item.get("artistName",""))))
-    return output,f"Apple Music RSS rows matched: {len(output)} (free public feed)"
+    feed=payload.get("feed",{})
+    actual=str(feed.get("country") or storefront).lower()
+    if actual!=storefront:
+        raise ValueError("Apple Music RSS storefront differs from requested chart")
+    results=feed.get("results",[])
+    matches=0
+    for rank,item in enumerate(results,start=1):
+        track_id=str(item.get("id") or "").strip()
+        title=str(item.get("name") or "").strip()
+        artist=str(item.get("artistName") or "").strip()
+        if not track_id.isdigit() or not title:
+            continue  # incomplete provider row; later ranks remain unchanged
+        entity="apple-song-"+track_id
+        label=f"{title} — {artist}" if artist else title
+        row=observation(entity,platform,"rank",rank,"position","Apple Music RSS Chart",
+                        item.get("url") or url,label)
+        row["storefront"]=storefront
+        row["official_chart_url"]=url
+        if feed.get("updated"):row["source_updated_at"]=str(feed["updated"])
+        linked=mapping.get((key(title),key(artist)),set())
+        if len(linked)==1:
+            row["catalog_entity_id"]=next(iter(linked))
+            matches+=1
+        output.append(row)
+    return output,(f"Apple Music RSS {storefront}: {len(output)}/{len(results)} ranked rows; "
+                   f"{matches} linked to the local catalogue (not an inclusion filter)")
 
 def youtube(records):
     key=os.getenv("YOUTUBE_API_KEY")

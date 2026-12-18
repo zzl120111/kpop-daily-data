@@ -7,6 +7,7 @@ views are stored as views. No stream/view values are inferred.
 """
 from __future__ import annotations
 import argparse, hashlib, json, re, unicodedata
+from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -38,12 +39,28 @@ def make(oid,entity,name,platform,metric,value,unit,day,source,source_url,confid
  "metric":metric,"value":value,"unit":unit,"event_date":day,
  "collected_at":datetime.fromisoformat(day).replace(tzinfo=timezone.utc).isoformat(),
  "source":source,"source_url":source_url,"status":"verified","confidence":confidence,
- "timezone":"UTC","schema_version":SCHEMA}
+ "timezone":"UTC","schema_version":SCHEMA,"collected_at_precision":"archive_date_only"}
 def read(path):
  try:return json.loads(path.read_text("utf-8"))
  except (OSError,json.JSONDecodeError):return None
+def row_signature(record):
+ return (record.get("entity_name"),record.get("value"),record.get("source_url"))
+
+def chart_slot(ordinal, raw):
+ identity = [ordinal, raw.get("title"), raw.get("artist"), raw.get("rank"), raw.get("index"), raw.get("streams")]
+ return hashlib.sha256(json.dumps(identity,ensure_ascii=False,separators=(",",":")).encode()).hexdigest()[:18]
+
 def import_archive(root,existing_root):
- root=Path(root); out={}; skipped=[]
+ root=Path(root); out={}; chart_slots=defaultdict(dict)
+ def emit_chart_slot(oid,row,ordinal,raw,week=None):
+  # Only exact repeated source rows share a slot; a song can have more than one chart entry.
+  fingerprint=chart_slot(0,raw)
+  row["source_row"]=ordinal
+  row["chart_entry_id"]=chart_slot(ordinal,raw)
+  if week is not None:
+   row["chart_period"]="weekly"
+   row["chart_week"]=week
+  chart_slots[oid].setdefault(fingerprint,row)
  for folder in sorted((root/"data").glob("20??-??-??")):
   day=folder.name
   for path in sorted(folder.glob("*.json")):
@@ -55,22 +72,22 @@ def import_archive(root,existing_root):
    source=f"Archived daily snapshot · {obj.get('chain') or obj.get('meta',{}).get('source') or stem}"
    platform=PLATFORM_MAP.get(stem)
    if platform:
-    for row in obj.get("rows",[]):
+    for ordinal,row in enumerate(obj.get("rows",[]),start=1):
      title=str(row.get("title") or "").strip();artist=str(row.get("artist") or "").strip()
-     if not title or not artist:continue
-     entity=song_id(artist,title);label=f"{title} — {artist}"
+     if not title:continue
+     entity=song_id(artist,title);label=f"{title} — {artist}" if artist else title
      rank=number(row.get("rank"))
-     if rank is not None:
+     if type(rank) is int and rank>0:
       oid=f"archive:{day}:{platform}:rank:{entity}"
-      out.setdefault(oid,make(oid,entity,label,platform,"rank",rank,"chart_position",day,source,url))
+      emit_chart_slot(oid,make(oid,entity,label,platform,"rank",rank,"chart_position",day,source,url),ordinal,row,obj.get("week"))
      streams=number(row.get("streams"))
      if streams is not None and stem.startswith("spotify_"):
       oid=f"archive:{day}:{platform}:cumulative_streams:{entity}"
-      out.setdefault(oid,make(oid,entity,label,platform,"cumulative_streams",streams,"cumulative_total",day,source,url))
+      emit_chart_slot(oid,make(oid,entity,label,platform,"cumulative_streams",streams,"cumulative_total",day,source,url),ordinal,row,obj.get("week"))
      score=number(row.get("index"))
      if score is not None:
       oid=f"archive:{day}:{platform}:chart_score:{entity}"
-      out.setdefault(oid,make(oid,entity,label,platform,"chart_score",score,"chart_index",day,source,url))
+      emit_chart_slot(oid,make(oid,entity,label,platform,"chart_score",score,"chart_index",day,source,url),ordinal,row,obj.get("week"))
    if stem=="youtube":
     for group,videos in obj.items():
      if not isinstance(videos,dict):continue
@@ -96,29 +113,51 @@ def import_archive(root,existing_root):
       oid=f"archive:{event_day}:youtube:views:{entity}"
       out.setdefault(oid,make(oid,entity,label,"youtube","views",val,"views_per_day",event_day,source,url))
    if stem=="youtube_rank":
-    for row in obj.get("rows",[]):
+    for ordinal,row in enumerate(obj.get("rows",[]),start=1):
      title=str(row.get("title") or "").strip()
      if not title:continue
      artist=str(row.get("artist") or "").strip()
      entity=song_id(artist,title) if artist else "youtube-title-"+hash32(norm(title))
      label=f"{title} — {artist}" if artist else title
      rank=number(row.get("rank"))
-     if rank is not None:
+     if type(rank) is int and rank>0:
       oid=f"archive:{day}:youtube_asia:rank:{entity}"
-      out.setdefault(oid,make(oid,entity,label,"youtube_asia","rank",rank,"chart_position",day,source,url))
+      emit_chart_slot(oid,make(oid,entity,label,"youtube_asia","rank",rank,"chart_position",day,source,url),ordinal,row)
      views=number(row.get("streams"))
      if views is not None:
       oid=f"archive:{day}:youtube_asia:views:{entity}"
-      out.setdefault(oid,make(oid,entity,label,"youtube_asia","views",views,"views_per_day",day,source,url))
+      emit_chart_slot(oid,make(oid,entity,label,"youtube_asia","views",views,"views_per_day",day,source,url),ordinal,row)
  existing=set()
- for p in Path(existing_root).rglob("*.jsonl") if Path(existing_root).exists() else []:
-  try:
-   for line in p.read_text("utf-8").splitlines():
-    if line.strip():existing.add(json.loads(line).get("observation_id"))
-  except (OSError,json.JSONDecodeError):pass
+ anchor_values=defaultdict(set)
+ for p in sorted(Path(existing_root).rglob("*.jsonl")) if Path(existing_root).exists() else []:
+  for line in p.read_text("utf-8").splitlines():
+   if not line.strip():continue
+   record=json.loads(line)
+   oid=record.get("observation_id")
+   existing.add(oid)
+   if oid in chart_slots:
+    anchor_values[oid].add(row_signature(record))
+ conflicts=[]
+ for base, group in chart_slots.items():
+  candidates=list(group.values())
+  anchors=anchor_values.get(base,set())
+  if anchors:
+   matches=[row for row in candidates if row_signature(row) in anchors]
+   if len(anchors)!=1 or not matches:
+    conflicts.append(base)
+    continue  # do not append a guessed replacement for a conflicting historical row
+   anchor=matches[0]
+  else:
+   anchor=candidates[0]
+  for row in candidates:
+   oid=base if row is anchor else f"{base}:slot:{row['chart_entry_id']}"
+   row["observation_id"]=oid
+   out[oid]=row
  rows=[r for k,r in out.items() if k not in existing]
  stats={"archive_dates":len(list((root/"data").glob("20??-??-??"))),
  "candidate_observations":len(out),"new_observations":len(rows),
+ "chart_anchor_conflicts":len(conflicts),"chart_anchor_conflict_ids":sorted(conflicts)[:20],
+ "rank_anchor_conflicts":sum(":rank:" in base for base in conflicts),
  "platforms":sorted({r["platform_id"] for r in rows}),
  "rank_records":sum(r["metric"]=="rank" for r in rows),
  "daily_view_records":sum(r["metric"]=="views" for r in rows),
