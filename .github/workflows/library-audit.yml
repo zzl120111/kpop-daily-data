@@ -16,4 +16,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install cryptography
-      - run: python tools/audit_artists.py
+      - name: Audit encrypted artist library
+        env:
+          KPD_DATA_PASSWORD: ${{ secrets.KPD_DATA_PASSWORD }}
+        run: python tools/audit_artists.py
