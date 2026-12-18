@@ -1,0 +1,49 @@
+{
+  "schema": "k-pulse-public-catalog-traversal.v1",
+  "loader_commit": "6482e43082bad38416bcc6832c56ccdb79e5f67d",
+  "method": "Every effective profile, encyclopedia record, bio, and published member record was traversed using the production merge. Existing catalog assertions were not independently reverified; missing links and normalized collisions are queues, not conclusive duplicates.",
+  "counts": {
+    "base_profiles": 507,
+    "base_encyclopedia": 84,
+    "base_bios": 479,
+    "effective_profiles": 542,
+    "effective_encyclopedia": 118,
+    "effective_bios": 479,
+    "published_member_records": 83,
+    "member_groups": 13,
+    "member_source_count": 83,
+    "member_corrections": 45,
+    "curated_overlays": 45,
+    "identical_encyclopedia_alias_rows_removed": 4,
+    "collision_buckets": 9,
+    "unlinked_bios": 1,
+    "unlinked_encyclopedia": 10
+  },
+  "profile_scope": {
+    "project_parent": 1,
+    "kpop_group": 119,
+    "unverified": 14,
+    "not_applicable": 404,
+    "non_kpop": 3,
+    "individual_artist": 1
+  },
+  "profile_gaps": {
+    "encyclopedia_link_not_found": 426,
+    "no_curated_fact_source": 497,
+    "bio_link_not_found": 51,
+    "debut_missing": 354,
+    "style_missing": 396,
+    "company_missing": 349,
+    "roster_missing": 32
+  },
+  "duplicate_member_ids": [],
+  "tables_traversed": {
+    "encyclopedia": 118,
+    "bios": 479,
+    "legacy_member_cards": 226
+  },
+  "queues": {
+    "full_audit_artifact": "catalog-traversal.json",
+    "identity_review_artifact": "verified-identity-pairs.json"
+  }
+}

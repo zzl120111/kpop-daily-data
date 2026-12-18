@@ -1,6 +1,6 @@
 {
   "schema": "k-pulse-verified-artist-upgrades.v1",
-  "base_ref": "04fb8670f32be87ec106ff1dd227bf68bdb5609b",
+  "base_ref": "69b2a60cfe6ff6ecb5e993694a0bb678986743bf",
   "records": [
     {
       "id": "hot",
@@ -1632,6 +1632,221 @@
           "date": "2025-11-04",
           "title": "The Passage",
           "source": "https://music.apple.com/us/album/the-passage-ep/1848022908"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "display_name": "SECRET",
+      "aliases": [
+        "시크릿"
+      ],
+      "type": "女团",
+      "company_credit": null,
+      "date": "2009-10-13",
+      "date_precision": "day",
+      "verified_work": "I Want You Back",
+      "gen_scope": "kpop_group",
+      "generation": 2,
+      "sources": [
+        "https://www.melon.com/album/detail.htm?albumId=689256",
+        "https://www.melon.com/artist/detail.htm?artistId=435121"
+      ],
+      "note": "出道由官方艺人介绍或出道发行资料确认。",
+      "profile_key": "secret",
+      "bk_key": "SECRET",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "roster_source": null,
+      "roster_label": null,
+      "verified_works": [
+        {
+          "date": "2009-10-13",
+          "title": "I Want You Back",
+          "source": "https://www.melon.com/album/detail.htm?albumId=689256"
+        }
+      ]
+    },
+    {
+      "id": "rainbow",
+      "display_name": "Rainbow",
+      "aliases": [
+        "레인보우"
+      ],
+      "type": "女团",
+      "company_credit": "DSP Media（出道时）",
+      "date": "2009-11-12",
+      "date_precision": "release",
+      "verified_work": "Gossip Girl",
+      "gen_scope": "kpop_group",
+      "generation": 2,
+      "sources": [
+        "https://music.apple.com/us/album/gossip-girl-ep/1393943900",
+        "https://www.melon.com/artist/album.htm?artistId=440320"
+      ],
+      "note": "可核对的早期发行，发行日期与首次出道舞台不是同一口径。",
+      "profile_key": "rainbow",
+      "bk_key": "Rainbow",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "roster_source": null,
+      "roster_label": null,
+      "verified_works": [
+        {
+          "date": "2009-11-12",
+          "title": "Gossip Girl",
+          "source": "https://music.apple.com/us/album/gossip-girl-ep/1393943900"
+        }
+      ]
+    },
+    {
+      "id": "9muses",
+      "display_name": "9MUSES",
+      "aliases": [
+        "나인뮤지스",
+        "Nine Muses"
+      ],
+      "type": "女团",
+      "company_credit": "Star Empire Entertainment（出道时）",
+      "date": "2010-08-12",
+      "date_precision": "day",
+      "verified_work": "Let's Have A Party",
+      "gen_scope": "kpop_group",
+      "generation": 2,
+      "sources": [
+        "https://www.melon.com/album/detail.htm?albumId=998568",
+        "https://www.melon.com/artist/detail.htm?artistId=465680"
+      ],
+      "note": "出道由官方艺人介绍或出道发行资料确认。",
+      "profile_key": "9muses",
+      "bk_key": "9MUSES",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "roster_source": null,
+      "roster_label": null,
+      "verified_works": [
+        {
+          "date": "2010-08-12",
+          "title": "Let's Have A Party",
+          "source": "https://www.melon.com/album/detail.htm?albumId=998568"
+        }
+      ]
+    },
+    {
+      "id": "dalshabet",
+      "display_name": "Dalshabet",
+      "aliases": [
+        "달샤벳",
+        "Dal★shabet",
+        "Dal Shabet"
+      ],
+      "type": "女团",
+      "company_credit": "Happyface Entertainment（出道时）",
+      "date": "2011-01-04",
+      "date_precision": "release",
+      "verified_work": "Supa Dupa Diva",
+      "gen_scope": "kpop_group",
+      "generation": 2,
+      "sources": [
+        "https://www.melon.com/album/detail.htm?albumId=1123990",
+        "https://www.melon.com/artist/detail.htm?artistId=514619"
+      ],
+      "note": "可核对的早期发行，发行日期与首次出道舞台不是同一口径。",
+      "profile_key": "dalshabet",
+      "bk_key": "Dalshabet",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "roster_source": null,
+      "roster_label": null,
+      "verified_works": [
+        {
+          "date": "2011-01-04",
+          "title": "Supa Dupa Diva",
+          "source": "https://www.melon.com/album/detail.htm?albumId=1123990"
+        }
+      ]
+    },
+    {
+      "id": "girl's day",
+      "display_name": "Girl's Day",
+      "aliases": [
+        "걸스데이",
+        "Girls Day"
+      ],
+      "type": "女团",
+      "company_credit": null,
+      "date": "2010-07-09",
+      "date_precision": "day",
+      "verified_work": "Girl's Day Party #1",
+      "gen_scope": "kpop_group",
+      "generation": 2,
+      "sources": [
+        "https://www.greenuniversemusic.com/release/girl%27s-day-party-%231",
+        "https://www.melon.com/artist/detail.htm?artistId=482762"
+      ],
+      "note": "出道由官方艺人介绍或出道发行资料确认。",
+      "profile_key": "girl's day",
+      "bk_key": "Girl's Day",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "roster_source": null,
+      "roster_label": null,
+      "verified_works": [
+        {
+          "date": "2010-07-09",
+          "title": "Girl's Day Party #1",
+          "source": "https://www.greenuniversemusic.com/release/girl%27s-day-party-%231"
+        }
+      ]
+    },
+    {
+      "id": "miss a",
+      "display_name": "miss A",
+      "aliases": [
+        "미쓰에이",
+        "미쓰 에이"
+      ],
+      "type": "女团",
+      "company_credit": "JYP Entertainment（出道时）",
+      "date": "2010-07-01",
+      "date_precision": "day",
+      "verified_work": "Bad But Good",
+      "gen_scope": "kpop_group",
+      "generation": 2,
+      "sources": [
+        "https://artsandculture.google.com/asset/miss-a-1st-album-%E3%80%8Abad-but-good%E3%80%8B/iQGRDPu4nXo0ug",
+        "https://www.melon.com/artist/detail.htm?artistId=481481"
+      ],
+      "note": "出道由官方艺人介绍或出道发行资料确认。",
+      "profile_key": "miss a",
+      "bk_key": "miss A",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "roster_source": null,
+      "roster_label": null,
+      "verified_works": [
+        {
+          "date": "2010-07-01",
+          "title": "Bad But Good",
+          "source": "https://artsandculture.google.com/asset/miss-a-1st-album-%E3%80%8Abad-but-good%E3%80%8B/iQGRDPu4nXo0ug"
         }
       ]
     }

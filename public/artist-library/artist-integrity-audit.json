@@ -1,6 +1,6 @@
 {
   "schema": "k-pulse-artist-integrity-audit.v1",
-  "base_ref": "04fb8670f32be87ec106ff1dd227bf68bdb5609b",
+  "base_ref": "69b2a60cfe6ff6ecb5e993694a0bb678986743bf",
   "source_shards": 15,
   "table_records": {
     "artist_profiles": 507,
@@ -123,9 +123,9 @@
   ],
   "invalid_song_positions": [],
   "confirmed_duplicate_profile_rows": 4,
-  "covered_facts": 45,
-  "verified_catalog_works": 42,
-  "new_profile_rows": 35,
+  "covered_facts": 51,
+  "verified_catalog_works": 48,
+  "new_profile_rows": 41,
   "notes": [
     "Checks cover all public shards. Findings are candidates, not automatic merges or case-by-case re-verification.",
     "Only sourced records in the accompanying overlay are changed in the official report library.",

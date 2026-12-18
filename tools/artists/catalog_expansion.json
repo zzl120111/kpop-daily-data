@@ -611,5 +611,136 @@
       "source": "https://www.fnfent.com/sub/artist/artist_view.html?artist_idx=40",
       "label": "公司官网列示"
     }
+  },
+  {
+    "id": "secret",
+    "name": "SECRET",
+    "aliases": [
+      "시크릿"
+    ],
+    "kind": "女团",
+    "co": "",
+    "date": "2009-10-13",
+    "precision": "day",
+    "works": [
+      {
+        "date": "2009-10-13",
+        "title": "I Want You Back",
+        "source": "https://www.melon.com/album/detail.htm?albumId=689256"
+      }
+    ],
+    "additional": [
+      "https://www.melon.com/artist/detail.htm?artistId=435121"
+    ]
+  },
+  {
+    "id": "rainbow",
+    "name": "Rainbow",
+    "aliases": [
+      "레인보우"
+    ],
+    "kind": "女团",
+    "co": "DSP Media（出道时）",
+    "date": "2009-11-12",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2009-11-12",
+        "title": "Gossip Girl",
+        "source": "https://music.apple.com/us/album/gossip-girl-ep/1393943900"
+      }
+    ],
+    "additional": [
+      "https://www.melon.com/artist/album.htm?artistId=440320"
+    ]
+  },
+  {
+    "id": "9muses",
+    "name": "9MUSES",
+    "aliases": [
+      "나인뮤지스",
+      "Nine Muses"
+    ],
+    "kind": "女团",
+    "co": "Star Empire Entertainment（出道时）",
+    "date": "2010-08-12",
+    "precision": "day",
+    "works": [
+      {
+        "date": "2010-08-12",
+        "title": "Let's Have A Party",
+        "source": "https://www.melon.com/album/detail.htm?albumId=998568"
+      }
+    ],
+    "additional": [
+      "https://www.melon.com/artist/detail.htm?artistId=465680"
+    ]
+  },
+  {
+    "id": "dalshabet",
+    "name": "Dalshabet",
+    "aliases": [
+      "달샤벳",
+      "Dal★shabet",
+      "Dal Shabet"
+    ],
+    "kind": "女团",
+    "co": "Happyface Entertainment（出道时）",
+    "date": "2011-01-04",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2011-01-04",
+        "title": "Supa Dupa Diva",
+        "source": "https://www.melon.com/album/detail.htm?albumId=1123990"
+      }
+    ],
+    "additional": [
+      "https://www.melon.com/artist/detail.htm?artistId=514619"
+    ]
+  },
+  {
+    "id": "girl's day",
+    "name": "Girl's Day",
+    "aliases": [
+      "걸스데이",
+      "Girls Day"
+    ],
+    "kind": "女团",
+    "co": "",
+    "date": "2010-07-09",
+    "precision": "day",
+    "works": [
+      {
+        "date": "2010-07-09",
+        "title": "Girl's Day Party #1",
+        "source": "https://www.greenuniversemusic.com/release/girl%27s-day-party-%231"
+      }
+    ],
+    "additional": [
+      "https://www.melon.com/artist/detail.htm?artistId=482762"
+    ]
+  },
+  {
+    "id": "miss a",
+    "name": "miss A",
+    "aliases": [
+      "미쓰에이",
+      "미쓰 에이"
+    ],
+    "kind": "女团",
+    "co": "JYP Entertainment（出道时）",
+    "date": "2010-07-01",
+    "precision": "day",
+    "works": [
+      {
+        "date": "2010-07-01",
+        "title": "Bad But Good",
+        "source": "https://artsandculture.google.com/asset/miss-a-1st-album-%E3%80%8Abad-but-good%E3%80%8B/iQGRDPu4nXo0ug"
+      }
+    ],
+    "additional": [
+      "https://www.melon.com/artist/detail.htm?artistId=481481"
+    ]
   }
 ]

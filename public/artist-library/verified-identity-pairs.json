@@ -1,0 +1,15 @@
+{
+  "schema": "k-pulse-verified-profile-alias-review.v1",
+  "scope": "Aliases identify the same artist in each pair; conflicting agency, debut and style fields are not certified. Do not bulk overwrite them.",
+  "records": [
+    {"canonical":"Lim Young Woong","profile_keys":["임영웅","lim young woong"],"source":"https://www.youtube.com/watch?v=4jXLHKMRA-E","evidence":"Official Artist Channel bilingually credits HERO."},
+    {"canonical":"Sung Si Kyung","profile_keys":["성시경","sung si kyung"],"source":"https://ssk-purpleocean.kr/profiles/","evidence":"Official Korean fan club profile presents both scripts."},
+    {"canonical":"LEE MU JIN","profile_keys":["이무진","lee mu jin"],"source":"https://www.youtube.com/watch?v=PlR9kLLr0IA","evidence":"Label’s bilingual official music-video credit."},
+    {"canonical":"Paul Kim","profile_keys":["폴킴","paul kim"],"source":"https://music.bugs.co.kr/artist/80178689","evidence":"Bugs artist ID explicitly credits 폴킴(Paul Kim)."},
+    {"canonical":"JANNABI","profile_keys":["잔나비","jannabi"],"source":"https://www.youtube.com/channel/UCMIUx2zV4VvZGyrt4CetTbA","evidence":"Official Artist Channel name uses both scripts."},
+    {"canonical":"Heize","profile_keys":["헤이즈","heize"],"source":"https://www.youtube.com/channel/UCsXigGjbC_l4ttk-oahTfVg","evidence":"Official Artist Channel confirms both scripts; no agency recency claim."},
+    {"canonical":"Dynamicduo","profile_keys":["dynamicduo","다이나믹 듀오 (dynamic duo)"],"source":"https://www.amoebaculture.com/artists/67?lang=ko","evidence":"Label artist 67 credits 다이나믹 듀오(Dynamicduo)."},
+    {"canonical":"Yerin Baek","profile_keys":["백예린","yerin baek"],"source":"https://music.bugs.co.kr/artist/80137177","evidence":"Bugs artist ID credits 백예린 (Yerin Baek)."},
+    {"canonical":"Jung Seung Hwan","profile_keys":["정승환","jung seung hwan"],"source":"https://antenna.co.kr/JungSeungHwan","evidence":"Historical artist page establishes both names; no active contract claim."}
+  ]
+}
