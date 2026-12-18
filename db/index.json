@@ -1,24 +1,47 @@
 {
- "updated": "2026-12-18 12:12:34",
- "latest": "artists-20261218-121234.enc",
- "n": 2,
- "v": 6,
- "entries": {
-  "bio": 489,
-  "prof": 510,
-  "ex": 86,
-  "memx": 98,
-  "bk": 84,
-  "naver": 365,
-  "membk": 219,
-  "mchg": 3,
-  "songs": 2
- },
- "alg": "AES-256-GCM+gzip",
- "kdf": "PBKDF2-SHA256",
- "iter": 200000,
- "salt": "9f2c1b7a54e0d83c6a91f0b45d7e2a18",
- "raw_base": "https://raw.githubusercontent.com/zzl120111/kpop-daily-data/main/db",
- "reports": "reports-20261211-205546.enc",
- "reports_updated": "2026-12-11 20:55:46"
+  "updated": "2026-12-18",
+  "latest": "artists-20261218-121234.enc",
+  "n": 2,
+  "v": 6,
+  "entries": {
+    "bio": 489,
+    "prof": 510,
+    "ex": 86,
+    "memx": 98,
+    "bk": 84,
+    "naver": 365,
+    "membk": 219,
+    "mchg": 3,
+    "songs": 2
+  },
+  "alg": "AES-256-GCM+gzip",
+  "kdf": "PBKDF2-SHA256",
+  "iter": 200000,
+  "salt": "9f2c1b7a54e0d83c6a91f0b45d7e2a18",
+  "raw_base": "https://raw.githubusercontent.com/zzl120111/kpop-daily-data/main/db",
+  "reports": "reports-20261211-205546.enc",
+  "reports_updated": "2026-12-11 20:55:46",
+  "generation_policy": {
+    "version": "2.0",
+    "basis": "official_group_debut_date",
+    "fifth_start": "2018-01-01",
+    "fifth_end": "2022-12-31",
+    "sixth_start": "2023-01-01",
+    "pre_fifth": "before 2018-01-01",
+    "soloists": "not_assigned",
+    "unknown": "待核实",
+    "classification_source": "artist record debut/deb field; no inferred generation labels",
+    "note": "K-PULSE user-defined date-based generation rule. This policy is consumed by the main program when decrypting the artist database."
+  },
+  "artist_library_audit": {
+    "version": "1.0",
+    "normalization": "NFKC lowercase alphanumeric/Korean/Han alias keys",
+    "duplicate_policy": "merge aliases under one canonical entity; report conflicting generation aliases",
+    "required_fields": [
+      "name",
+      "type",
+      "official debut date for group classification"
+    ],
+    "last_rule_sync": "2026-12-18"
+  }
 }
