@@ -53,6 +53,7 @@ for r in catalog:
     note = ('可核对的早期发行，发行日期与首次出道舞台不是同一口径。' if precision == 'release' else
             '仅记录来源能确认的年份，不推定具体月日。' if precision == 'year' else
             '出道由官方艺人介绍或出道发行资料确认。')
+    note = r.get('note') or note
     if r['id'] in ('jinusean','1tym'): note += '收录韩国嘻哈活动资料；暂不强行套偶像团体代际。'
     if r['id'] == '82major': note += '先行曲和单曲专辑分别列示。'
     rows.append((r['id'],r['name'],r['aliases'],r['kind'],r['co'],r['date'],precision,r['works'][0]['title'],list(dict.fromkeys(sources)),note))

@@ -742,5 +742,82 @@
     "additional": [
       "https://www.melon.com/artist/detail.htm?artistId=481481"
     ]
+  },
+  {
+    "id": "after school",
+    "name": "AFTER SCHOOL",
+    "aliases": [
+      "애프터스쿨"
+    ],
+    "kind": "女团",
+    "co": "PLEDIS Entertainment（出道时）",
+    "date": "2009-01-15",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2009-01-15",
+        "title": "New Schoolgirl",
+        "source": "https://www.melon.com/album/detail.htm?albumId=470153"
+      }
+    ],
+    "additional": [
+      "https://www.melon.com/artist/detail.htm?artistId=322666"
+    ],
+    "note": "采用韩国首支单曲发行日，不把音源发行与初舞台混为一谈；未核定现役阵容。"
+  },
+  {
+    "id": "bbgirls",
+    "name": "BBGIRLS",
+    "aliases": [
+      "브브걸",
+      "BB Girls",
+      "Brave Girls",
+      "브레이브걸스",
+      "브레이브 걸스"
+    ],
+    "kind": "女团",
+    "co": "Brave Entertainment（出道时）",
+    "date": "2011-04-08",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2011-04-08",
+        "title": "Brave Girls : The Difference",
+        "source": "https://music.apple.com/us/album/brave-girls-the-difference-ep/1680173699"
+      },
+      {
+        "date": "2023-08-03",
+        "title": "ONE MORE TIME",
+        "source": "https://www.youtube.com/watch?v=lTkduj1vW7g"
+      }
+    ],
+    "additional": [
+      "https://www.melon.com/artist/detail.htm?artistId=531700",
+      "https://en.yna.co.kr/view/AEN20230530003300315",
+      "https://www.melon.com/musicstory/inform.htm?mstorySeq=14001"
+    ],
+    "note": "2011 年以 Brave Girls 名义发行出道作品；2023 年以 BBGIRLS 名义回归。同一团的更名不重置初次出道日期和代际；未核定现任经纪公司或阵容。"
+  },
+  {
+    "id": "fiestar",
+    "name": "FIESTAR",
+    "aliases": [
+      "피에스타"
+    ],
+    "kind": "女团",
+    "co": "LOEN Entertainment（出道时）",
+    "date": "2012-08-31",
+    "precision": "day",
+    "works": [
+      {
+        "date": "2012-08-31",
+        "title": "VISTA",
+        "source": "https://www.melon.com/album/detail.htm?albumId=2146567"
+      }
+    ],
+    "additional": [
+      "https://www.melon.com/artist/detail.htm?artistId=686679"
+    ],
+    "note": "出道单曲为《VISTA》；《Wicked》为先行公开曲，不用先行曲日期替代正式出道日期。"
   }
 ]

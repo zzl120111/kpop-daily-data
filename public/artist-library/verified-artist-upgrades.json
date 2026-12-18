@@ -1,6 +1,6 @@
 {
   "schema": "k-pulse-verified-artist-upgrades.v1",
-  "base_ref": "69b2a60cfe6ff6ecb5e993694a0bb678986743bf",
+  "base_ref": "dc6ef0f068b53e21761989f3beea3bfdd31b5f15",
   "records": [
     {
       "id": "hot",
@@ -1847,6 +1847,123 @@
           "date": "2010-07-01",
           "title": "Bad But Good",
           "source": "https://artsandculture.google.com/asset/miss-a-1st-album-%E3%80%8Abad-but-good%E3%80%8B/iQGRDPu4nXo0ug"
+        }
+      ]
+    },
+    {
+      "id": "after school",
+      "display_name": "AFTER SCHOOL",
+      "aliases": [
+        "애프터스쿨"
+      ],
+      "type": "女团",
+      "company_credit": "PLEDIS Entertainment（出道时）",
+      "date": "2009-01-15",
+      "date_precision": "release",
+      "verified_work": "New Schoolgirl",
+      "gen_scope": "kpop_group",
+      "generation": 2,
+      "sources": [
+        "https://www.melon.com/album/detail.htm?albumId=470153",
+        "https://www.melon.com/artist/detail.htm?artistId=322666"
+      ],
+      "note": "采用韩国首支单曲发行日，不把音源发行与初舞台混为一谈；未核定现役阵容。",
+      "profile_key": "after school",
+      "bk_key": "AFTER SCHOOL",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "roster_source": null,
+      "roster_label": null,
+      "verified_works": [
+        {
+          "date": "2009-01-15",
+          "title": "New Schoolgirl",
+          "source": "https://www.melon.com/album/detail.htm?albumId=470153"
+        }
+      ]
+    },
+    {
+      "id": "bbgirls",
+      "display_name": "BBGIRLS",
+      "aliases": [
+        "브브걸",
+        "BB Girls",
+        "Brave Girls",
+        "브레이브걸스",
+        "브레이브 걸스"
+      ],
+      "type": "女团",
+      "company_credit": "Brave Entertainment（出道时）",
+      "date": "2011-04-08",
+      "date_precision": "release",
+      "verified_work": "Brave Girls : The Difference",
+      "gen_scope": "kpop_group",
+      "generation": 2,
+      "sources": [
+        "https://music.apple.com/us/album/brave-girls-the-difference-ep/1680173699",
+        "https://www.youtube.com/watch?v=lTkduj1vW7g",
+        "https://www.melon.com/artist/detail.htm?artistId=531700",
+        "https://en.yna.co.kr/view/AEN20230530003300315",
+        "https://www.melon.com/musicstory/inform.htm?mstorySeq=14001"
+      ],
+      "note": "2011 年以 Brave Girls 名义发行出道作品；2023 年以 BBGIRLS 名义回归。同一团的更名不重置初次出道日期和代际；未核定现任经纪公司或阵容。",
+      "profile_key": "bbgirls",
+      "bk_key": "BBGIRLS",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "roster_source": null,
+      "roster_label": null,
+      "verified_works": [
+        {
+          "date": "2011-04-08",
+          "title": "Brave Girls : The Difference",
+          "source": "https://music.apple.com/us/album/brave-girls-the-difference-ep/1680173699"
+        },
+        {
+          "date": "2023-08-03",
+          "title": "ONE MORE TIME",
+          "source": "https://www.youtube.com/watch?v=lTkduj1vW7g"
+        }
+      ]
+    },
+    {
+      "id": "fiestar",
+      "display_name": "FIESTAR",
+      "aliases": [
+        "피에스타"
+      ],
+      "type": "女团",
+      "company_credit": "LOEN Entertainment（出道时）",
+      "date": "2012-08-31",
+      "date_precision": "day",
+      "verified_work": "VISTA",
+      "gen_scope": "kpop_group",
+      "generation": 3,
+      "sources": [
+        "https://www.melon.com/album/detail.htm?albumId=2146567",
+        "https://www.melon.com/artist/detail.htm?artistId=686679"
+      ],
+      "note": "出道单曲为《VISTA》；《Wicked》为先行公开曲，不用先行曲日期替代正式出道日期。",
+      "profile_key": "fiestar",
+      "bk_key": "FIESTAR",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "roster_source": null,
+      "roster_label": null,
+      "verified_works": [
+        {
+          "date": "2012-08-31",
+          "title": "VISTA",
+          "source": "https://www.melon.com/album/detail.htm?albumId=2146567"
         }
       ]
     }
