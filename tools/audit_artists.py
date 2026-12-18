@@ -15,6 +15,8 @@ plain=AESGCM(key).decrypt(raw[20:32],raw[32:],name.removesuffix(".enc").encode()
 if plain[:2]==b"\x1f\x8b": plain=gzip.decompress(plain)
 db=json.loads(plain)
 print("PACK",name,"bytes",len(raw),"db_version",db.get("v"))
+print("MANIFEST_GENERATION_POLICY",json.dumps(INDEX.get("generation_policy",{}),ensure_ascii=False))
+print("MANIFEST_DATA_QUALITY",json.dumps(INDEX.get("data_quality",{}),ensure_ascii=False))
 print("TOP_KEYS",sorted(db.keys()))
 for k,v in db.items():
     if isinstance(v,dict): print("TABLE",k,"records",len(v),"sample_keys",list(v)[:3])
