@@ -24,7 +24,6 @@ jobs:
           python-version: "3.12"
       - name: Collect from official APIs
         env:
-          APPLE_MUSIC_DEVELOPER_TOKEN: ${{ secrets.APPLE_MUSIC_DEVELOPER_TOKEN }}
           APPLE_MUSIC_STOREFRONT: ${{ vars.APPLE_MUSIC_STOREFRONT || 'us' }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
