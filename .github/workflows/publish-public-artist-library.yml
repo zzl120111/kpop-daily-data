@@ -18,23 +18,43 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check backend publishing credential
+        id: backend
+        env:
+          KPD_DATA_PASSWORD: ${{ secrets.KPD_DATA_PASSWORD }}
+        shell: bash
+        run: |
+          if [ -n "$KPD_DATA_PASSWORD" ]; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            {
+              echo "## Public artist library"
+              echo "The current public snapshot remains available. Automatic refresh from the encrypted source was skipped because the backend Actions secret KPD_DATA_PASSWORD is not configured."
+              echo "This does not affect public website access; visitors never decrypt or enter a password."
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.backend.outputs.available == 'true'
         with:
           python-version: "3.12"
       - name: Install decryption dependency
+        if: steps.backend.outputs.available == 'true'
         run: python -m pip install --upgrade cryptography
-      - name: Decrypt and generate public JSON
+      - name: Decrypt and generate public JSON shards
+        if: steps.backend.outputs.available == 'true'
         env:
           KPD_DATA_PASSWORD: ${{ secrets.KPD_DATA_PASSWORD }}
         run: python tools/publish_public_artist_library.py
       - name: Commit public snapshot
+        if: steps.backend.outputs.available == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/artist-library.json public/artist-library-manifest.json
+          git add public/artist-library.json public/artist-library-manifest.json public/artist-library/
           if git diff --cached --quiet; then
             echo "Public artist library is already up to date."
           else
-            git commit -m "publish: refresh public artist library JSON"
+            git commit -m "publish: refresh public artist library JSON shards"
             git push
           fi
