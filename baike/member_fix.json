@@ -1,0 +1,567 @@
+{
+  "schema": "k-pulse-member-fix.v1",
+  "status": "verified-display-only",
+  "fix": {
+    "Lily@nmixx": {
+      "group": "nmixx",
+      "stage_name": "LILY",
+      "native_stage_name": "릴리",
+      "legacy_lookup_aliases": [
+        "Lily",
+        "朴珍"
+      ],
+      "source": "https://nmixx.jype.com/profile"
+    },
+    "吴海嫄@nmixx": {
+      "group": "nmixx",
+      "stage_name": "HAEWON",
+      "native_stage_name": "해원",
+      "legacy_lookup_aliases": [
+        "吴海嫄",
+        "吳海嫄",
+        "Haewon"
+      ],
+      "source": "https://nmixx.jype.com/profile"
+    },
+    "薛仑娥@nmixx": {
+      "group": "nmixx",
+      "stage_name": "SULLYOON",
+      "native_stage_name": "설윤",
+      "legacy_lookup_aliases": [
+        "薛仑娥",
+        "薛侖娥",
+        "薛允雅",
+        "雪允",
+        "Seol Yoona"
+      ],
+      "source": "https://nmixx.jype.com/profile"
+    },
+    "裴真率@nmixx": {
+      "group": "nmixx",
+      "stage_name": "BAE",
+      "native_stage_name": "배이",
+      "legacy_lookup_aliases": [
+        "裴真率",
+        "Bae"
+      ],
+      "source": "https://nmixx.jype.com/profile"
+    },
+    "金智友@nmixx": {
+      "group": "nmixx",
+      "stage_name": "JIWOO",
+      "native_stage_name": "지우",
+      "legacy_lookup_aliases": [
+        "金智友",
+        "Jiwoo"
+      ],
+      "source": "https://nmixx.jype.com/profile"
+    },
+    "张圭珍@nmixx": {
+      "group": "nmixx",
+      "stage_name": "KYUJIN",
+      "native_stage_name": "규진",
+      "legacy_lookup_aliases": [
+        "张圭珍",
+        "張圭珍",
+        "Kyujin"
+      ],
+      "source": "https://nmixx.jype.com/profile"
+    },
+    "安宥真@ive": {
+      "group": "ive",
+      "stage_name": "ANYUJIN",
+      "native_stage_name": "안유진",
+      "legacy_lookup_aliases": [
+        "安宥真",
+        "安俞真",
+        "Yujin",
+        "An Yujin"
+      ],
+      "source": "https://www.starship-ent.com/musician/ive?tab=1"
+    },
+    "金秋天@ive": {
+      "group": "ive",
+      "stage_name": "GAEUL",
+      "native_stage_name": "가을",
+      "legacy_lookup_aliases": [
+        "金秋天",
+        "Gaeul"
+      ],
+      "source": "https://www.starship-ent.com/musician/ive?tab=1"
+    },
+    "直井怜@ive": {
+      "group": "ive",
+      "stage_name": "REI",
+      "native_stage_name": "레이",
+      "legacy_lookup_aliases": [
+        "直井怜",
+        "Rei"
+      ],
+      "source": "https://www.starship-ent.com/musician/ive?tab=1"
+    },
+    "张元英@ive": {
+      "group": "ive",
+      "stage_name": "JANGWONYOUNG",
+      "native_stage_name": "장원영",
+      "legacy_lookup_aliases": [
+        "张元英",
+        "张员瑛",
+        "張員瑛",
+        "Wonyoung",
+        "Jang Wonyoung"
+      ],
+      "source": "https://www.starship-ent.com/musician/ive?tab=1"
+    },
+    "金志垣@ive": {
+      "group": "ive",
+      "stage_name": "LIZ",
+      "native_stage_name": "리즈",
+      "legacy_lookup_aliases": [
+        "金志垣",
+        "Liz"
+      ],
+      "source": "https://www.starship-ent.com/musician/ive?tab=1"
+    },
+    "李贤瑞@ive": {
+      "group": "ive",
+      "stage_name": "LEESEO",
+      "native_stage_name": "이서",
+      "legacy_lookup_aliases": [
+        "李贤瑞",
+        "李賢瑞",
+        "Leeseo"
+      ],
+      "source": "https://www.starship-ent.com/musician/ive?tab=1"
+    },
+    "卢玧我@illit": {
+      "group": "illit",
+      "stage_name": "YUNAH",
+      "native_stage_name": "윤아",
+      "legacy_lookup_aliases": [
+        "卢玧我",
+        "盧玧我",
+        "Yunah"
+      ],
+      "source": "https://beliftlab.com/artist/profile/ILLIT?lang=en"
+    },
+    "朴慜柱@illit": {
+      "group": "illit",
+      "stage_name": "MINJU",
+      "native_stage_name": "민주",
+      "legacy_lookup_aliases": [
+        "朴慜柱",
+        "Minju"
+      ],
+      "source": "https://beliftlab.com/artist/profile/ILLIT?lang=en"
+    },
+    "境萌花@illit": {
+      "group": "illit",
+      "stage_name": "MOKA",
+      "native_stage_name": "모카",
+      "legacy_lookup_aliases": [
+        "境萌花",
+        "Moka"
+      ],
+      "source": "https://beliftlab.com/artist/profile/ILLIT?lang=en"
+    },
+    "李沅禧@illit": {
+      "group": "illit",
+      "stage_name": "WONHEE",
+      "native_stage_name": "원희",
+      "legacy_lookup_aliases": [
+        "李沅禧",
+        "Wonhee"
+      ],
+      "source": "https://beliftlab.com/artist/profile/ILLIT?lang=en"
+    },
+    "外园彩羽@illit": {
+      "group": "illit",
+      "stage_name": "IROHA",
+      "native_stage_name": "이로하",
+      "legacy_lookup_aliases": [
+        "外园彩羽",
+        "外園彩羽",
+        "Iroha"
+      ],
+      "source": "https://beliftlab.com/artist/profile/ILLIT?lang=en"
+    },
+    "Martin@cortis": {
+      "group": "cortis",
+      "stage_name": "MARTIN",
+      "native_stage_name": null,
+      "legacy_lookup_aliases": [
+        "Martin",
+        "马丁"
+      ],
+      "source": "https://ibighit.com/en/cortis/profile/"
+    },
+    "James@cortis": {
+      "group": "cortis",
+      "stage_name": "JAMES",
+      "native_stage_name": null,
+      "legacy_lookup_aliases": [
+        "James",
+        "赵雨凡",
+        "赵宇凡"
+      ],
+      "source": "https://ibighit.com/en/cortis/profile/"
+    },
+    "Juhoon@cortis": {
+      "group": "cortis",
+      "stage_name": "JUHOON",
+      "native_stage_name": null,
+      "legacy_lookup_aliases": [
+        "Juhoon",
+        "金主训"
+      ],
+      "source": "https://ibighit.com/en/cortis/profile/"
+    },
+    "Seonghyeon@cortis": {
+      "group": "cortis",
+      "stage_name": "SEONGHYEON",
+      "native_stage_name": null,
+      "legacy_lookup_aliases": [
+        "Seonghyeon",
+        "严成玹"
+      ],
+      "source": "https://ibighit.com/en/cortis/profile/"
+    },
+    "Keonho@cortis": {
+      "group": "cortis",
+      "stage_name": "KEONHO",
+      "native_stage_name": null,
+      "legacy_lookup_aliases": [
+        "Keonho",
+        "安乾镐"
+      ],
+      "source": "https://ibighit.com/en/cortis/profile/"
+    },
+    "Jiyu@kiiikiii": {
+      "group": "kiiikiii",
+      "stage_name": "JIYU",
+      "native_stage_name": "지유",
+      "legacy_lookup_aliases": [
+        "Jiyu",
+        "徐知裕"
+      ],
+      "source": "https://www.starship-ent.com/musician/kiiikiii?page=1&tab=1"
+    },
+    "Leesol@kiiikiii": {
+      "group": "kiiikiii",
+      "stage_name": "LEESOL",
+      "native_stage_name": "이솔",
+      "legacy_lookup_aliases": [
+        "Leesol",
+        "李修旻"
+      ],
+      "source": "https://www.starship-ent.com/musician/kiiikiii?page=1&tab=1"
+    },
+    "Sui@kiiikiii": {
+      "group": "kiiikiii",
+      "stage_name": "SUI",
+      "native_stage_name": "수이",
+      "legacy_lookup_aliases": [
+        "Sui",
+        "李守彬"
+      ],
+      "source": "https://www.starship-ent.com/musician/kiiikiii?page=1&tab=1"
+    },
+    "Haum@kiiikiii": {
+      "group": "kiiikiii",
+      "stage_name": "HAUM",
+      "native_stage_name": "하음",
+      "legacy_lookup_aliases": [
+        "Haum",
+        "郭河音"
+      ],
+      "source": "https://www.starship-ent.com/musician/kiiikiii?page=1&tab=1"
+    },
+    "Kya@kiiikiii": {
+      "group": "kiiikiii",
+      "stage_name": "KYA",
+      "native_stage_name": "키야",
+      "legacy_lookup_aliases": [
+        "Kya",
+        "朴祉禹"
+      ],
+      "source": "https://www.starship-ent.com/musician/kiiikiii?page=1&tab=1"
+    },
+    "Woni@rescene": {
+      "group": "rescene",
+      "stage_name": "Woni",
+      "native_stage_name": "원이",
+      "legacy_lookup_aliases": [
+        "Woni",
+        "郑沅伊"
+      ],
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=449638&lang=e"
+    },
+    "Liv@rescene": {
+      "group": "rescene",
+      "stage_name": "Liv",
+      "native_stage_name": "리브",
+      "legacy_lookup_aliases": [
+        "Liv",
+        "陈京恩"
+      ],
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=449638&lang=e"
+    },
+    "Minami@rescene": {
+      "group": "rescene",
+      "stage_name": "Minami",
+      "native_stage_name": "미나미",
+      "legacy_lookup_aliases": [
+        "Minami",
+        "伊藤南美"
+      ],
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=449638&lang=e"
+    },
+    "May@rescene": {
+      "group": "rescene",
+      "stage_name": "May",
+      "native_stage_name": "메이",
+      "legacy_lookup_aliases": [
+        "May",
+        "李睿彬"
+      ],
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=449638&lang=e"
+    },
+    "Zena@rescene": {
+      "group": "rescene",
+      "stage_name": "Zena",
+      "native_stage_name": "제나",
+      "legacy_lookup_aliases": [
+        "Zena",
+        "金柯咏"
+      ],
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=449638&lang=e"
+    },
+    "梁祯元@enhypen": {
+      "group": "enhypen",
+      "stage_name": "JUNGWON",
+      "native_stage_name": "정원",
+      "legacy_lookup_aliases": [
+        "梁祯元",
+        "Jungwon"
+      ],
+      "source": "https://beliftlab.com/artist/profile/ENHYPEN?lang=en"
+    },
+    "朴综星@enhypen": {
+      "group": "enhypen",
+      "stage_name": "JAY",
+      "native_stage_name": "제이",
+      "legacy_lookup_aliases": [
+        "朴综星",
+        "Jay"
+      ],
+      "source": "https://beliftlab.com/artist/profile/ENHYPEN?lang=en"
+    },
+    "Jake@enhypen": {
+      "group": "enhypen",
+      "stage_name": "JAKE",
+      "native_stage_name": "제이크",
+      "legacy_lookup_aliases": [
+        "Jake"
+      ],
+      "source": "https://beliftlab.com/artist/profile/ENHYPEN?lang=en"
+    },
+    "朴成训@enhypen": {
+      "group": "enhypen",
+      "stage_name": "SUNGHOON",
+      "native_stage_name": "성훈",
+      "legacy_lookup_aliases": [
+        "朴成训",
+        "Sunghoon"
+      ],
+      "source": "https://beliftlab.com/artist/profile/ENHYPEN?lang=en"
+    },
+    "金善禹@enhypen": {
+      "group": "enhypen",
+      "stage_name": "SUNOO",
+      "native_stage_name": "선우",
+      "legacy_lookup_aliases": [
+        "金善禹",
+        "Sunoo"
+      ],
+      "source": "https://beliftlab.com/artist/profile/ENHYPEN?lang=en"
+    },
+    "Ni-ki@enhypen": {
+      "group": "enhypen",
+      "stage_name": "NI-KI",
+      "native_stage_name": "니키",
+      "legacy_lookup_aliases": [
+        "Ni-ki",
+        "Niki"
+      ],
+      "source": "https://beliftlab.com/artist/profile/ENHYPEN?lang=en"
+    },
+    "RUKA@babymonster": {
+      "group": "babymonster",
+      "stage_name": "RUKA",
+      "native_stage_name": null,
+      "legacy_lookup_aliases": [
+        "Ruka"
+      ],
+      "source": "https://m.ygfamily.com/en/artists/babymonster/profile"
+    },
+    "PHARITA@babymonster": {
+      "group": "babymonster",
+      "stage_name": "PHARITA",
+      "native_stage_name": null,
+      "legacy_lookup_aliases": [
+        "Pharita"
+      ],
+      "source": "https://m.ygfamily.com/en/artists/babymonster/profile"
+    },
+    "ASA@babymonster": {
+      "group": "babymonster",
+      "stage_name": "ASA",
+      "native_stage_name": null,
+      "legacy_lookup_aliases": [
+        "Asa"
+      ],
+      "source": "https://m.ygfamily.com/en/artists/babymonster/profile"
+    },
+    "AHYEON@babymonster": {
+      "group": "babymonster",
+      "stage_name": "AHYEON",
+      "native_stage_name": null,
+      "legacy_lookup_aliases": [
+        "Ahyeon"
+      ],
+      "source": "https://m.ygfamily.com/en/artists/babymonster/profile"
+    },
+    "RAMI@babymonster": {
+      "group": "babymonster",
+      "stage_name": "RAMI",
+      "native_stage_name": null,
+      "legacy_lookup_aliases": [
+        "Rami"
+      ],
+      "source": "https://m.ygfamily.com/en/artists/babymonster/profile"
+    },
+    "RORA@babymonster": {
+      "group": "babymonster",
+      "stage_name": "RORA",
+      "native_stage_name": null,
+      "legacy_lookup_aliases": [
+        "Rora"
+      ],
+      "source": "https://m.ygfamily.com/en/artists/babymonster/profile"
+    },
+    "CHIQUITA@babymonster": {
+      "group": "babymonster",
+      "stage_name": "CHIQUITA",
+      "native_stage_name": null,
+      "legacy_lookup_aliases": [
+        "Chiquita"
+      ],
+      "source": "https://m.ygfamily.com/en/artists/babymonster/profile"
+    }
+  },
+  "drop": [],
+  "rename": {},
+  "group_rosters": {
+    "nmixx": {
+      "names": [
+        "LILY",
+        "HAEWON",
+        "SULLYOON",
+        "BAE",
+        "JIWOO",
+        "KYUJIN"
+      ],
+      "source": "https://nmixx.jype.com/profile"
+    },
+    "ive": {
+      "names": [
+        "ANYUJIN",
+        "GAEUL",
+        "REI",
+        "JANGWONYOUNG",
+        "LIZ",
+        "LEESEO"
+      ],
+      "source": "https://www.starship-ent.com/musician/ive?tab=1"
+    },
+    "illit": {
+      "names": [
+        "YUNAH",
+        "MINJU",
+        "MOKA",
+        "WONHEE",
+        "IROHA"
+      ],
+      "source": "https://beliftlab.com/artist/profile/ILLIT?lang=en"
+    },
+    "cortis": {
+      "names": [
+        "MARTIN",
+        "JAMES",
+        "JUHOON",
+        "SEONGHYEON",
+        "KEONHO"
+      ],
+      "source": "https://ibighit.com/en/cortis/profile/"
+    },
+    "kiiikiii": {
+      "names": [
+        "JIYU",
+        "LEESOL",
+        "SUI",
+        "HAUM",
+        "KYA"
+      ],
+      "source": "https://www.starship-ent.com/musician/kiiikiii?page=1&tab=1"
+    },
+    "rescene": {
+      "names": [
+        "Woni",
+        "Liv",
+        "Minami",
+        "May",
+        "Zena"
+      ],
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=449638&lang=e",
+      "native_source": "https://www.youtube.com/watch?v=8T0J9NrvxYs"
+    },
+    "enhypen": {
+      "names": [
+        "JUNGWON",
+        "JAY",
+        "JAKE",
+        "SUNGHOON",
+        "SUNOO",
+        "NI-KI"
+      ],
+      "source": "https://beliftlab.com/artist/profile/ENHYPEN?lang=en"
+    },
+    "babymonster": {
+      "names": [
+        "RUKA",
+        "PHARITA",
+        "ASA",
+        "AHYEON",
+        "RAMI",
+        "RORA",
+        "CHIQUITA"
+      ],
+      "source": "https://m.ygfamily.com/en/artists/babymonster/profile"
+    }
+  },
+  "former": {
+    "enhypen": [
+      {
+        "id": "李羲承@enhypen",
+        "stage_name": "HEESEUNG",
+        "native_stage_name": "희승",
+        "source": "https://weverse.io/enhypen/notice/34159"
+      }
+    ]
+  },
+  "notes": [
+    "简体中文为界面语言。艺名采用官方拼写；原文艺名独立显示，旧中文写法只供检索。",
+    "不改历史成员 ID，不按无团体的同名合并，不改原始成员数据库。",
+    "RESCENE 原文对照：官方出道直播；成员英文拼写同时核对 KBS World。"
+  ]
+}

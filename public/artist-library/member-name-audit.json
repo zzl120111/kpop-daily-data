@@ -1,0 +1,10 @@
+{
+  "schema": "k-pulse-member-name-audit.v1",
+  "member_entries_scanned": 219,
+  "entries_without_stable_internal_id": 11,
+  "entries_without_display_name": 19,
+  "entries_mixing_scripts_in_legacy_foreign_name": 188,
+  "corrected_member_names": 45,
+  "groups": 8,
+  "note": "结构异常不是身份错误。已核对人员只按团体和明确别名匹配；没有官方中文名的，不把旧译名当成正式写法。"
+}
