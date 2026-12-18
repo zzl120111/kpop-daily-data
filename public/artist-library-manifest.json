@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T10:23:01.785939+00:00",
+  "generated_at": "2026-12-18T10:23:44.411802+00:00",
   "source_version": 6,
   "source_updated": "2026-12-17 17:59:19",
   "tables": {
@@ -8,7 +8,7 @@
     "prof": 510,
     "ex": 86,
     "memx": 98,
-    "bk": 80,
+    "bk": 84,
     "naver": 365,
     "membk": 219,
     "mchg": 3,
@@ -17,8 +17,7 @@
     "alias": 17,
     "generation_rules": 7,
     "generation_policy": 8,
-    "audit": 10,
-    "entity_registry": 4
+    "audit": 10
   },
   "privacy_filter": {
     "removed_private_fields": 0

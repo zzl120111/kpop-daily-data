@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T10:23:01.785939+00:00",
+  "generated_at": "2026-12-18T10:23:44.411802+00:00",
   "source_version": 6,
   "source_updated": "2026-12-17 17:59:19",
-  "source_package": "artists-20261218-075341.enc",
+  "source_package": "artists-20261218-121234.enc",
   "visibility": "public",
   "tables": {
     "bio": 489,
     "prof": 510,
     "ex": 86,
     "memx": 98,
-    "bk": 80,
+    "bk": 84,
     "naver": 365,
     "membk": 219,
     "mchg": 3,
@@ -19,8 +19,7 @@
     "alias": 17,
     "generation_rules": 7,
     "generation_policy": 8,
-    "audit": 10,
-    "entity_registry": 4
+    "audit": 10
   },
   "shards": {
     "bio": "public/artist-library/bio.json",
@@ -36,8 +35,7 @@
     "alias": "public/artist-library/alias.json",
     "generation_rules": "public/artist-library/generation_rules.json",
     "generation_policy": "public/artist-library/generation_policy.json",
-    "audit": "public/artist-library/audit.json",
-    "entity_registry": "public/artist-library/entity_registry.json"
+    "audit": "public/artist-library/audit.json"
   },
   "generation_policy": {
     "basis": "official_group_debut_date",
