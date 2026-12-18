@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-18T08:59:51.534Z",
+  "updated_at": "2026-12-18T09:02:30.837443+00:00",
   "files": [
     {
       "path": "archive/2026-12-18.jsonl",
@@ -17,15 +17,103 @@
       "entity_count": 951
     },
     {
-      "path": "2026/12/apple_music_kr.jsonl",
-      "platform_id": "apple_music_kr",
-      "records": 396,
+      "path": "2026/12/apple_music.jsonl",
+      "platform_id": "apple_music",
+      "records": 39,
+      "min_date": "2026-12-18",
+      "max_date": "2026-12-18",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 39
+    },
+    {
+      "path": "2026/12/vibe.jsonl",
+      "platform_id": "vibe",
+      "records": 387,
       "min_date": "2026-12-14",
       "max_date": "2026-12-17",
       "metrics": [
         "rank"
       ],
-      "entity_count": 108
+      "entity_count": 102
+    },
+    {
+      "path": "2026/12/spotify_kr.jsonl",
+      "platform_id": "spotify_kr",
+      "records": 398,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 124
+    },
+    {
+      "path": "2026/12/melon.jsonl",
+      "platform_id": "melon",
+      "records": 400,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 112
+    },
+    {
+      "path": "2026/12/genie.jsonl",
+      "platform_id": "genie",
+      "records": 196,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 60
+    },
+    {
+      "path": "2026/12/flo.jsonl",
+      "platform_id": "flo",
+      "records": 400,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 107
+    },
+    {
+      "path": "2026/12/circle_global.jsonl",
+      "platform_id": "circle_global",
+      "records": 36,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 10
+    },
+    {
+      "path": "2026/12/circle_chart.jsonl",
+      "platform_id": "circle_chart",
+      "records": 60,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 16
+    },
+    {
+      "path": "2026/12/bugs.jsonl",
+      "platform_id": "bugs",
+      "records": 391,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-17",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 126
     },
     {
       "path": "archive/2026-12-17.jsonl",
@@ -42,92 +130,15 @@
       "entity_count": 975
     },
     {
-      "path": "2026/12/bugs.jsonl",
-      "platform_id": "bugs",
-      "records": 391,
+      "path": "2026/12/apple_music_kr.jsonl",
+      "platform_id": "apple_music_kr",
+      "records": 396,
       "min_date": "2026-12-14",
       "max_date": "2026-12-17",
       "metrics": [
         "rank"
       ],
-      "entity_count": 126
-    },
-    {
-      "path": "2026/12/circle_chart.jsonl",
-      "platform_id": "circle_chart",
-      "records": 60,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-17",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 16
-    },
-    {
-      "path": "2026/12/circle_global.jsonl",
-      "platform_id": "circle_global",
-      "records": 36,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-17",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 10
-    },
-    {
-      "path": "2026/12/flo.jsonl",
-      "platform_id": "flo",
-      "records": 400,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-17",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 107
-    },
-    {
-      "path": "2026/12/genie.jsonl",
-      "platform_id": "genie",
-      "records": 196,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-17",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 60
-    },
-    {
-      "path": "2026/12/melon.jsonl",
-      "platform_id": "melon",
-      "records": 400,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-17",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 112
-    },
-    {
-      "path": "2026/12/spotify_kr.jsonl",
-      "platform_id": "spotify_kr",
-      "records": 398,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-17",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 124
-    },
-    {
-      "path": "2026/12/vibe.jsonl",
-      "platform_id": "vibe",
-      "records": 387,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-17",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 102
+      "entity_count": 108
     },
     {
       "path": "archive/2026-12-16.jsonl",
@@ -144,6 +155,17 @@
       "entity_count": 969
     },
     {
+      "path": "2026/12/youtube.jsonl",
+      "platform_id": "youtube",
+      "records": 219,
+      "min_date": "2026-12-01",
+      "max_date": "2026-12-15",
+      "metrics": [
+        "views"
+      ],
+      "entity_count": 16
+    },
+    {
       "path": "archive/2026-12-15.jsonl",
       "platform_id": "archive_snapshot",
       "records": 2359,
@@ -156,17 +178,6 @@
         "views"
       ],
       "entity_count": 976
-    },
-    {
-      "path": "2026/12/youtube.jsonl",
-      "platform_id": "youtube",
-      "records": 219,
-      "min_date": "2026-12-01",
-      "max_date": "2026-12-15",
-      "metrics": [
-        "views"
-      ],
-      "entity_count": 16
     },
     {
       "path": "archive/2026-12-14.jsonl",
