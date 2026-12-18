@@ -5,6 +5,7 @@ on:
     paths:
       - "catalog/**"
       - "tools/collectors/**"
+      - "tools/observation_pipeline.py"
       - ".github/workflows/collect-official-data.yml"
   schedule:
     - cron: "17 2 * * *"
