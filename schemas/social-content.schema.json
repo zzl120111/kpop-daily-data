@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public social post and comment snapshot",
+  "type": "object",
+  "required": [
+    "content_id",
+    "platform_id",
+    "account_id",
+    "content_url",
+    "published_at_status",
+    "collected_at",
+    "visibility",
+    "schema_version"
+  ],
+  "properties": {
+    "content_id": {
+      "type": "string"
+    },
+    "platform_id": {
+      "type": "string"
+    },
+    "account_id": {
+      "type": "string"
+    },
+    "entity_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "content_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "published_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "published_at_status": {
+      "type": "string",
+      "enum": [
+        "verified",
+        "estimated",
+        "unknown"
+      ]
+    },
+    "collected_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "visibility": {
+      "type": "string",
+      "enum": [
+        "public",
+        "restricted",
+        "deleted",
+        "unavailable"
+      ]
+    },
+    "metrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "metric",
+          "status"
+        ],
+        "properties": {
+          "metric": {
+            "type": "string",
+            "enum": [
+              "views",
+              "likes",
+              "comments",
+              "shares",
+              "reposts",
+              "replies"
+            ]
+          },
+          "value": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "verified",
+              "estimated",
+              "not_published",
+              "unavailable",
+              "failed"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "comments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "comment_id",
+          "collected_at",
+          "visibility"
+        ],
+        "properties": {
+          "comment_id": {
+            "type": "string"
+          },
+          "text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "published_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "collected_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "like_count": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "visibility": {
+            "type": "string",
+            "enum": [
+              "public",
+              "restricted",
+              "deleted",
+              "unavailable"
+            ]
+          },
+          "source_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "terms_review_status": {
+      "type": "string",
+      "enum": [
+        "reviewed",
+        "required",
+        "not_applicable"
+      ]
+    },
+    "schema_version": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
