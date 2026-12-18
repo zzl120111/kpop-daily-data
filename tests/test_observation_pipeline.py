@@ -16,5 +16,8 @@ class ObservationPipelineTests(unittest.TestCase):
             source=Path(tmp)/"input.json";source.write_text(json.dumps([self.record()]),"utf-8")
             out=Path(tmp)/"out"
             self.assertEqual(ingest(source,out),{"records":1,"partitions":1,"dry_run":False})
+            manifest=json.loads((out/"index.json").read_text("utf-8"))
+            self.assertEqual(manifest["files"][0]["records"],1)
+            self.assertEqual(manifest["files"][0]["metrics"],["rank"])
             with self.assertRaises(ValueError): ingest(source,out)
 if __name__=="__main__": unittest.main()
