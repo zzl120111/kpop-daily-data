@@ -1,0 +1,5 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Curated official video/audio IDs only. Each video_id must map to a canonical song entity_id. Do not add fan uploads.",
+  "videos": []
+}
