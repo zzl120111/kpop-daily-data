@@ -3,7 +3,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
-ROOT="https://raw.githubusercontent.com/zzl120111/kpop-daily-data/main"
+ROOT="https://cdn.jsdelivr.net/gh/zzl120111/kpop-daily-data@main"
 INDEX=json.load(urllib.request.urlopen(ROOT+"/db/index.json?t="+str(time.time())))
 name=INDEX["latest"]
 raw=urllib.request.urlopen(ROOT+"/db/"+name+"?t="+str(time.time())).read()
