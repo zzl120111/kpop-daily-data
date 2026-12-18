@@ -39,7 +39,7 @@ KPD1/KPD2 readers and old manifest fields remain during migration. New policy me
 ## Generation policy safety
 - The user's defined fifth generation remains 2018-01-01 through 2022-12-31; sixth generation starts 2023-01-01.
 - Generations 1–4 are represented as ordinal placeholders until their boundaries are explicitly defined. The migration never shifts fifth/sixth labels to fourth/fifth or guesses missing boundaries.
-- To migrate the encrypted library, configure `KPD_OLD_PASSWORD` and `KPD_NEW_PASSWORD` under Settings → Secrets and variables → Actions, then run `Migrate artist generations to ordinal policy` manually. Never paste passwords into chat or commit them. Plaintext database content is never committed.
+- To migrate the encrypted library, configure `KPD_OLD_PASSWORD` and `KPD_NEW_PASSWORD` under Settings → Secrets and variables → Actions, then run `Migrate artist generations to ordinal policy` manually. After a successful migration, update `KPD_DATA_PASSWORD` to the new password if maintenance workflows use it. Never paste passwords into chat or commit them. Plaintext database content is never committed.
 
 
 ## Free data collection
