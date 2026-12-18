@@ -29,17 +29,17 @@ KPD1/KPD2 readers and old manifest fields remain during migration. New policy me
 
 ## Official API collection
 - Daily GitHub Actions workflow: `.github/workflows/collect-official-data.yml` (02:17 UTC).
-- Apple Music chart ranks require `APPLE_MUSIC_DEVELOPER_TOKEN`.
+- Apple Music Korea chart ranks use Apple's public RSS feed; no paid developer membership or token is required.
 - YouTube views/likes/comments require `YOUTUBE_API_KEY` and curated official video mappings in `catalog/youtube-videos.json`.
 - Spotify track popularity requires `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET`; popularity is a 0–100 index, never represented as streams.
-- Populate `catalog/tracks.json` with canonical `entity_id`, ISRC, and platform IDs. The encrypted artist/song package is not automatically decrypted by the collector.
+- Populate `catalog/tracks.json` with canonical `entity_id`, ISRC, and platform IDs. The encrypted artist/song package is not automatically decrypted by the collector; catalog mappings are added after secure library migration.
 - Missing credentials or missing mappings produce an explicit no-data message; no synthetic values are written. Add the secrets under Settings → Secrets and variables → Actions. Use platform developer dashboards to issue credentials; do not commit tokens.
 
 
 ## Generation policy safety
 - The user's defined fifth generation remains 2018-01-01 through 2022-12-31; sixth generation starts 2023-01-01.
 - Generations 1–4 are represented as ordinal placeholders until their boundaries are explicitly defined. The migration never shifts fifth/sixth labels to fourth/fifth or guesses missing boundaries.
-- The encrypted library migration runs only through GitHub Actions Secrets; plaintext database content is never committed.
+- To migrate the encrypted library, configure `KPD_OLD_PASSWORD` and `KPD_NEW_PASSWORD` under Settings → Secrets and variables → Actions, then run `Migrate artist generations to ordinal policy` manually. Never paste passwords into chat or commit them. Plaintext database content is never committed.
 
 
 ## Free data collection
