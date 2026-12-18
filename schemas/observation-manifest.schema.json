@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Observation partition manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "files"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "platform_id",
+          "records",
+          "min_date",
+          "max_date",
+          "metrics"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "platform_id": {
+            "type": "string"
+          },
+          "records": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "min_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "max_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "metrics": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "entity_count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
