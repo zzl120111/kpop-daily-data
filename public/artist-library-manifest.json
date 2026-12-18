@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T10:23:44.411802+00:00",
-  "source_version": 6,
-  "source_updated": "2026-12-17 17:59:19",
+  "generated_at": "2026-12-18T15:36:00Z",
+  "source_version": 7,
+  "source_updated": "2026-12-18 15:36:00",
   "tables": {
-    "bio": 489,
-    "prof": 510,
+    "bio": 479,
+    "prof": 507,
     "ex": 86,
     "memx": 98,
     "bk": 84,
@@ -17,7 +17,7 @@
     "alias": 17,
     "generation_rules": 7,
     "generation_policy": 8,
-    "audit": 10
+    "audit": 17
   },
   "privacy_filter": {
     "removed_private_fields": 0
