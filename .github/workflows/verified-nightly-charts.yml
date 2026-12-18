@@ -1,13 +1,8 @@
 name: K-PULSE verified nightly chart evidence
+# Formal nightly data is now collected and written by the owner’s cloud assistant.
+# Keep a manually started read-only preview for troubleshooting.
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/verified-nightly-charts.yml'
   workflow_dispatch:
-  schedule:
-    # 23:15 and 23:45 Asia/Singapore, after the 23:10 daily cutoff.
-    - cron: '15,45 15 * * *'
 
 permissions:
   contents: read
@@ -41,7 +36,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Collect and verify against the official-only intake gate
+      - name: Preview and verify against the official-only intake gate
         id: collect
         env:
           EVENT_NAME: ${{ github.event_name }}
@@ -104,36 +99,3 @@ jobs:
             ${{ runner.temp }}/verified-kpulse/stage1-gate.json
           if-no-files-found: error
           retention-days: 10
-
-  publish-evidence:
-    # Only the schedule can write. Push/dispatch are preview runs.
-    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main'
-    needs: verify
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/download-artifact@v4
-        with:
-          name: verified-kpulse-charts
-          path: ${{ runner.temp }}/verified-kpulse
-      - name: Publish immutable chart evidence, not Pages or a daily report
-        env:
-          CAPTURE_DAY: ${{ needs.verify.outputs.day }}
-        run: |
-          set -euo pipefail
-          [[ "$CAPTURE_DAY" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
-          [[ "$CAPTURE_DAY" == "$(TZ=Asia/Singapore date +%F)" ]]
-          daydir="verified-evidence/$CAPTURE_DAY"
-          [[ ! -e "$daydir/nightly-charts.json" ]] || { echo "Already published; not overwritten."; exit 0; }
-          mkdir -p "$daydir"
-          cp "$RUNNER_TEMP/verified-kpulse/charts.json" "$daydir/nightly-charts.json"
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- "$daydir/nightly-charts.json"
-          git commit -m "data: verified nightly chart evidence $CAPTURE_DAY"
-          git push origin HEAD:main
