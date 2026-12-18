@@ -87,8 +87,9 @@ def main():
     ap.add_argument("input",help="JSON array/object or JSONL with normalized observations")
     ap.add_argument("--output-root",default=str(ROOT/"observations"))
     ap.add_argument("--dry-run",action="store_true")
+    ap.add_argument("--skip-existing",action="store_true",help="ignore already-ingested observation IDs")
     args=ap.parse_args()
-    try: print(json.dumps(ingest(args.input,args.output_root,args.dry_run),ensure_ascii=False))
+    try: print(json.dumps(ingest(args.input,args.output_root,args.dry_run,args.skip_existing),ensure_ascii=False))
     except Exception as e: print(str(e),file=sys.stderr);return 1
     return 0
 if __name__=="__main__": raise SystemExit(main())
