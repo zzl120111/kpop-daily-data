@@ -124,5 +124,5 @@
       "entity_count": 10
     }
   ],
-  "note": "No normalized platform observations have been ingested yet. Empty manifest is intentional; do not populate with synthetic data."
+  "note": "Recovered from archived K-PULSE daily report snapshots. Current archive coverage: chart ranks 2026-12-14 to 2026-12-17; YouTube daily-view series 2026-11-29 to 2026-12-15. These are historical snapshots, not a complete continuous backfill. No synthetic values are included."
 }
