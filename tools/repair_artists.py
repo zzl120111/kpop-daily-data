@@ -1,4 +1,4 @@
-import gzip, hashlib, json, os, re, subprocess
+import gzip, hashlib, json, os, os, re, subprocess
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -10,7 +10,8 @@ idx=json.loads(idx_path.read_text("utf-8"))
 old_name=idx["latest"]
 pack=(root/"db"/old_name).read_bytes()
 if pack[:4] not in (b"KPD1",b"KPD2"): raise SystemExit("Unknown KPD pack format")
-salt=bytes.fromhex(idx["salt"]); password=b"KPL-data-26x"
+salt=bytes.fromhex(idx["salt"]); password=os.environ.get("KPD_DATA_PASSWORD","").encode()
+if not password: raise SystemExit("KPD_DATA_PASSWORD secret is required; no hard-coded fallback is allowed.")
 key=hashlib.pbkdf2_hmac("sha256",password,salt,int(idx["iter"]),dklen=32)
 plain=AESGCM(key).decrypt(pack[20:32],pack[32:],old_name.removesuffix(".enc").encode())
 if plain[:2]==b"\x1f\x8b": plain=gzip.decompress(plain)
