@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate and append normalized K-POP platform observations without silent deduplication."""
 import argparse, json, re, sys
+from datetime import datetime, timezone
 from datetime import date, datetime
 from pathlib import Path
 from urllib.parse import urlparse
