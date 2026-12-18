@@ -26,12 +26,14 @@ def request_json(url, headers=None, data=None):
     with urllib.request.urlopen(req,timeout=25) as response:
         return json.loads(response.read().decode("utf-8"))
 
-def observation(entity_id,platform,metric,value,unit,source,source_url):
-    return {"observation_id":f"{platform}:{entity_id}:{metric}:{TODAY}:{hashlib.sha256(source_url.encode()).hexdigest()[:10]}:{str(value)}",
-            "entity_id":entity_id,"platform_id":platform,"metric":metric,"value":value,
-            "unit":unit,"event_date":TODAY,"collected_at":NOW,"source":source,
-            "source_url":source_url,"status":"verified","confidence":"high",
-            "timezone":"UTC","schema_version":SCHEMA}
+def observation(entity_id,platform,metric,value,unit,source,source_url,entity_name=None):
+    row={"observation_id":f"{platform}:{entity_id}:{metric}:{TODAY}:{hashlib.sha256(source_url.encode()).hexdigest()[:10]}:{str(value)}",
+         "entity_id":entity_id,"platform_id":platform,"metric":metric,"value":value,
+         "unit":unit,"event_date":TODAY,"collected_at":NOW,"source":source,
+         "source_url":source_url,"status":"verified","confidence":"high",
+         "timezone":"UTC","schema_version":SCHEMA}
+    if entity_name: row["entity_name"]=entity_name
+    return row
 
 def load_json(path, key):
     if not path.exists(): return []
@@ -56,7 +58,7 @@ def apple_music_rss(records):
     for rank,item in enumerate(payload.get("feed",{}).get("results",[]),start=1):
         entity=mapping.get((key(item.get("name")),key(item.get("artistName"))))
         if entity:
-            output.append(observation(entity,platform,"rank",rank,"position","Apple Music RSS Chart",item.get("url") or url))
+            output.append(observation(entity,platform,"rank",rank,"position","Apple Music RSS Chart",item.get("url") or url,str(item.get("name",""))+" — "+str(item.get("artistName",""))))
     return output,f"Apple Music RSS rows matched: {len(output)} (free public feed)"
 
 def youtube(records):
@@ -78,7 +80,7 @@ def youtube(records):
             canonical=f"https://www.youtube.com/watch?v={video_id}"
             for field,metric in (("viewCount","views"),("likeCount","likes"),("commentCount","comments")):
                 if field in stats:
-                    output.append(observation(mapping["entity_id"],"youtube",metric,int(stats[field]),"count","YouTube Data API",canonical))
+                    output.append(observation(mapping["entity_id"],"youtube",metric,int(stats[field]),"count","YouTube Data API",canonical,mapping.get("title")))
     return output,f"YouTube mapped video rows: {len(output)}"
 
 def spotify(records):
@@ -95,7 +97,7 @@ def spotify(records):
         item=request_json(url,{"Authorization":"Bearer "+token})
         # Popularity is a 0-100 platform index; it is NOT a stream count.
         if isinstance(item.get("popularity"),int):
-            output.append(observation(entity,"spotify","popularity",item["popularity"],"index_0_100","Spotify Web API",item.get("external_urls",{}).get("spotify",url)))
+            output.append(observation(entity,"spotify","popularity",item["popularity"],"index_0_100","Spotify Web API",item.get("external_urls",{}).get("spotify",url),str(row.get("title",""))+" — "+str(row.get("artist",""))))
     return output,f"Spotify popularity rows: {len(output)} (not streams)"
 
 def main():
