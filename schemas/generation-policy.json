@@ -51,7 +51,23 @@
   "project_parent": "not_applicable",
   "unknown_date": "unverified",
   "kpop_scope": "Only entities explicitly classified as K-pop groups in the artist database (gen_scope=kpop_group) receive a generation. Non-K-pop acts, solo artists, fictional acts, and umbrella multi-group projects are excluded.",
-  "borderline_policy": "Use current fan and industry consensus with documented evidence. Where credible classifications conflict, set review_required and avoid forced assignment.",
+  "borderline_policy": "Use current K-pop fan and industry consensus with documented evidence. Where credible classifications conflict, set gen_scope=unverified and avoid forced assignment.",
   "date_policy": "Use the official debut date of the group itself; never use solo debut dates, song release dates, or a member's previous group debut.",
-  "note": "Generation boundaries are approximate community conventions, not official industry-defined dates. No sixth-generation category is assigned as a settled consensus."
+  "note": "Generation boundaries are approximate community conventions, not official industry-defined dates. No sixth-generation category is assigned as a settled consensus.",
+  "override_file": "schemas/group-overrides.json",
+  "override_precedence": "Group-specific verified or review-required overrides take precedence over broad debut-year bands. Review-required groups remain unassigned.",
+  "references": [
+    {
+      "title": "Korea JoongAng Daily — fact check on K-pop generations",
+      "url": "https://www.koreajoongangdaily.com/entertainment/factcheck-has-kpop-already-entered-its-fifth-generation/10480537"
+    },
+    {
+      "title": "Korea JoongAng Daily — KATSEYE described as a global girl group",
+      "url": "https://www.koreajoongangdaily.com/entertainment/hybe-geffen-records-to-debut-new-girl-group-katseye-on-june-28/10183635"
+    },
+    {
+      "title": "Yonhap — KATSEYE debut coverage",
+      "url": "https://en.yna.co.kr/view/AEN20240628006400315"
+    }
+  ]
 }
