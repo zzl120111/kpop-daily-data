@@ -14,13 +14,13 @@ class ObservationPipelineTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)/"observations"
             root.mkdir()
-            row=valid_record()
+            row=self.record()
             bucket=root/row["event_date"][:4]/row["event_date"][5:7]/(row["platform_id"]+".jsonl")
             bucket.parent.mkdir(parents=True)
             bucket.write_text(json.dumps(row)+"\n",encoding="utf-8")
             source=Path(tmp)/"input.json"
             source.write_text(json.dumps([row]),encoding="utf-8")
-            result=pipeline.ingest(source,root,skip_existing=True)
+            result=ingest(source,root,skip_existing=True)
             self.assertEqual(result["records"],0)
             self.assertEqual(bucket.read_text(encoding="utf-8").count("\n"),1)
 
@@ -29,7 +29,7 @@ class ObservationPipelineTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             source=Path(tmp)/"input.json";source.write_text(json.dumps([self.record()]),"utf-8")
             out=Path(tmp)/"out"
-            self.assertEqual(ingest(source,out),{"records":1,"partitions":1,"dry_run":False})
+            self.assertEqual(ingest(source,out),{"records":1,"input_records":1,"partitions":1,"dry_run":False})
             manifest=json.loads((out/"index.json").read_text("utf-8"))
             self.assertEqual(manifest["files"][0]["records"],1)
             self.assertEqual(manifest["files"][0]["metrics"],["rank"])
