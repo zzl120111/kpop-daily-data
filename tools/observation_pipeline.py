@@ -64,7 +64,7 @@ def ingest(input_path, output_root, dry_run=False):
         for path,items in buckets.items():
             path.parent.mkdir(parents=True,exist_ok=True)
             with path.open("a",encoding="utf-8") as f:
-                for item in items: f.write(json.dumps(item,ensure_ascii=False,separators=(",",":"))+"\\n")
+                for item in items: f.write(json.dumps(item,ensure_ascii=False,separators=(",",":"))+"\n")
         manifest_path=Path(output_root)/"index.json"
         manifest=json.loads(manifest_path.read_text("utf-8")) if manifest_path.exists() else {"schema_version":"1.0.0","files":[]}
         by_path={x["path"]:x for x in manifest.get("files",[])}
@@ -75,7 +75,7 @@ def ingest(input_path, output_root, dry_run=False):
         manifest["files"]=sorted(by_path.values(),key=lambda x:(x["max_date"],x["platform_id"]),reverse=True)
         manifest["updated_at"]=datetime.now(timezone.utc).isoformat()
         manifest_path.parent.mkdir(parents=True,exist_ok=True)
-        manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\\n","utf-8")
+        manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n","utf-8")
     return {"records":len(records),"partitions":len(buckets),"dry_run":dry_run}
 
 def main():
