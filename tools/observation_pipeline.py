@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Validate and append normalized K-POP platform observations without silent deduplication."""
 import argparse, json, re, sys
-from datetime import datetime, timezone
-from datetime import date, datetime
+from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -65,7 +64,18 @@ def ingest(input_path, output_root, dry_run=False):
         for path,items in buckets.items():
             path.parent.mkdir(parents=True,exist_ok=True)
             with path.open("a",encoding="utf-8") as f:
-                for item in items: f.write(json.dumps(item,ensure_ascii=False,separators=(",",":"))+"\n")
+                for item in items: f.write(json.dumps(item,ensure_ascii=False,separators=(",",":"))+"\\n")
+        manifest_path=Path(output_root)/"index.json"
+        manifest=json.loads(manifest_path.read_text("utf-8")) if manifest_path.exists() else {"schema_version":"1.0.0","files":[]}
+        by_path={x["path"]:x for x in manifest.get("files",[])}
+        for path in buckets:
+            rows=[json.loads(line) for line in path.read_text("utf-8").splitlines() if line.strip()]
+            rel=path.relative_to(Path(output_root)).as_posix()
+            by_path[rel]={"path":rel,"platform_id":path.stem,"records":len(rows),"min_date":min(x["event_date"] for x in rows),"max_date":max(x["event_date"] for x in rows),"metrics":sorted({x["metric"] for x in rows}),"entity_count":len({x["entity_id"] for x in rows})}
+        manifest["files"]=sorted(by_path.values(),key=lambda x:(x["max_date"],x["platform_id"]),reverse=True)
+        manifest["updated_at"]=datetime.now(timezone.utc).isoformat()
+        manifest_path.parent.mkdir(parents=True,exist_ok=True)
+        manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\\n","utf-8")
     return {"records":len(records),"partitions":len(buckets),"dry_run":dry_run}
 
 def main():
