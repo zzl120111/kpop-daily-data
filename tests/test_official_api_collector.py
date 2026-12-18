@@ -16,6 +16,10 @@ class OfficialCollectorTests(unittest.TestCase):
         self.assertEqual(row["status"],"verified")
         self.assertNotEqual(row["metric"],"streams")
 
+    def test_observation_keeps_readable_entity_name(self):
+        row=collector.observation("song-1","apple_music_kr","rank",1,"position","Apple RSS","https://music.apple.com/kr","Song — Artist")
+        self.assertEqual(row["entity_name"],"Song — Artist")
+
     def test_catalog_files_exist_and_are_lists(self):
         self.assertIsInstance(collector.load_json(ROOT/"catalog/tracks.json","tracks"),list)
         self.assertIsInstance(collector.load_json(ROOT/"catalog/youtube-videos.json","videos"),list)
