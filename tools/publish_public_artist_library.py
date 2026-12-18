@@ -66,7 +66,7 @@ if CURRENT_MANIFEST.is_file():
             current_version == source_version and current_updated and source_updated
             and current_updated > source_updated
         ):
-            print("PUBLIC_ARTIST_LIBRARY_SKIPPED_OLDER_SOURCE", json.dumps({
+            print("PUBLIC_ARTIST_LIBRARY_SKIPPED_NOT_NEWER_SOURCE", json.dumps({
                 "current_version": current_version,
                 "source_version": source_version,
                 "current_updated": current_updated,
