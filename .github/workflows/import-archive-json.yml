@@ -22,11 +22,8 @@ jobs:
           repository: zzl120111/kpop-daily-data
           ref: main
           path: data
-      - uses: actions/checkout@v4
-        with:
-          repository: zzl120111/kpop-daily-archive-001
-          ref: main
-          path: archive
+      - name: Clone public archive repository without a cross-repository token
+        run: git clone --depth=1 --branch main https://github.com/zzl120111/kpop-daily-archive-001.git archive
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
