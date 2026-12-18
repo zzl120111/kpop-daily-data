@@ -40,3 +40,10 @@ KPD1/KPD2 readers and old manifest fields remain during migration. New policy me
 - The user's defined fifth generation remains 2018-01-01 through 2022-12-31; sixth generation starts 2023-01-01.
 - Generations 1–4 are represented as ordinal placeholders until their boundaries are explicitly defined. The migration never shifts fifth/sixth labels to fourth/fifth or guesses missing boundaries.
 - The encrypted library migration runs only through GitHub Actions Secrets; plaintext database content is never committed.
+
+
+## Free data collection
+- Apple Music Korea chart ranks use Apple's public RSS feed; no paid developer membership or token is required.
+- YouTube Data API has a free quota but requires a Google API key; Spotify Web API credentials can be created without a paid Spotify subscription, but the API returns popularity, not stream counts.
+- The historical archive importer reads saved daily snapshots. For scheduled access to the private archive repository, configure a free fine-grained GitHub token as `ARCHIVE_READ_TOKEN` with Contents: Read-only on `kpop-daily-archive-001`.
+- No paid data provider is required by the current ingestion path. Missing API credentials never produce fabricated data.
