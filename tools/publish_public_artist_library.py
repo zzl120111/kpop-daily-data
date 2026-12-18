@@ -159,6 +159,15 @@ for key, record in PROFILES.items():
                   norm(record.get("en")), *(norm(x) for x in record.get("keys", []) if x)}:
         if alias:
             PROFILE_SCOPE.setdefault(alias, set()).add(record.get("gen_scope", "unverified"))
+AMBIGUOUS_ALIASES = {norm(x) for x in (PUBLIC.get("ambig", {}) or {}).keys()}
+for alias, canonical in (PUBLIC.get("alias", {}) or {}).items():
+    alias_key, canonical_key = norm(alias), norm(canonical)
+    if not alias_key or not canonical_key or alias_key in AMBIGUOUS_ALIASES or canonical_key in AMBIGUOUS_ALIASES:
+        continue
+    scopes = PROFILE_SCOPE.get(canonical_key)
+    if scopes:
+        PROFILE_SCOPE.setdefault(alias_key, set()).update(scopes)
+
 for key, record in (PUBLIC.get("bk", {}) or {}).items():
     if not isinstance(record, dict):
         continue
