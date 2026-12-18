@@ -1,5 +1,6210 @@
 {
   "schema_version": "1.0.0",
-  "description": "Canonical song mapping. Populate from decrypted song library; ISRC is preferred for Apple Music matching. No synthetic entries.",
-  "tracks": []
+  "description": "Public chart candidate mapping derived from archived chart snapshots. This is not the encrypted artist biography library.",
+  "tracks": [
+    {
+      "entity_id": "archive-song-2283d3a1",
+      "title": "Love Options",
+      "artist": "베스티",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1d07d022",
+      "title": "Love is Blind",
+      "artist": "코드 쿤스트 & 정국",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e1223f4e",
+      "title": "체포하겠어",
+      "artist": "아일릿",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-528c337b",
+      "title": "NEON",
+      "artist": "A2O & A2O LITE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-79a56630",
+      "title": "KISS N TELL",
+      "artist": "aespa",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5635c469",
+      "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+      "artist": "식케이 & 릴 모쉬핏",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b676819d",
+      "title": "꿈꾸던 어른이 되었나요?",
+      "artist": "머무르",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7c04078d",
+      "title": "With",
+      "artist": "리센느",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4114b905",
+      "title": "REDRED",
+      "artist": "코르티스",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ebd073af",
+      "title": "Heavy Serenade",
+      "artist": "NMIXX",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cbaeea83",
+      "title": "RUDE!",
+      "artist": "Hearts2Hearts",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-76be7898",
+      "title": "백화요란 (Inside Out)",
+      "artist": "리센느",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-de60e152",
+      "title": "사랑한 만큼",
+      "artist": "팀",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c0d7529d",
+      "title": "LOVE ATTACK",
+      "artist": "리센느",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d26df7e3",
+      "title": "Prankstar",
+      "artist": "코드 쿤스트 & DPR IAN",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-17c25656",
+      "title": "Ling Ling",
+      "artist": "검정치마",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9523a6ba",
+      "title": "하지하지마",
+      "artist": "GOT7",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c49acce6",
+      "title": "It's Me",
+      "artist": "아일릿",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b60f2550",
+      "title": "Angel Bite",
+      "artist": "투모로우바이투게더",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d0df9d8f",
+      "title": "사랑은 왜 해",
+      "artist": "최정철",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1c3b7462",
+      "title": "OK OK OK (feat. ZICO)",
+      "artist": "식케이 & 릴 모쉬핏",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-11848fbd",
+      "title": "삐그덕 (feat. 아이유)",
+      "artist": "Crush",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0e0bd3a7",
+      "title": "외사랑 (feat. 최유리)",
+      "artist": "진영",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-64811849",
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c34f69d0",
+      "title": "LEMONADE",
+      "artist": "aespa",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fa41e10c",
+      "title": "Lemon Tang",
+      "artist": "Hearts2Hearts",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-113ebbaa",
+      "title": "BAD",
+      "artist": "에이티즈",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0fbe984b",
+      "title": "SUN KISS",
+      "artist": "튜이드",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-34066c5b",
+      "title": "생각을 멈추다 보면",
+      "artist": "최유리",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1ec1e7de",
+      "title": "한시 오분 (1:05)",
+      "artist": "검정치마",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-507ced68",
+      "title": "Magnetic",
+      "artist": "아일릿",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d943f35f",
+      "title": "Rose (feat. Skinny Brown & Homeboy)",
+      "artist": "양홍원",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d61240e5",
+      "title": "404 (New Era)",
+      "artist": "키키",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-291676aa",
+      "title": "영원은 그렇듯",
+      "artist": "리도어",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bc9e7551",
+      "title": "거리에서",
+      "artist": "성시경",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-19331b5f",
+      "title": "How Sweet",
+      "artist": "뉴진스",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6172e101",
+      "title": "Attention",
+      "artist": "뉴진스",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ec01218c",
+      "title": "Last Christmas (Single Version)",
+      "artist": "Wham!",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cbcf40f4",
+      "title": "거리에서 (feat. ASH ISLAND)",
+      "artist": "릴러말즈",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fa65c542",
+      "title": "사랑하게 될 거야",
+      "artist": "한로로",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-76e930ad",
+      "title": "0+0",
+      "artist": "한로로",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c23a0009",
+      "title": "Antifreeze",
+      "artist": "검정치마",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6b6e89d9",
+      "title": "Hype Boy",
+      "artist": "뉴진스",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6f51743a",
+      "title": "Deja Vu",
+      "artist": "리센느",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f529d04b",
+      "title": "FOCUS",
+      "artist": "Hearts2Hearts",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-26a49043",
+      "title": "Looks Can Kill",
+      "artist": "아이브",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5bca885f",
+      "title": "Whiplash",
+      "artist": "aespa",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5ec3dbe3",
+      "title": "눈이 오잖아(feat. 헤이즈)",
+      "artist": "이무진",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d34cd872",
+      "title": "Kaylee",
+      "artist": "코드 쿤스트 & DIMO REX",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e45fffb7",
+      "title": "노스탈지아",
+      "artist": "BIG Naughty",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-729e966b",
+      "title": "Pop Off Pop Off",
+      "artist": "키키",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a573d12f",
+      "title": "EVERYTHING",
+      "artist": "검정치마",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8f8922de",
+      "title": "STYLE",
+      "artist": "Hearts2Hearts",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d5fc8e68",
+      "title": "입춘",
+      "artist": "한로로",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-064af92b",
+      "title": "Flying High With U",
+      "artist": "빈첸",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c5019fda",
+      "title": "사랑으로",
+      "artist": "wave to earth",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8320f754",
+      "title": "빌려온 고양이 (Do the Dance)",
+      "artist": "아일릿",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-263765b1",
+      "title": "toxic till the end",
+      "artist": "로제",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d648b622",
+      "title": "Heroine",
+      "artist": "백 넘버",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-47a10c02",
+      "title": "Underneath the Tree",
+      "artist": "Kelly Clarkson",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c6fef20e",
+      "title": "Next Level",
+      "artist": "aespa",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-27c01291",
+      "title": "And July (feat. DEAN & dj friz)",
+      "artist": "헤이즈",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-654d5d63",
+      "title": "Lucky Girl Syndrome",
+      "artist": "아일릿",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-331ede24",
+      "title": "Vancouver",
+      "artist": "BIG Naughty",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-20031808",
+      "title": "첫 눈",
+      "artist": "EXO",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5258a857",
+      "title": "Love Love Love (feat. 융진)",
+      "artist": "에픽하이",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0b903607",
+      "title": "사계",
+      "artist": "양홍원",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9b4a17c0",
+      "title": "Nicole Kidman",
+      "artist": "ADÉLA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-688e45c4",
+      "title": "Eyes",
+      "artist": "코드 쿤스트 & Crush",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-19ef87dc",
+      "title": "Santa Tell Me",
+      "artist": "Ariana Grande",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e63ee92e",
+      "title": "It's You (feat. NO:EL)",
+      "artist": "한요한",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a7bd5d55",
+      "title": "KISS KISS KISS (Prod. by Hukky Shibaseki) [feat. SUNWOO]",
+      "artist": "나우아임영 & Royal 44",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-03496142",
+      "title": "The Chase",
+      "artist": "Hearts2Hearts",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1d50ef15",
+      "title": "A",
+      "artist": "GOT7",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5744df5e",
+      "title": "It's Beginning To Look a Lot Like Christmas",
+      "artist": "Michael Bublé",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4b134a65",
+      "title": "눈사람",
+      "artist": "정승환",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e924e374",
+      "title": "CRASH",
+      "artist": "ALLDAY PROJECT",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-aa636a24",
+      "title": "ICONIC HEART (Korean Version)",
+      "artist": "Hearts2Hearts",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-775f2e4d",
+      "title": "yours",
+      "artist": "데이먼스 이어",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-226a3bc4",
+      "title": "그녀가 웃잖아",
+      "artist": "김형중",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-544fbd26",
+      "title": "Trip (feat. Hannah)",
+      "artist": "릴러말즈",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4d91669a",
+      "title": "hate that i made you love me",
+      "artist": "Ariana Grande",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-da880d90",
+      "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+      "artist": "Don Toliver",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d020a895",
+      "title": "사랑합니다...",
+      "artist": "팀",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8ad0c432",
+      "title": "OMG",
+      "artist": "뉴진스",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-55a12573",
+      "title": "Antifreeze",
+      "artist": "백예린",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c2c4fdcf",
+      "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
+      "artist": "악뮤",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d9d6c5a7",
+      "title": "그대 작은 나의 세상이 되어",
+      "artist": "카더가든",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-41384dfb",
+      "title": "Ditto",
+      "artist": "뉴진스",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cc6c4dde",
+      "title": "Sunflower (Spider-Man: Into the Spider-Verse)",
+      "artist": "Post Malone & Swae Lee",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-73978373",
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-62e8e332",
+      "title": "Moonride",
+      "artist": "Hearts2Hearts",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-080ec809",
+      "title": "그대만 있다면 (영화 '여름날 우리')",
+      "artist": "Nerd Connection",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5e933d01",
+      "title": "Bloody Paradise",
+      "artist": "엔하이픈",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d4612e38",
+      "title": "Drip",
+      "artist": "에이티즈",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-de683b6d",
+      "title": "사랑은 봄비처럼...이별은 겨울비처럼",
+      "artist": "임현정",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9675f270",
+      "title": "좋은 밤 좋은 꿈",
+      "artist": "Nerd Connection",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-60a51d9d",
+      "title": "Pinball",
+      "artist": "리센느",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-238ffa2d",
+      "title": "사쿠란보",
+      "artist": "최예나",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cd4b2fd3",
+      "title": "Skrr (feat. 지젤)",
+      "artist": "김하온",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-eefdc84b",
+      "title": "연애의 조건 (Love Options)",
+      "artist": "베스티(BESTie)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1e05f920",
+      "title": "체포하겠어",
+      "artist": "아일릿(ILLIT)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2f316e70",
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "artist": "코드 쿤스트, 정국",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-80ae6ff2",
+      "title": "This is our Christmas",
+      "artist": "포레스텔라(Forestella)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a2113662",
+      "title": "외사랑 (feat. 최유리)",
+      "artist": "진영 (GOT7)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-00cbe4dc",
+      "title": "With",
+      "artist": "RESCENE (리센느)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d85532b7",
+      "title": "BAD",
+      "artist": "ATEEZ(에이티즈)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-114f9c40",
+      "title": "LOVE ATTACK",
+      "artist": "RESCENE (리센느)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ad91e3ea",
+      "title": "만찬가",
+      "artist": "태연 (TAEYEON)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4449642d",
+      "title": "퇴사할게여 (Narr. 기안84)",
+      "artist": "소연 (SOYEON)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f346812d",
+      "title": "갑자기",
+      "artist": "아이오아이(I.O.I)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2a14314f",
+      "title": "백화요란 (Inside Out)",
+      "artist": "RESCENE (리센느)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e134c598",
+      "title": "미장센",
+      "artist": "에픽하이 (EPIK HIGH), 다비치",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a0785a07",
+      "title": "Looks Can Kill",
+      "artist": "IVE (아이브)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d4b534bc",
+      "title": "It′s Me",
+      "artist": "아일릿(ILLIT)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-39c2b879",
+      "title": "기립 (GiiiRIP)",
+      "artist": "BIGBANG (빅뱅)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-88806e6b",
+      "title": "Good Goodbye",
+      "artist": "화사 (HWASA)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-40cb3d99",
+      "title": "REDRED",
+      "artist": "CORTIS (코르티스)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1392d021",
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey(머라이어 캐리)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4a41af94",
+      "title": "Drowning",
+      "artist": "WOODZ",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7fcabf33",
+      "title": "Deja Vu",
+      "artist": "RESCENE (리센느)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-05c78547",
+      "title": "Drip",
+      "artist": "ATEEZ(에이티즈)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c962f9ca",
+      "title": "사쿠란보",
+      "artist": "YENA (최예나)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f4ad61d2",
+      "title": "toxic till the end",
+      "artist": "로제(ROSÉ)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d243ea76",
+      "title": "내게 사랑이 뭐냐고 물어본다면",
+      "artist": "로이킴",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-784b5b00",
+      "title": "모든 날, 모든 순간 (Every day, Every Moment)",
+      "artist": "폴킴(Paul Kim)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d13f5ee8",
+      "title": "Unspecial",
+      "artist": "태연 (TAEYEON)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-14e7391a",
+      "title": "기쁨, 슬픔, 아름다운 마음",
+      "artist": "AKMU(악뮤)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ce315d80",
+      "title": "Santa Tell Me",
+      "artist": "Ariana Grande(아리아나 그란데)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5e82e99d",
+      "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
+      "artist": "AKMU(악뮤)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e4059fed",
+      "title": "404 (New Era)",
+      "artist": "KiiiKiii (키키)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fb799895",
+      "title": "RUDE!",
+      "artist": "Hearts2Hearts (하츠투하츠)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-eee38e8a",
+      "title": "Popcorn",
+      "artist": "도경수(D.O.)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8a46d5e4",
+      "title": "멸종위기사랑",
+      "artist": "이찬혁",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e2989975",
+      "title": "Prankstar (Feat. DPR IAN)",
+      "artist": "코드 쿤스트, DPR IAN",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7e861a58",
+      "title": "봄 내음보다 너를",
+      "artist": "김나영",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-44fac5e2",
+      "title": "캐치 캐치",
+      "artist": "YENA (최예나)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3865ee4b",
+      "title": "그대만 있다면 (여름날 우리 X 너드커넥션 (Nerd Connection))",
+      "artist": "너드커넥션(Nerd Connection)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-617e685e",
+      "title": "Hype Boy",
+      "artist": "NewJeans",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bcd2eef8",
+      "title": "Dear my crazy soulmate",
+      "artist": "아이유(IU)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-45237725",
+      "title": "소나기",
+      "artist": "이클립스 (ECLIPSE)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-662b0ad9",
+      "title": "Blue Valentine",
+      "artist": "NMIXX",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2d971649",
+      "title": "Snowman",
+      "artist": "Sia(시아)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3ceae197",
+      "title": "소문의 낙원",
+      "artist": "AKMU(악뮤)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c0a1dd9f",
+      "title": "나는 반딧불",
+      "artist": "황가람",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fe7346da",
+      "title": "I AM",
+      "artist": "IVE (아이브)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9c737a45",
+      "title": "Guitarist",
+      "artist": "도경수(D.O.)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-41212576",
+      "title": "Pretty Girl",
+      "artist": "RESCENE (리센느)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a2fc8374",
+      "title": "타임캡슐",
+      "artist": "다비치",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c1359116",
+      "title": "HAPPY",
+      "artist": "DAY6 (데이식스)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-26d04664",
+      "title": "천상연",
+      "artist": "이창섭",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fff2bf31",
+      "title": "에피소드",
+      "artist": "이무진",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e7bfb431",
+      "title": "주저하는 연인들을 위해",
+      "artist": "잔나비",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e467cab6",
+      "title": "Pinball",
+      "artist": "RESCENE (리센느)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-56879bfc",
+      "title": "뛰어(JUMP)",
+      "artist": "BLACKPINK",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d40efef4",
+      "title": "Ditto",
+      "artist": "NewJeans",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fbe24da8",
+      "title": "예뻤어",
+      "artist": "DAY6 (데이식스)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f16a61f8",
+      "title": "FAMOUS",
+      "artist": "ALLDAY PROJECT",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ffee736a",
+      "title": "like JENNIE",
+      "artist": "제니 (JENNIE)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7354d991",
+      "title": "달리 표현할 수 없어요",
+      "artist": "로이킴",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d4d3ecf2",
+      "title": "모르시나요(PROD.로코베리)",
+      "artist": "조째즈",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-83ac0c7f",
+      "title": "첫 만남은 계획대로 되지 않아",
+      "artist": "TWS (투어스)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-301e194d",
+      "title": "이 별로부터",
+      "artist": "아이유(IU)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1249f519",
+      "title": "너에게 닿기를",
+      "artist": "10CM",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4d578b3a",
+      "title": "Magnetic",
+      "artist": "아일릿(ILLIT)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2b7a0a3c",
+      "title": "한 페이지가 될 수 있게",
+      "artist": "DAY6 (데이식스)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-433b4863",
+      "title": "Less than a Lover",
+      "artist": "제니 (JENNIE)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8bc6234e",
+      "title": "Golden",
+      "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ee705264",
+      "title": "Skibidi",
+      "artist": "소녀시대-효리수 (Girls' Generation-HRS)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0ddd238a",
+      "title": "Supernova",
+      "artist": "aespa",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cf0caac5",
+      "title": "BiiiG",
+      "artist": "BIGBANG (빅뱅)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b0776221",
+      "title": "BANG BANG",
+      "artist": "IVE (아이브)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6af3d173",
+      "title": "Pop Off Pop Off",
+      "artist": "KiiiKiii (키키)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3d60ffa8",
+      "title": "청춘만화",
+      "artist": "이무진",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0d202a41",
+      "title": "REBEL HEART",
+      "artist": "IVE (아이브)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cd195557",
+      "title": "널",
+      "artist": "이소라",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-67e6881f",
+      "title": "Runaway",
+      "artist": "RESCENE (리센느)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-533ade1c",
+      "title": "XOXO (feat. Tabber, Rad Museum)",
+      "artist": "DEAN(딘)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-59969fbe",
+      "title": "Lemon Tang",
+      "artist": "Hearts2Hearts (하츠투하츠)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bd212e75",
+      "title": "NOT CUTE ANYMORE",
+      "artist": "아일릿(ILLIT)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-65895272",
+      "title": "APT.",
+      "artist": "로제(ROSÉ), Bruno Mars(브루노 마스)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-36e4574f",
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga(레이디 가가), Bruno Mars(브루노 마스)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-16ea4458",
+      "title": "고민중독",
+      "artist": "QWER",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5768e848",
+      "title": "사랑인가 봐",
+      "artist": "멜로망스(MeloMance)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cbdd2605",
+      "title": "Welcome to the Show",
+      "artist": "DAY6 (데이식스)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8c867bd9",
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga, Bruno Mars",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-30cdc3d9",
+      "title": "Snowman",
+      "artist": "Sia",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e5c802f0",
+      "title": "Make It To Christmas",
+      "artist": "Alessia Cara",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-47198519",
+      "title": "Heroine",
+      "artist": "Back Number",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-815d561e",
+      "title": "Pretender",
+      "artist": "Official Hige Dandism",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-110a0364",
+      "title": "Last Christmas",
+      "artist": "Wham!",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0f8ffff9",
+      "title": "晩餐歌",
+      "artist": "tuki.",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-82c4ce68",
+      "title": "Stay",
+      "artist": "The Kid LAROI, Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5484cdb5",
+      "title": "Shape of You",
+      "artist": "Ed Sheeran",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f882de4c",
+      "title": "Last Christmas",
+      "artist": "Ariana Grande",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-603cc8e4",
+      "title": "Nicole Kidman",
+      "artist": "ADELA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-185d54a2",
+      "title": "Lemon",
+      "artist": "Kenshi Yonezu",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-67ed82f0",
+      "title": "BETELGEUSE",
+      "artist": "Yuuri",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3bb08e86",
+      "title": "Christmas Without You",
+      "artist": "Ava Max",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8a7b8fbe",
+      "title": "Love Yourself",
+      "artist": "Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d982fcc8",
+      "title": "IRIS OUT",
+      "artist": "Kenshi Yonezu",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ec76bc74",
+      "title": "Supernatural",
+      "artist": "NewJeans",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ee042ff5",
+      "title": "Rockin` Around The Christmas Tree",
+      "artist": "Brenda Lee",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-619235af",
+      "title": "Text Me Merry Christmas (Feat. Kristen Bell)",
+      "artist": "Straight No Chaser",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-90aa7c62",
+      "title": "ICONIC HEART",
+      "artist": "Hearts2Hearts (하츠투하츠)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-635c64d0",
+      "title": "Like It`s Christmas",
+      "artist": "Jonas Brothers",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2236568d",
+      "title": "Cruel Summer",
+      "artist": "Taylor Swift",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2bed9fb7",
+      "title": "Mistletoe",
+      "artist": "Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5e001a55",
+      "title": "Dangerously",
+      "artist": "Charlie Puth",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cb8770c0",
+      "title": "double take",
+      "artist": "dhruv",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-050d1367",
+      "title": "I`m Not The Only One",
+      "artist": "Sam Smith",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2f15328a",
+      "title": "Beauty And A Beat (Feat. Nicki Minaj)",
+      "artist": "Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-18722bb3",
+      "title": "Off My Face",
+      "artist": "Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9ffa521f",
+      "title": "There`s Nothing Holdin` Me Back",
+      "artist": "Shawn Mendes",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e750458f",
+      "title": "Memories",
+      "artist": "Maroon 5",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-eba96037",
+      "title": "踊り子 (무희, odoriko)",
+      "artist": "Vaundy",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-61b2c30d",
+      "title": "blue",
+      "artist": "yung kai",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-02ce471a",
+      "title": "JANE DOE",
+      "artist": "Kenshi Yonezu, Utada Hikaru",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bc37672d",
+      "title": "2002",
+      "artist": "Anne-Marie",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5b9f28b6",
+      "title": "We Don`t Talk Anymore (Feat. Selena Gomez)",
+      "artist": "Charlie Puth",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-afca05af",
+      "title": "DAISIES",
+      "artist": "Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b4e2bf62",
+      "title": "It`s Beginning To Look A Lot Like Christmas",
+      "artist": "Michael Buble",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ff6cdbf9",
+      "title": "Closer (Feat. Halsey)",
+      "artist": "The Chainsmokers",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a8bdc79e",
+      "title": "Santa, Can`t You Hear Me",
+      "artist": "Kelly Clarkson, Ariana Grande",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6f248aac",
+      "title": "I Don`t Think That I Like Her",
+      "artist": "Charlie Puth",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c240ef42",
+      "title": "Die For You",
+      "artist": "The Weeknd",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fa2456a2",
+      "title": "Paris In The Rain",
+      "artist": "Lauv",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9e9487a3",
+      "title": "luther",
+      "artist": "Kendrick Lamar",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-917f8261",
+      "title": "Beautiful Things",
+      "artist": "Benson Boone",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f1d12f58",
+      "title": "Steal The Show (From “엘리멘탈”)",
+      "artist": "Lauv",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-89ef7e62",
+      "title": "That`s What I Like",
+      "artist": "Bruno Mars",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2249eb07",
+      "title": "Stuck with U",
+      "artist": "Ariana Grande, Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8ad5abb9",
+      "title": "25th",
+      "artist": "Tori Kelly",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-eace62ae",
+      "title": "Waste My Time",
+      "artist": "Marc Atlas",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-78fc8c5e",
+      "title": "Babydoll",
+      "artist": "Dominic Fike",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e31fda05",
+      "title": "Believer",
+      "artist": "Imagine Dragons",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-362b9318",
+      "title": "Painkiller",
+      "artist": "Ruel",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f006804b",
+      "title": "Lilac",
+      "artist": "Mrs. GREEN APPLE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-67abc060",
+      "title": "Until I Found You",
+      "artist": "Stephen Sanchez",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fc45bb3e",
+      "title": "I Thought I Saw Your Face Today",
+      "artist": "She & Him",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-07cb0a26",
+      "title": "Out of Time",
+      "artist": "The Weeknd",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3fb57c0f",
+      "title": "Perfect",
+      "artist": "Ed Sheeran",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f8f8bd93",
+      "title": "musubi",
+      "artist": "Ayumu Imazu",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d8ff1184",
+      "title": "Lose My Mind (feat. Doja Cat) [From F1® The Movie]",
+      "artist": "Don Toliver",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-94befdaa",
+      "title": "貴方の&#24651;人になりたい",
+      "artist": "ChoQMay",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-90dad5fa",
+      "title": "Blinding Lights",
+      "artist": "The Weeknd",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-24c46cdc",
+      "title": "Love",
+      "artist": "Keyshia Cole",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-188ea299",
+      "title": "Here With Me",
+      "artist": "d4vd",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0fcc6eb1",
+      "title": "High Hopes",
+      "artist": "Panic! At The Disco",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-54e71e4d",
+      "title": "My Love Mine All Mine",
+      "artist": "Mitski",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-679ecd40",
+      "title": "Kill Bill",
+      "artist": "SZA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-56f2abba",
+      "title": "Baby (Feat. Ludacris)",
+      "artist": "Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-355e8c57",
+      "title": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-29520a6c",
+      "title": "Sorry",
+      "artist": "Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-45215552",
+      "title": "One Of The Girls",
+      "artist": "The Weeknd, 제니 (JENNIE), Lily Rose Depp",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0d751a2a",
+      "title": "Sugar",
+      "artist": "Maroon 5",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-44241aa1",
+      "title": "Walking with You",
+      "artist": "Novelbright",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-152cf1f0",
+      "title": "Training Season",
+      "artist": "Dua Lipa",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-817fd7bc",
+      "title": "Always Remember Us This Way",
+      "artist": "Lady Gaga",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-15365c44",
+      "title": "Circles",
+      "artist": "Post Malone",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d2fbbe7f",
+      "title": "Last Night On Earth",
+      "artist": "Green Day",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0294e363",
+      "title": "Bring Me Love",
+      "artist": "John Legend",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1547aa56",
+      "title": "Propose",
+      "artist": "natori",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c32fbb7c",
+      "title": "I Ain`t Worried",
+      "artist": "OneRepublic",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d38abedc",
+      "title": "Santa`s Coming For Us",
+      "artist": "Sia",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cd392cb6",
+      "title": "KICK BACK",
+      "artist": "Kenshi Yonezu",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6b317f68",
+      "title": "One Call Away",
+      "artist": "Charlie Puth",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4172251c",
+      "title": "Peaches (Feat. Daniel Caesar, Giveon)",
+      "artist": "Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9f868684",
+      "title": "Attention",
+      "artist": "Charlie Puth",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b9860ac1",
+      "title": "When I Get Old",
+      "artist": "Christopher, 청하",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bb9283ff",
+      "title": "NIGHT DANCER",
+      "artist": "imase",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-20c20a9c",
+      "title": "One Voice",
+      "artist": "Rokudenashi",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-415f7b22",
+      "title": "These Tears",
+      "artist": "Andy Grammer",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8bee066c",
+      "title": "Love Story",
+      "artist": "Taylor Swift",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8728c61a",
+      "title": "Lost Stars",
+      "artist": "Adam Levine",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-27510513",
+      "title": "DEPENDS",
+      "artist": "XG",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-79ad6b21",
+      "title": "Bad",
+      "artist": "Christopher",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-14703115",
+      "title": "10,000 Hours",
+      "artist": "Dan + Shay, Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9844b101",
+      "title": "Love Me Not",
+      "artist": "Ravyn Lenae",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-44f28da5",
+      "title": "Dracula (JENNIE Remix)",
+      "artist": "Tame Impala, 제니 (JENNIE)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-79dd7c27",
+      "title": "サムライハ-ト (Samurai Heart) (Some Like It Hot!!) (애니메이션 `은혼` 엔딩 테마곡)",
+      "artist": "SPYAIR",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c5c71993",
+      "title": "You Make It Feel Like Christmas (Feat. Blake Shelton)",
+      "artist": "Gwen Stefani",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-12db1422",
+      "title": "Pink + White",
+      "artist": "Frank Ocean",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d8edab0e",
+      "title": "Sign Of The Times",
+      "artist": "Harry Styles",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ffb5809f",
+      "title": "Rewrite The Stars",
+      "artist": "Zac Efron, Zendaya",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a4b05bdb",
+      "title": "When I Was Your Man",
+      "artist": "Bruno Mars",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-940df869",
+      "title": "A Thousand Years",
+      "artist": "Christina Perri",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-63e92f83",
+      "title": "LADY",
+      "artist": "Kenshi Yonezu",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-02949da8",
+      "title": "Ain`t In LA",
+      "artist": "ADELA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-730c8c2f",
+      "title": "Snooze",
+      "artist": "SZA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b65bff35",
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4800c758",
+      "title": "Leave The Door Open",
+      "artist": "Bruno Mars, Anderson .Paak, Silk Sonic",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ecee8db6",
+      "title": "Christmas Song",
+      "artist": "Back Number",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-09706393",
+      "title": "It`s The Most Wonderful Time Of The Year",
+      "artist": "Andy Williams",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3c163982",
+      "title": "See You Again",
+      "artist": "Charlie Puth, Wiz Khalifa",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-72a88da6",
+      "title": "HEARTBREAK ANNIVERSARY",
+      "artist": "Giveon",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-36c39456",
+      "title": "Sakayume",
+      "artist": "King Gnu",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d75c15fc",
+      "title": "Earrings",
+      "artist": "Malcolm Todd",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f71a5212",
+      "title": "ただ君に晴れ(Tada Kimi ni Hare)",
+      "artist": "Yorushika",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-468d9f5d",
+      "title": "Shut up My Moms Calling",
+      "artist": "Hotel Ugly",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-adbd17ad",
+      "title": "Where Our Blue Is",
+      "artist": "Tatsuya Kitani",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5d1c976a",
+      "title": "The Christmas Song (Merry Christmas To You) (1999 Digital Remaster)",
+      "artist": "Nat King Cole",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-31b241d9",
+      "title": "Beggin`",
+      "artist": "Maneskin",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-340046d9",
+      "title": "Inferno",
+      "artist": "Mrs. GREEN APPLE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-747dc10e",
+      "title": "Ghost",
+      "artist": "Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ed1a3251",
+      "title": "Counting Stars",
+      "artist": "OneRepublic",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-42c61d1c",
+      "title": "The Nights",
+      "artist": "Avicii",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e0327438",
+      "title": "MSG (feat. SZA)",
+      "artist": "Don Toliver",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6d53a003",
+      "title": "夜に驅ける",
+      "artist": "YOASOBI",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-72e15e7c",
+      "title": "HERE (For Christmas)",
+      "artist": "Lukas Graham",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ddcdc6d5",
+      "title": "12:45 (Stripped)",
+      "artist": "Etham",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bb8b8de1",
+      "title": "I Like Me Better",
+      "artist": "Lauv",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-94424b0d",
+      "title": "Unstoppable",
+      "artist": "Sia",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cbc53c0e",
+      "title": "thank u, next",
+      "artist": "Ariana Grande",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0beb6f10",
+      "title": "This Love",
+      "artist": "Maroon 5",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ddca7b6a",
+      "title": "Takaneno Hanakosan",
+      "artist": "Back Number",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-628d8af3",
+      "title": "Kirari",
+      "artist": "Fujii Kaze",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c55ca6ef",
+      "title": "Loving You Girl (Feat. Hkeem)",
+      "artist": "Peder Elias",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-663c5e99",
+      "title": "back to friends",
+      "artist": "sombr",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b4374db9",
+      "title": "As It Was",
+      "artist": "Harry Styles",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-05e538c5",
+      "title": "KISS N TELL (English Ver.)",
+      "artist": "aespa",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5e1c2a4f",
+      "title": "BOY MEETS GIRL",
+      "artist": "NCT WISH",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d3c6a78e",
+      "title": "I Really Want to Stay at Your House",
+      "artist": "Hallie Coggins, Rosa Walton",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ec0ae84f",
+      "title": "What Makes You Beautiful",
+      "artist": "One Direction",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d23332aa",
+      "title": "Candy Cane Lane",
+      "artist": "Sia",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c72187e3",
+      "title": "come out and play",
+      "artist": "Billie Eilish",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-55d587cd",
+      "title": "Santa Claus Is Comin` to Town",
+      "artist": "Mariah Carey",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5cb51db5",
+      "title": "シルエット / Silhouette",
+      "artist": "Kana-Boon",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1f45fa28",
+      "title": "Shinunoga E-Wa",
+      "artist": "Fujii Kaze",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-27a52fc2",
+      "title": "Open Arms (Feat. Travis Scott)",
+      "artist": "SZA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-24a2e6a0",
+      "title": "Dance Monkey",
+      "artist": "Tones And I",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7068bb09",
+      "title": "Christmas Tree Farm",
+      "artist": "Taylor Swift",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-58c812a7",
+      "title": "Someday at Christmas",
+      "artist": "Stevie Wonder, Andra Day",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-717c42d6",
+      "title": "Right Now",
+      "artist": "NewJeans",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-58064a56",
+      "title": "Flower In A Hurricane (from GTAVI) (Feat. King Gizzard & The Lizard Wizard)",
+      "artist": "Justice, Tame Impala, SZA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-53c7930d",
+      "title": "Dry Flower",
+      "artist": "Yuuri",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-08008812",
+      "title": "Older",
+      "artist": "Sasha Alex Sloan",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c40d0c60",
+      "title": "You Deserve It All",
+      "artist": "John Legend",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b685e895",
+      "title": "oh yeah?",
+      "artist": "Steve Lacy",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c92310b2",
+      "title": "Happy End",
+      "artist": "Back Number",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-42bdb182",
+      "title": "Bad Habits",
+      "artist": "Ed Sheeran",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d2e0dd74",
+      "title": "HYPNOTIZE",
+      "artist": "XG",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cdd61238",
+      "title": "Sukidakara",
+      "artist": "Yuika",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bc25241f",
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "Dean Martin",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-169c849c",
+      "title": "This Christmas",
+      "artist": "Pink Sweat$, Donny Hathaway",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c1b0cffa",
+      "title": "Holly Jolly Christmas",
+      "artist": "Michael Buble",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-42ade47a",
+      "title": "Viva La Vida",
+      "artist": "Coldplay",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f908020a",
+      "title": "$100,000,000",
+      "artist": "Don Toliver",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5b206133",
+      "title": "more than words",
+      "artist": "Hitsujibungaku",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1e99e170",
+      "title": "CENTERSTAGE (feat. Roy Blair)",
+      "artist": "Don Toliver",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3a49630f",
+      "title": "Fall In Love Alone",
+      "artist": "Stacey Ryan",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b502e2fa",
+      "title": "Always",
+      "artist": "Daniel Caesar",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c7da8dbf",
+      "title": "Overdose",
+      "artist": "natori",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8cdd35c7",
+      "title": "AIZO",
+      "artist": "King Gnu",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f98035df",
+      "title": "Count on Christmas",
+      "artist": "Bebe Rexha",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9c159a38",
+      "title": "Something Just Like This",
+      "artist": "The Chainsmokers, Coldplay",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-767eed81",
+      "title": "Uptown Funk (Feat. Bruno Mars)",
+      "artist": "Mark Ronson",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1ca541c8",
+      "title": "Merry Christmas",
+      "artist": "Ed Sheeran, Elton John",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-61955cb6",
+      "title": "Ao To Natsu",
+      "artist": "Mrs. GREEN APPLE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-eea8807f",
+      "title": "Not Like Us",
+      "artist": "Kendrick Lamar",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ca8766a7",
+      "title": "NEW LIFE (feat. Ye)",
+      "artist": "Don Toliver",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cd901c60",
+      "title": "My Only Wish (This Year)",
+      "artist": "Britney Spears",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c9ef4508",
+      "title": "I Love You So",
+      "artist": "The Walters",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3427ea0e",
+      "title": "Think of Christmas",
+      "artist": "Anne-Marie",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-494686e1",
+      "title": "Sparkle (movie Ver.)",
+      "artist": "RADWIMPS",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ed6f78cd",
+      "title": "Cozy Little Christmas",
+      "artist": "Katy Perry",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bf0eafe0",
+      "title": "santa doesn`t know you like i do",
+      "artist": "Sabrina Carpenter",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-69a6e805",
+      "title": "Babydoll",
+      "artist": "Jamie Miller",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-640a9857",
+      "title": "End of Beginning",
+      "artist": "Djo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d2a2e2fb",
+      "title": "All I Want For Christmas Is You",
+      "artist": "New Hope Club",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-32ec419b",
+      "title": "삐그덕 (Feat. 아이유)",
+      "artist": "크러쉬 (CRUSH)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-eadda4a3",
+      "title": "Drowning",
+      "artist": "WOODZ (조승연)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f628e691",
+      "title": "너의 모든 순간",
+      "artist": "성시경",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d7932196",
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "artist": "코드 쿤스트 (CODE KUNST)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e9e14f04",
+      "title": "노스탈지아",
+      "artist": "BIG Naughty (서동현)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-37242771",
+      "title": "어제보다 슬픈 오늘",
+      "artist": "우디(Woody)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b6a7e936",
+      "title": "toxic till the end",
+      "artist": "로제 (ROSE)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-612a8de9",
+      "title": "모든 날, 모든 순간 (Every day, Every Moment)",
+      "artist": "폴킴",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-91119cdf",
+      "title": "헤어지자 말해요",
+      "artist": "박재정",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a2022e94",
+      "title": "소나기",
+      "artist": "이클립스",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a5148a1d",
+      "title": "영원은 그렇듯",
+      "artist": "리도어 (Redoor)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a02b6f93",
+      "title": "HOME SWEET HOME (feat. 태양, 대성)",
+      "artist": "G-Dragon",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3f1f1771",
+      "title": "한 페이지가 될 수 있게",
+      "artist": "DAY6",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3cf1e13b",
+      "title": "다정히 내 이름을 부르면",
+      "artist": "경서예지, 전건호",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-17c73d2d",
+      "title": "예뻤어",
+      "artist": "DAY6",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b057e8cf",
+      "title": "청혼하지 않을 이유를 못 찾았어",
+      "artist": "이무진",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-300a7027",
+      "title": "HAPPY",
+      "artist": "DAY6",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7bba7add",
+      "title": "Love Love Love",
+      "artist": "에픽하이 (EPIK HIGH)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-80d9fc2f",
+      "title": "Love wins all",
+      "artist": "아이유 (IU)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-91119277",
+      "title": "이 밤을 빌려 말해요",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-993140d8",
+      "title": "APT.",
+      "artist": "로제 (ROSE), Bruno Mars",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0b85a6d2",
+      "title": "Welcome to the Show",
+      "artist": "DAY6",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9cf77769",
+      "title": "사랑은 늘 도망가",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b6c71272",
+      "title": "오늘만 I LOVE YOU",
+      "artist": "BOYNEXTDOOR",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-466769a1",
+      "title": "좋은 밤 좋은 꿈",
+      "artist": "너드커넥션 (Nerd Connection)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5e968ee1",
+      "title": "Finest Thing",
+      "artist": "RESCENE (리센느)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5bd6ea26",
+      "title": "여름아 부탁해",
+      "artist": "볼빨간사춘기",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-72560b9f",
+      "title": "ZOOM",
+      "artist": "하데스(HADES)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bb30f908",
+      "title": "봄날",
+      "artist": "방탄소년단",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0372e774",
+      "title": "yours",
+      "artist": "데이먼스 이어 (Damons year)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e7eec805",
+      "title": "FOCUS",
+      "artist": "Hearts2Hearts (하츠투하츠)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-aef1f754",
+      "title": "STYLE",
+      "artist": "Hearts2Hearts (하츠투하츠)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bcfac67c",
+      "title": "Star Trace",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2eaebfb2",
+      "title": "사랑한 만큼",
+      "artist": "팀 (Tim)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-146fc041",
+      "title": "희재",
+      "artist": "성시경",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d5946683",
+      "title": "Vancouver",
+      "artist": "BIG Naughty (서동현)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d5b9ed62",
+      "title": "가까운 듯 먼 그대여",
+      "artist": "카더가든",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-388ccec0",
+      "title": "MEME",
+      "artist": "RESCENE (리센느)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e55d7c06",
+      "title": "시차 (We Are) (Feat. 로꼬 & GRAY)",
+      "artist": "우원재",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-564c911b",
+      "title": "거리에서 (Feat. ASH ISLAND)",
+      "artist": "릴러말즈 (Leellamarz)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a4f6d456",
+      "title": "SUN KISS",
+      "artist": "TUIDE (튜이드)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a0a18e68",
+      "title": "Ling Ling",
+      "artist": "검정치마 (The Black Skirts)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-15527e3c",
+      "title": "한시 오분 (1:05)",
+      "artist": "검정치마 (The Black Skirts)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6934f458",
+      "title": "SWIM",
+      "artist": "방탄소년단",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b23fe738",
+      "title": "And July (Feat. DEAN, DJ Friz)",
+      "artist": "헤이즈 (Heize)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0bd23dc0",
+      "title": "로맨틱 겨울 (Feat. 김진호)",
+      "artist": "김진표",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d7de4e4f",
+      "title": "인사",
+      "artist": "범진",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-dd4f064e",
+      "title": "Flower",
+      "artist": "오반 (OVAN)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-642efe4f",
+      "title": "Dragon",
+      "artist": "RESCENE (리센느)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0add275c",
+      "title": "Seven (feat. Latto) - Clean Ver.",
+      "artist": "정국",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bb99b559",
+      "title": "숲",
+      "artist": "최유리",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-54674bf6",
+      "title": "사랑의 바보",
+      "artist": "더 넛츠 (The Nuts)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-681162a2",
+      "title": "How Sweet",
+      "artist": "NewJeans",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9b2c6736",
+      "title": "빌려온 고양이 (Do the Dance)",
+      "artist": "아일릿(ILLIT)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a3ca1df7",
+      "title": "마음의 숲",
+      "artist": "조선힙합",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e452d257",
+      "title": "Dynamite",
+      "artist": "방탄소년단",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-97bafafe",
+      "title": "크리스마스니까",
+      "artist": "성시경, 박효신, 이석훈, 서인국, 빅스 (VIXX)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0950279f",
+      "title": "하루하루",
+      "artist": "BIGBANG (빅뱅)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-90240bb5",
+      "title": "사랑합니다",
+      "artist": "팀 (Tim)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-85ddabf3",
+      "title": "연애의 조건",
+      "artist": "베스티 (BESTie)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-dcb93ca6",
+      "title": "미리 메리 크리스마스 (Feat. 천둥)",
+      "artist": "아이유 (IU)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-de198aa0",
+      "title": "Must Have Love",
+      "artist": "SG 워너비, 브라운 아이드 걸스",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a3790916",
+      "title": "Eyes (Feat. Crush)",
+      "artist": "코드 쿤스트 (CODE KUNST)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-889c3f16",
+      "title": "손님",
+      "artist": "AKMU (악뮤)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-aaf67ceb",
+      "title": "FLYING HIGH WITH U",
+      "artist": "빈첸 (VINXEN)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a3467745",
+      "title": "우리들의 블루스",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-50af1c91",
+      "title": "나였으면",
+      "artist": "나윤권",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-681589d1",
+      "title": "하얀 그리움",
+      "artist": "프로미스나인 (fromis_9)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-21e6cf94",
+      "title": "Kaylee (Feat. DIMO REX)",
+      "artist": "코드 쿤스트 (CODE KUNST)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cd663100",
+      "title": "죽일 놈 (Guilty)",
+      "artist": "다이나믹 듀오 (Dynamic Duo)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d921b658",
+      "title": "비의 랩소디",
+      "artist": "임재현",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-886c4622",
+      "title": "Attention",
+      "artist": "NewJeans",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-04cada0d",
+      "title": "참 다행이야",
+      "artist": "S.Papa",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-110f1daa",
+      "title": "오랜 날 오랜 밤",
+      "artist": "AKMU (악뮤)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3d0e7c88",
+      "title": "The Chase",
+      "artist": "Hearts2Hearts (하츠투하츠)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0a91a430",
+      "title": "첫눈처럼 너에게 가겠다",
+      "artist": "에일리 (Ailee)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b06c0823",
+      "title": "행복하지 말아요",
+      "artist": "엠씨더맥스 (M.C the MAX)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-01d289ee",
+      "title": "사랑할 수밖에",
+      "artist": "볼빨간사춘기",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f99104a7",
+      "title": "또또",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7b5a5f45",
+      "title": "어른",
+      "artist": "Sondia",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-08df9f32",
+      "title": "SIGN",
+      "artist": "izna (이즈나)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e6972bff",
+      "title": "나무",
+      "artist": "카더가든",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e66d0f42",
+      "title": "자니 (Feat. DYNAMICDUO)",
+      "artist": "프라이머리 (Primary)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-37215917",
+      "title": "어디에도",
+      "artist": "엠씨더맥스 (M.C the MAX)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-04882a4d",
+      "title": "NO F**KERY (Feat. 양홍원, 아라흔)",
+      "artist": "식케이 (Sik-K), Lil Moshpit",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-519f1c4a",
+      "title": "붉은 노을",
+      "artist": "BIGBANG (빅뱅)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7e704d41",
+      "title": "OMG",
+      "artist": "NewJeans",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2f97c5b7",
+      "title": "Trip (Feat. Hannah)",
+      "artist": "릴러말즈 (Leellamarz)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3c5ab775",
+      "title": "좋니",
+      "artist": "윤종신",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-00aaa71b",
+      "title": "Sink! (Feat. WOODZ)",
+      "artist": "코드 쿤스트 (CODE KUNST)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f16c420b",
+      "title": "KISS KISS KISS (Feat. 선우 (THE BOYZ)) (Prod. by Hukky Shibaseki)",
+      "artist": "nowimyoung (나우아임영), Royal 44",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e79548b3",
+      "title": "Antifreeze",
+      "artist": "검정치마 (The Black Skirts)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-eca9d330",
+      "title": "기다린 만큼, 더",
+      "artist": "검정치마 (The Black Skirts)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1c5fb3d1",
+      "title": "우산 (Feat. 윤하)",
+      "artist": "에픽하이 (EPIK HIGH)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5af48211",
+      "title": "긴 소원 (Birthday Wish)",
+      "artist": "NMIXX",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2ce00193",
+      "title": "Prankstar (Feat. DPR IAN)",
+      "artist": "코드 쿤스트 (CODE KUNST)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9030fa35",
+      "title": "NEON",
+      "artist": "A2O LITE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6ef2d025",
+      "title": "푸른 하늘에 단비",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2763c1b3",
+      "title": "The Answer Is Yes",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-13cb312a",
+      "title": "Lowkey",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8eeda320",
+      "title": "Rewind",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-82336ead",
+      "title": "꾼",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6d6d73e3",
+      "title": "Star Trace (Future House Remix by jeonghyeon)",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6c26e3b8",
+      "title": "Star Trace (Afro Remix by IMLAY)",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-42c9da94",
+      "title": "순간을 영원처럼",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-56ce007a",
+      "title": "부디 행복해질 것",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3e5a13b2",
+      "title": "Baila",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e348ef3d",
+      "title": "모래 알갱이 RE",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3ce30131",
+      "title": "그댈 위한 멜로디",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f8ad1b61",
+      "title": "모이세",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-dec26cf5",
+      "title": "살아온 우리에게",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c6dc113a",
+      "title": "A Bientot RE",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-dd51b408",
+      "title": "미워요 RE",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a37953ec",
+      "title": "사랑은 늘 도망가 RE",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e4b9b17c",
+      "title": "New York",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bf826991",
+      "title": "나는야 HERO",
+      "artist": "임영웅",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cc5ca693",
+      "title": "빛이 나는 사람",
+      "artist": "김호중",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a416d57c",
+      "title": "함께 가 줄래",
+      "artist": "김호중",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fd9ea2fc",
+      "title": "그대... 떠나도",
+      "artist": "김호중",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fef8be40",
+      "title": "쏜살",
+      "artist": "김호중",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-569ed29c",
+      "title": "봄날에",
+      "artist": "김호중",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-36aac04c",
+      "title": "바람이 부는 날엔",
+      "artist": "김호중",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-586ca800",
+      "title": "별 헤는 밤",
+      "artist": "김호중",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-89d575e3",
+      "title": "다정히 내 이름을 부르면",
+      "artist": "경서예지",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-beeae017",
+      "title": "떠나가요, 떠나지마요 : 시대를 초월한 마음",
+      "artist": "순순희(기태)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e13ef807",
+      "title": "크리스마스니까",
+      "artist": "성시경",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9369a8d4",
+      "title": "Must Have Love (우리들의 겨울)",
+      "artist": "SG워너비",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8063e24b",
+      "title": "연애의 조건 (Love Options)",
+      "artist": "베스티",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e8c132bb",
+      "title": "Lowkey",
+      "artist": "PLAVE & RIIZE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cc3b1428",
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "artist": "코드 쿤스트 (CODE KUNST) & 정국",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b29c7fa9",
+      "title": "NEON",
+      "artist": "A2O",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d793dfcd",
+      "title": "Love wins all",
+      "artist": "아이유",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-021b81e5",
+      "title": "사랑인가 봐",
+      "artist": "멜로망스",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9dcc3862",
+      "title": "Dear my crazy soulmate",
+      "artist": "아이유",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-00efc7d7",
+      "title": "Golden",
+      "artist": "HUNTR/X",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d9b8508d",
+      "title": "APT.",
+      "artist": "로제 (ROSÉ)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b8dd7352",
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2f7e9e5c",
+      "title": "Must Have Love",
+      "artist": "SG 워너비",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4cb5a7d7",
+      "title": "Stop The Wedding!",
+      "artist": "Ashe",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9d6c99b1",
+      "title": "BbY WOW (w/ Judeline, rusowsky)",
+      "artist": "KAROL G",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7c46e88f",
+      "title": "Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",
+      "artist": "Justice",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9c323009",
+      "title": "Feliz Navidad",
+      "artist": "José Feliciano",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-dfa96271",
+      "title": "the cure",
+      "artist": "Olivia Rodrigo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5e63bbce",
+      "title": "Sleigh Ride",
+      "artist": "The Ronettes",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-78422bda",
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-150702be",
+      "title": "Holly Jolly Christmas",
+      "artist": "Michael Bublé",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ec6cf6cc",
+      "title": "Ain't In LA",
+      "artist": "ADÉLA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5a2d3ed0",
+      "title": "The One That Got Away",
+      "artist": "Katy Perry",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4acb0449",
+      "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "artist": "Nat King Cole",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-63f403ef",
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Darlene Love",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ff9f58ec",
+      "title": "Olimpo (w/ Fuerza Regida)",
+      "artist": "Neton Vega",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d10320df",
+      "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
+      "artist": "John Lennon",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-335c2379",
+      "title": "Beauty And A Beat (w/ Nicki Minaj)",
+      "artist": "Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8f33a89e",
+      "title": "Sweater Weather",
+      "artist": "The Neighbourhood",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-543c2296",
+      "title": "Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
+      "artist": "Fuerza Regida",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-432243b6",
+      "title": "Man I Need",
+      "artist": "Olivia Dean",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7dafcda8",
+      "title": "Resenha 011 (w/ Mc Livinho, Mc Lele JP, MC Jvila, DLIMA7, Davi Motta, Iguzin, Mc Davi, Mc Don Juan, Gaab, MC Dricka, MC Mari)",
+      "artist": "DG e Batidão Stronda",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-983e2453",
+      "title": "Iris",
+      "artist": "The Goo Goo Dolls",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e1963610",
+      "title": "Die With A Smile (w/ Bruno Mars)",
+      "artist": "Lady Gaga",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-387d36eb",
+      "title": "stupid song",
+      "artist": "Olivia Rodrigo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2ef9817b",
+      "title": "Just Give Me a Reason (w/ Nate Ruess)",
+      "artist": "P!nk",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ff5487df",
+      "title": "VOGUE (w/ Tame Impala, FKA twigs)",
+      "artist": "Don Toliver",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cdfd17bf",
+      "title": "Self Aware",
+      "artist": "Temper City",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1ef9cc70",
+      "title": "Sailor Song",
+      "artist": "Gigi Perez",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2b53e0b7",
+      "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+      "artist": "Paul McCartney",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9a15ece9",
+      "title": "Treat You Better",
+      "artist": "Shawn Mendes",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4e211b70",
+      "title": "SWIM",
+      "artist": "BTS",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fcf9eaff",
+      "title": "Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook)",
+      "artist": "CODE KUNST",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-35153ca6",
+      "title": "deja vu",
+      "artist": "Olivia Rodrigo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b79fc8ed",
+      "title": "Great Expectation",
+      "artist": "SIENNA SPIRO",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3a3037f6",
+      "title": "So Easy (To Fall In Love)",
+      "artist": "Olivia Dean",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e3537e9f",
+      "title": "Merry Christmas Everyone",
+      "artist": "Shakin' Stevens",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-453f4e8c",
+      "title": "ATRAVESAO (w/ Peso Pluma)",
+      "artist": "Rey Quinto",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fac6a313",
+      "title": "Creep",
+      "artist": "Radiohead",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1e7e418f",
+      "title": "Santa, Can’t You Hear Me (w/ Ariana Grande)",
+      "artist": "Kelly Clarkson",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ede96f3c",
+      "title": "Mr. Brightside",
+      "artist": "The Killers",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-43856214",
+      "title": "Step Into Christmas",
+      "artist": "Elton John",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-648d033f",
+      "title": "Vuelve",
+      "artist": "Anuel AA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ecde6779",
+      "title": "Coming Up Roses",
+      "artist": "Harry Styles",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9dd03aa8",
+      "title": "I Wanna Be Yours",
+      "artist": "Arctic Monkeys",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5d0fcb1c",
+      "title": "Cuando No Era Cantante RMX - Remix (w/ Anuel AA, Fuerza Regida, Yung Beef)",
+      "artist": "El Bogueto",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-973cbe77",
+      "title": "Run Rudolph Run - Single Version",
+      "artist": "Chuck Berry",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-44cfd2cf",
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-da37b214",
+      "title": "My Moon My Man",
+      "artist": "FINNEAS",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9c9585f0",
+      "title": "Starboy (w/ Daft Punk)",
+      "artist": "The Weeknd",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e730b82a",
+      "title": "It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters, Mitchell Ayres & His Orchestra)",
+      "artist": "Perry Como",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a98d3f83",
+      "title": "The Night We Met",
+      "artist": "Lord Huron",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-eea42829",
+      "title": "One Of The Girls (w/ JENNIE, Lily-Rose Depp)",
+      "artist": "The Weeknd",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b6b18ba9",
+      "title": "Every Breath You Take",
+      "artist": "The Police",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7473c7f3",
+      "title": "Loser",
+      "artist": "Tame Impala",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2e7ef053",
+      "title": "One Dance (w/ Wizkid, Kyla)",
+      "artist": "Drake",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0db6efc4",
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-631aaf18",
+      "title": "Bring Me To Life",
+      "artist": "Evanescence",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9a0e3f68",
+      "title": "Ordinary",
+      "artist": "Alex Warren",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bc8a61cf",
+      "title": "UNETHICAL",
+      "artist": "Faouzia",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2999937c",
+      "title": "Unforgettable (w/ Swae Lee)",
+      "artist": "French Montana",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9af7b584",
+      "title": "The End Of The World",
+      "artist": "SIENNA SPIRO",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ce1d6cc6",
+      "title": "Driving Home for Christmas - 2019 Remaster",
+      "artist": "Chris Rea",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c3a076a1",
+      "title": "Shotta's.",
+      "artist": "Season 25",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9fc18fea",
+      "title": "Locked out of Heaven",
+      "artist": "Bruno Mars",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9fbdede0",
+      "title": "Merry Christmas, Please Don't Call",
+      "artist": "Bleachers",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-762851a3",
+      "title": "Wonderwall - Remastered",
+      "artist": "Oasis",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-de367a2b",
+      "title": "Do I Wanna Know?",
+      "artist": "Arctic Monkeys",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7439bc7d",
+      "title": "505",
+      "artist": "Arctic Monkeys",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a4d1ac10",
+      "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
+      "artist": "Eagles",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-31a23e90",
+      "title": "Alice",
+      "artist": "GDEE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ee57f3a4",
+      "title": "Cinderella (w/ Ty Dolla $ign)",
+      "artist": "Mac Miller",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-380bde77",
+      "title": "Deck The Hall - Remastered 1999",
+      "artist": "Nat King Cole",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a6d58dc3",
+      "title": "Riptide",
+      "artist": "Vance Joy",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b850a2cc",
+      "title": "Do They Know It's Christmas? - 1984 Version",
+      "artist": "Band Aid",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d9815cdf",
+      "title": "Carol of the Bells (w/ John Williams)",
+      "artist": "Mykola Dmytrovych Leontovych",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e876081d",
+      "title": "Merry Christmas (w/ Elton John)",
+      "artist": "Ed Sheeran",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b40b508c",
+      "title": "Die On This Hill",
+      "artist": "SIENNA SPIRO",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-671e3ddf",
+      "title": "DtMF",
+      "artist": "Bad Bunny",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-615c2762",
+      "title": "drop dead",
+      "artist": "Olivia Rodrigo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-681a811f",
+      "title": "Reflections",
+      "artist": "The Neighbourhood",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1b9de963",
+      "title": "WILDFLOWER",
+      "artist": "Billie Eilish",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-29599eb7",
+      "title": "Alfaaz (w/ Zain Zohaib)",
+      "artist": "Hamza Malik",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e59c2565",
+      "title": "Just the Way You Are",
+      "artist": "Bruno Mars",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f00cb498",
+      "title": "Raindance (w/ Tems)",
+      "artist": "Dave",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-af7dd1ce",
+      "title": "Feel Good Inc",
+      "artist": "Gorillaz",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c29f7559",
+      "title": "My Body Isn't Ready",
+      "artist": "sombr",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-da298805",
+      "title": "Sure Thing",
+      "artist": "Miguel",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6cf7092b",
+      "title": "Pós - Ao Vivo",
+      "artist": "Felipe e Rodrigo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8be6c0e5",
+      "title": "Apocalypse",
+      "artist": "Cigarettes After Sex",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e317f044",
+      "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
+      "artist": "Frank Sinatra",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-78336d5f",
+      "title": "Risk It All",
+      "artist": "Bruno Mars",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1b6b8465",
+      "title": "The Fate of Ophelia",
+      "artist": "Taylor Swift",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-aa73ed1c",
+      "title": "Fairytale of New York (w/ Kirsty MacColl)",
+      "artist": "The Pogues",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c108fabe",
+      "title": "Dracula - JENNIE Remix (w/ JENNIE)",
+      "artist": "Tame Impala",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3390627e",
+      "title": "About You",
+      "artist": "The 1975",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2672226e",
+      "title": "Rein Me In (w/ Olivia Dean)",
+      "artist": "Sam Fender",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-794953f6",
+      "title": "La Noche Perfecta (w/ Neton Vega)",
+      "artist": "Fuerza Regida",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-40df85f8",
+      "title": "My Only Vice (w/ The Weeknd, Grand Theft Auto VI)",
+      "artist": "Justice",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b333f114",
+      "title": "Jingle Bells - Remastered 1999",
+      "artist": "Frank Sinatra",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-82c6949a",
+      "title": "Sexo Nama (w/ De La Rose)",
+      "artist": "Anuel AA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7a1145ce",
+      "title": "Blue Christmas",
+      "artist": "Elvis Presley",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-274a6815",
+      "title": "All The Stars (w/ SZA)",
+      "artist": "Kendrick Lamar",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-33540509",
+      "title": "On The Floor (w/ Pitbull)",
+      "artist": "Jennifer Lopez",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-172b598e",
+      "title": "Smells Like Teen Spirit - Remastered",
+      "artist": "Nirvana",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-dc56d4bf",
+      "title": "Somewhere Only We Know",
+      "artist": "Keane",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-405b3b00",
+      "title": "Young And Beautiful",
+      "artist": "Lana Del Rey",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-36b69904",
+      "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
+      "artist": "Bing Crosby",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-81ce9639",
+      "title": "Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
+      "artist": "Travis Scott",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4b9a6877",
+      "title": "Don't Stop The Music",
+      "artist": "Rihanna",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ff95fc48",
+      "title": "See You Again (w/ Kali Uchis)",
+      "artist": "Tyler, The Creator",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5c065d7c",
+      "title": "Only Girl (In The World)",
+      "artist": "Rihanna",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-40b10ef6",
+      "title": "BAILE INoLVIDABLE",
+      "artist": "Bad Bunny",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c057fc48",
+      "title": "Me Rehúso",
+      "artist": "Danny Ocean",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-42e70568",
+      "title": "You Make It Feel Like Christmas (w/ Blake Shelton)",
+      "artist": "Gwen Stefani",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f57a6913",
+      "title": "Hallelujah",
+      "artist": "Pentatonix",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c56b4231",
+      "title": "In the End",
+      "artist": "Linkin Park",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c56ddac1",
+      "title": "EoO",
+      "artist": "Bad Bunny",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-310906c6",
+      "title": "The Reason",
+      "artist": "Hoobastank",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c12003ac",
+      "title": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
+      "artist": "Dua Lipa",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-714759a6",
+      "title": "Little Saint Nick - Stereo Version",
+      "artist": "The Beach Boys",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-11f3287d",
+      "title": "Can't Hold Us (w/ Macklemore, Ryan Lewis, Ray Dalton)",
+      "artist": "Macklemore & Ryan Lewis",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-909949b2",
+      "title": "Es de Tejas",
+      "artist": "Fuerza Regida",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-70b3538d",
+      "title": "Empire State Of Mind (w/ Alicia Keys)",
+      "artist": "JAŸ-Z",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b1d9515f",
+      "title": "Resenha 062 (w/ Mc Livinho, Humberto & Ronaldo, MC Mari, Sofia Reis, Camila Miranda, Mc Don Juan, Panda, Davi Motta, MC Jvila, Iguzin, MC Dricka, MC LUUKY, MC Kevinho, João Neto & Frederico, Gaab, Bruno & Denner, MC Marks, Thiago Brava, Vitti, Mc Davi, DLIMA7)",
+      "artist": "DG e Batidão Stronda",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-daccf3f5",
+      "title": "Into You",
+      "artist": "Ariana Grande",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3fb39133",
+      "title": "Umbrella (w/ JAŸ-Z)",
+      "artist": "Rihanna",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c443b917",
+      "title": "Sunflower - Spider-Man: Into the Spider-Verse (w/ Swae Lee)",
+      "artist": "Post Malone",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3c7aa43e",
+      "title": "Resenha dos Amigos 4.0 (w/ Luan Pereira, Zé Vaqueiro, Felipe Amorim, J. Eskine, DLIMA7, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila Miranda, Bernardo Gomes, Du Love)",
+      "artist": "DG e Batidão Stronda",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-461417d5",
+      "title": "COQUETA (w/ Grupo Frontera)",
+      "artist": "Fuerza Regida",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-073c3c2d",
+      "title": "Give Me Everything (w/ Ne-Yo, AFROJACK, Nayer)",
+      "artist": "Pitbull",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8e36b300",
+      "title": "A Holly Jolly Christmas - Single Version",
+      "artist": "Burl Ives",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a9f9112a",
+      "title": "Music All Over Her Body",
+      "artist": "Finn Askew",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c33e0310",
+      "title": "Sweet Child O' Mine",
+      "artist": "Guns N' Roses",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-57bc84b4",
+      "title": "That’s So True",
+      "artist": "Gracie Abrams",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-664fc307",
+      "title": "Yellow",
+      "artist": "Coldplay",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-dbde1f9c",
+      "title": "Have Yourself A Merry Little Christmas - Remastered",
+      "artist": "Frank Sinatra",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0c64def7",
+      "title": "Mele Kalikimaka (Merry Christmas) (w/ The Andrews Sisters)",
+      "artist": "Bing Crosby",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d7f6bf72",
+      "title": "nothing",
+      "artist": "Steve Lacy",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e45e4344",
+      "title": "Everybody Wants To Rule The World",
+      "artist": "Tears For Fears",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-878efcfb",
+      "title": "Si Antes Te Hubiera Conocido",
+      "artist": "KAROL G",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d85c2c73",
+      "title": "take me home (4 christmas)",
+      "artist": "Olivia Rodrigo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d4a82023",
+      "title": "Las mas bonitas son p#tas",
+      "artist": "Anuel AA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ab457707",
+      "title": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
+      "artist": "Bruce Springsteen",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9e32a291",
+      "title": "체포하겠어",
+      "artist": "ILLIT",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7d3263ff",
+      "title": "Neblina (w/ Ovy On The Drums)",
+      "artist": "Anuel AA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-95ce9cb1",
+      "title": "Amanece (w/ Haze)",
+      "artist": "Anuel AA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-884c4ed4",
+      "title": "Beat It",
+      "artist": "Michael Jackson",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-53dbb93e",
+      "title": "No Lie (w/ Dua Lipa)",
+      "artist": "Sean Paul",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d157e9e3",
+      "title": "Let Down",
+      "artist": "Radiohead",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b4c93d7b",
+      "title": "Dai Dai (w/ Burna Boy)",
+      "artist": "Shakira",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-27d16655",
+      "title": "Dreams - 2001 Remaster",
+      "artist": "Fleetwood Mac",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c8000a8c",
+      "title": "Santa Baby (w/ Henri René and His Orchestra)",
+      "artist": "Eartha Kitt",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9585b55f",
+      "title": "Night Changes",
+      "artist": "One Direction",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-652ef49a",
+      "title": "traitor",
+      "artist": "Olivia Rodrigo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-24091ab0",
+      "title": "honeybee",
+      "artist": "Olivia Rodrigo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2fd3b963",
+      "title": "Willing and Able",
+      "artist": "Noah Kahan",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cf9696e8",
+      "title": "Janice STFU",
+      "artist": "Drake",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bbbf8526",
+      "title": "This Christmas",
+      "artist": "Donny Hathaway",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bdf988da",
+      "title": "Love On The Brain",
+      "artist": "Rihanna",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-440eeb38",
+      "title": "Dracula",
+      "artist": "Tame Impala",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ebfd44bb",
+      "title": "Summertime Sadness",
+      "artist": "Lana Del Rey",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-07a262f5",
+      "title": "ako ang bagyo",
+      "artist": "SHEAN",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c6985cc8",
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Mariah Carey",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-619c07b8",
+      "title": "Another Love",
+      "artist": "Tom Odell",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5c304a52",
+      "title": "Winter Wonderland",
+      "artist": "Laufey",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5042c482",
+      "title": "The Man Who Can't Be Moved",
+      "artist": "The Script",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b824442a",
+      "title": "Jamaican (Bam Bam) (w/ SOLTO (FR))",
+      "artist": "HUGEL",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d6477e96",
+      "title": "Let Me Love You (w/ Justin Bieber)",
+      "artist": "DJ Snake",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-44cd8134",
+      "title": "Purple Rain",
+      "artist": "Prince",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c0dab97e",
+      "title": "Geme Baixo (w/ Menor MC, Honaiser, DJ Dael, DJ JOÃO PEREIRA, G.A, Galdino)",
+      "artist": "MC Jvila",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f5d61c8b",
+      "title": "Love Options",
+      "artist": "BESTie",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-082678b6",
+      "title": "The Adult I Dreamed Of",
+      "artist": "머무르",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-15daa086",
+      "title": "NEON (w/ A2O LITE)",
+      "artist": "A2O",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-02486114",
+      "title": "Who",
+      "artist": "Jimin",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-baa37a04",
+      "title": "With",
+      "artist": "RESCENE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6ad6cad5",
+      "title": "REDRED",
+      "artist": "CORTIS",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-678754f8",
+      "title": "LOVE ATTACK",
+      "artist": "RESCENE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-74ae8ba1",
+      "title": "Seven (w/ Latto)",
+      "artist": "Jung Kook",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1fbde98c",
+      "title": "If I have you only (My love X Nerd Connection)",
+      "artist": "Nerd Connection",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6d2a481c",
+      "title": "Inside Out",
+      "artist": "RESCENE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-654d78fb",
+      "title": "When I stop thinking",
+      "artist": "Choi Yu Ree",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b5228bd5",
+      "title": "It's Me",
+      "artist": "ILLIT",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4fff9d43",
+      "title": "NO FUCKERY (Feat. YANGHONGWON, ARAHEUN) (w/ Lil Moshpit, YANGHONGWON, ARAHEUN)",
+      "artist": "Sik-K",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-78fe22ab",
+      "title": "BAD",
+      "artist": "ATEEZ",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fc158ab6",
+      "title": "Forever Has Always Been",
+      "artist": "Redoor",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d4ddad04",
+      "title": "Landing in Love",
+      "artist": "HANRORO",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6309987a",
+      "title": "GiiiRIP",
+      "artist": "BIGBANG",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-52768ce4",
+      "title": "0+0",
+      "artist": "HANRORO",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7d162a79",
+      "title": "Looks Can Kill",
+      "artist": "IVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5a0c862b",
+      "title": "Deja Vu",
+      "artist": "RESCENE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e766ecb0",
+      "title": "Let Me Love My Youth",
+      "artist": "HANRORO",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c2e19219",
+      "title": "‎Good Night Good Dream",
+      "artist": "Nerd Connection",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1d36c90e",
+      "title": "Pretty Girl",
+      "artist": "RESCENE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0e4d7595",
+      "title": "I’m gonna TOESA",
+      "artist": "SOYEON",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b86726b2",
+      "title": "A Letter For You",
+      "artist": "Kim Na Young",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-97ef6d15",
+      "title": "Ling Ling",
+      "artist": "The Black Skirts",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-406b28a7",
+      "title": "Every moment of you",
+      "artist": "Sung Si Kyung",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0c611a86",
+      "title": "When it snows(Feat.Heize) (w/ Heize)",
+      "artist": "LEE MU JIN",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-262533fd",
+      "title": "404 (New Era)",
+      "artist": "KiiiKiii",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-324bc13a",
+      "title": "How can I love the heartbreak, you're the one I love",
+      "artist": "AKMU",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-64aa9e34",
+      "title": "Catch Catch",
+      "artist": "YENA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-feff80a5",
+      "title": "OK OK OK (Feat. ZICO) (w/ Lil Moshpit, ZICO)",
+      "artist": "Sik-K",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e3d33cb9",
+      "title": "for lovers who hesitate",
+      "artist": "JANNABI",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0831ac01",
+      "title": "seesaw (Feat. IU) (w/ IU)",
+      "artist": "Crush",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-443b84dc",
+      "title": "Suddenly",
+      "artist": "I.O.I",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6a11d64b",
+      "title": "We Are (w/ Loco, GRAY)",
+      "artist": "Woo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c05a23ff",
+      "title": "Angel Bite",
+      "artist": "TOMORROW X TOGETHER",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e7a2b381",
+      "title": "Magnetic",
+      "artist": "ILLIT",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-10ff9eef",
+      "title": "One-sided love (w/ Choi Yu Ree)",
+      "artist": "Jinyoung",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-27628843",
+      "title": "Pop Off Pop Off",
+      "artist": "KiiiKiii",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a922d1a4",
+      "title": "Sakuranbo",
+      "artist": "YENA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f8b492c8",
+      "title": "On the street (Feat. ASH ISLAND) (w/ ASH ISLAND)",
+      "artist": "Leellamarz",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-de326007",
+      "title": "Nostalgia",
+      "artist": "BIG Naughty",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-04e6d49f",
+      "title": "The First Snow",
+      "artist": "EXO",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-64f49861",
+      "title": "The Snowman",
+      "artist": "Jung Seung Hwan",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-20882261",
+      "title": "Michide -On The Road-",
+      "artist": "Sung Si Kyung",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-10eba24a",
+      "title": "나였으면",
+      "artist": "Na Yoon Kwon",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f7db6c40",
+      "title": "Love Love Love",
+      "artist": "Epik High",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3f413ef4",
+      "title": "사랑한 만큼",
+      "artist": "Tim",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a08159f5",
+      "title": "사랑의 바보",
+      "artist": "The NuTs",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-872656b0",
+      "title": "SIGN",
+      "artist": "izna",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cb2aa192",
+      "title": "NOT CUTE ANYMORE",
+      "artist": "ILLIT",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e5c994b1",
+      "title": "Forest",
+      "artist": "Choi Yu Ree",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fd8dee21",
+      "title": "Joy, Sorrow, A Beautiful Heart",
+      "artist": "AKMU",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-467c8ec0",
+      "title": "Standing Next to You",
+      "artist": "Jung Kook",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d2dd2b8c",
+      "title": "Prankstar (Feat. DPR IAN) (w/ DPR IAN)",
+      "artist": "CODE KUNST",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-99384397",
+      "title": "Runaway",
+      "artist": "RESCENE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-53f003a4",
+      "title": "Every day, Every Moment",
+      "artist": "Paul Kim",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5d9a5592",
+      "title": "Boat",
+      "artist": "george",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8d924b03",
+      "title": "ToTo",
+      "artist": "Lim Young Woong",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d237f54b",
+      "title": "벌써 일년",
+      "artist": "Brown Eyes",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ebb1db08",
+      "title": "IWALY (Remain in Love)",
+      "artist": "izna",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3271c4fd",
+      "title": "Slayz (w/ YANGHONGWON, Bumby)",
+      "artist": "RYUHAIF",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c629da5a",
+      "title": "Heavenly fate",
+      "artist": "LEECHANGSUB",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-69048ead",
+      "title": "Closely Far Away",
+      "artist": "Car, the garden",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2a1cf64e",
+      "title": "Pinball",
+      "artist": "RESCENE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-537d6dc1",
+      "title": "And July (w/ DEAN, dj friz)",
+      "artist": "Heize",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-eb862dce",
+      "title": "Like it",
+      "artist": "Yoon Jong Shin",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e9758e77",
+      "title": "OHAYO MY NIGHT (w/ PATEKO)",
+      "artist": "D-Hack",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-18ff1093",
+      "title": "1:05",
+      "artist": "The Black Skirts",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c7d6c076",
+      "title": "Coming Of Age Story",
+      "artist": "LEE MU JIN",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fd183c93",
+      "title": "사랑은 왜 해",
+      "artist": "Choi Jung Chul",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7d5ca993",
+      "title": "Drip",
+      "artist": "ATEEZ",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-efb20704",
+      "title": "Unspecial",
+      "artist": "TAEYEON",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-300ddb4f",
+      "title": "사랑합니다...",
+      "artist": "Tim",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fd5c6cf7",
+      "title": "Paradise of Rumors",
+      "artist": "AKMU",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7c086709",
+      "title": "ヒロイン",
+      "artist": "back number",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-26c848ac",
+      "title": "Lowkey (w/ RIIZE)",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-92f35ada",
+      "title": "Grown Ups",
+      "artist": "Sondia",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b8535291",
+      "title": "우산 (w/ Younha)",
+      "artist": "Epik High",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-26d48567",
+      "title": "If You Ask Me What Love Is",
+      "artist": "Roy Kim",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8baeda35",
+      "title": "No Make Up",
+      "artist": "Zion.T",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-454a87a3",
+      "title": "Bansanka",
+      "artist": "TAEYEON",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a66ee9ab",
+      "title": "Let's Say Goodbye",
+      "artist": "Parc Jae Jung",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-77efefe3",
+      "title": "Endangered Love",
+      "artist": "LEE CHANHYUK",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-004eb915",
+      "title": "I Guess I Loved You",
+      "artist": "Yoon Do Hyun",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8070528c",
+      "title": "Trip (w/ Hannah)",
+      "artist": "Leellamarz",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6ba6ba0d",
+      "title": "Billyeoon Goyangi (Do the Dance)",
+      "artist": "ILLIT",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-63bd2652",
+      "title": "toxic till the end",
+      "artist": "ROSÉ",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a19ee6fc",
+      "title": "Guilty",
+      "artist": "Dynamicduo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1373de84",
+      "title": "가시",
+      "artist": "BUZZ",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-20cb4cd8",
+      "title": "The time of walking on remembrance",
+      "artist": "NELL",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2ea9db8a",
+      "title": "Amor",
+      "artist": "Baek A",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2dacdb1c",
+      "title": "Antifreeze",
+      "artist": "Yerin Baek",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-391b1a23",
+      "title": "No matter where",
+      "artist": "M.C the Max",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cbe15fd0",
+      "title": "EVERYTHING",
+      "artist": "The Black Skirts",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0f6f5dd9",
+      "title": "HARU HARU - KR Ver.",
+      "artist": "BIGBANG",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7d8cc0cb",
+      "title": "Sadder Than Yesterday",
+      "artist": "Woody",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f1dcd092",
+      "title": "Till The End of Time",
+      "artist": "The Black Skirts",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6f6cf11c",
+      "title": "ICONIC HEART",
+      "artist": "Hearts2Hearts",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-87c6eae5",
+      "title": "instagram",
+      "artist": "DEAN",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fdc593f3",
+      "title": "Never Ending Story",
+      "artist": "BOOHWAL",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2d65fa35",
+      "title": "love.",
+      "artist": "wave to earth",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fae697f8",
+      "title": "My whole world",
+      "artist": "Car, the garden",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b2d93db6",
+      "title": "Fije",
+      "artist": "Sung Si Kyung",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6c46e977",
+      "title": "Birthday Wish",
+      "artist": "NMIXX",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-336bc5e8",
+      "title": "행복하지 말아요",
+      "artist": "M.C the Max",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8c2a5bb7",
+      "title": "BANG BANG",
+      "artist": "IVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-51a552e6",
+      "title": "Miniskirt",
+      "artist": "AOA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-40b1c3a3",
+      "title": "TIME CAPSULE",
+      "artist": "DAVICHI",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b13e7087",
+      "title": "What is Love?",
+      "artist": "TWICE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3acd67ec",
+      "title": "고백",
+      "artist": "DELISPICE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-113a5d0a",
+      "title": "Antifreeze",
+      "artist": "The Black Skirts",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b68fdf6d",
+      "title": "GO!",
+      "artist": "CORTIS",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5910c06e",
+      "title": "Jasmine",
+      "artist": "DPR LIVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-705efc37",
+      "title": "Say Yes (w/ Punch)",
+      "artist": "Loco",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a6889e86",
+      "title": "Be Mine",
+      "artist": "Jimin",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-dfc684e3",
+      "title": "나무",
+      "artist": "Car, the garden",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-dd68a273",
+      "title": "FLYING HIGH WITH U",
+      "artist": "VINXEN",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-04043cff",
+      "title": "Eternal love",
+      "artist": "BOL4",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-81b0fbd6",
+      "title": "Please Be Happy",
+      "artist": "Lim Young Woong",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6dc0e9af",
+      "title": "actually",
+      "artist": "ZICO",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0aeebb37",
+      "title": "응급실",
+      "artist": "Izi",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7fb3c5a3",
+      "title": "Kaylee (Feat. DIMO REX) (w/ DIMO REX)",
+      "artist": "CODE KUNST",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a06d2758",
+      "title": "She's laughing",
+      "artist": "Kim Hyung Joong",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-92d5f8b3",
+      "title": "Johnny (w/ Dynamicduo)",
+      "artist": "Primary",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f1ffe28b",
+      "title": "3D (w/ Jack Harlow)",
+      "artist": "Jung Kook",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-18a4b705",
+      "title": "Don’t Say You Love Me",
+      "artist": "Jin",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f16bc91a",
+      "title": "ベテルギウス",
+      "artist": "Yuuri",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d163b78d",
+      "title": "ROSE (w/ Skinny Brown, Homeboy)",
+      "artist": "YANGHONGWON",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0a2d0173",
+      "title": "To Reach You",
+      "artist": "10CM",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e889a850",
+      "title": "Last Goodbye",
+      "artist": "AKMU",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-50534a87",
+      "title": "A Letter",
+      "artist": "BUMJIN",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d0794a71",
+      "title": "What Would Have Been? (Feat. Lena Park) (w/ Lena Park)",
+      "artist": "PSY",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e43a5609",
+      "title": "Rhapsody of Sadness",
+      "artist": "Lim Jae Hyun",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7cb6c827",
+      "title": "Super Shy",
+      "artist": "NewJeans",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3ff2e020",
+      "title": "Can't Have You",
+      "artist": "Bank",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7c64e914",
+      "title": "너를 위해",
+      "artist": "Lim Jae Beum",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ab3c26f0",
+      "title": "Eternal Moment",
+      "artist": "Lim Young Woong",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-461cf5b3",
+      "title": "BiiiG",
+      "artist": "BIGBANG",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6b0feeb0",
+      "title": "CROOKED",
+      "artist": "G-DRAGON",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-038be666",
+      "title": "Baila",
+      "artist": "Lim Young Woong",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ec734485",
+      "title": "Aqua Man",
+      "artist": "Beenzino",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-69ef367b",
+      "title": "Skrr (w/ GISELLE)",
+      "artist": "HAON",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7722389b",
+      "title": "question mark (Feat. CHOIZA Of Dynamicduo, Zion.T) (w/ CHOIZA, Zion.T)",
+      "artist": "Primary",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c1fae547",
+      "title": "Sweet Rain",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ac952bdc",
+      "title": "Still With You",
+      "artist": "Jung Kook",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8c6a6059",
+      "title": "Romantic winter (w/ Kim Jin Ho)",
+      "artist": "Kim Jin Pyo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4564834c",
+      "title": "Lucky Girl Syndrome",
+      "artist": "ILLIT",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-134a3d5c",
+      "title": "As If It's Your Last",
+      "artist": "BLACKPINK",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8a2c7f42",
+      "title": "Moise",
+      "artist": "Lim Young Woong",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c328a729",
+      "title": "Time of Our Life -Japanese ver.- - Japanese ver.",
+      "artist": "DAY6",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f6d90c62",
+      "title": "Propose",
+      "artist": "LEE MU JIN",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8ff2a873",
+      "title": "O rae dwaen no lae",
+      "artist": "Standing Egg",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c507cab6",
+      "title": "Memory Of The Wind",
+      "artist": "Naul",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-67bcdcd1",
+      "title": "너의 차선",
+      "artist": "조선힙합",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e27205df",
+      "title": "마음이라는 우물",
+      "artist": "조선힙합",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e4a2d40f",
+      "title": "나를 사랑하지 말아요",
+      "artist": "허각",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4267bacd",
+      "title": "Golden",
+      "artist": "KPop Demon Hunters Cast",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1a10b7ca",
+      "title": "행복하지 말아요",
+      "artist": "DK(디셈버)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-79993fb8",
+      "title": "또 사랑이라니 (Prod. 윤종신)",
+      "artist": "이창섭",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-da1340bb",
+      "title": "푸른 산호초",
+      "artist": "이수현",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c0a6e70d",
+      "title": "눈을 감아도(2026)",
+      "artist": "순순희(지환)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3f1a5d84",
+      "title": "슬픈 초대장",
+      "artist": "순순희(지환)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-14471dfe",
+      "title": "그래 늦지 않았어 (2025)",
+      "artist": "아샤트리",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4a922e6d",
+      "title": "눈물이 더 가까운 사람 (2026)",
+      "artist": "먼데이 키즈",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-47abd5bc",
+      "title": "미치게 그리워서",
+      "artist": "황가람",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-443f75b8",
+      "title": "MY LOVE(2025)",
+      "artist": "이예은",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-36fc3e3a",
+      "title": "계절의 끝",
+      "artist": "박재정",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6d258e67",
+      "title": "Stay",
+      "artist": "씨야(SeeYa)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9a0e44ba",
+      "title": "미장센",
+      "artist": "에픽하이 (EPIK HIGH)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-016b184b",
+      "title": "시작의 아이",
+      "artist": "마크툽(Maktub)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-eaa8c057",
+      "title": "마치 오늘처럼",
+      "artist": "정승환",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5998d205",
+      "title": "나의 하루처럼",
+      "artist": "성시경",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-21936355",
+      "title": "나는 아픈 건 딱 질색이니까",
+      "artist": "i-dle (아이들)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-faa10d61",
+      "title": "당신이 좋아",
+      "artist": "찐이",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a55acf4a",
+      "title": "REBELS",
+      "artist": "이세계아이돌 (ISEGYE IDOL)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-659b379e",
+      "title": "눈사람",
+      "artist": "정동원 (JD1)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-14a786a4",
+      "title": "잘자 (Feat. ASH ISLAND)",
+      "artist": "BE'O (비오)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e12be2cc",
+      "title": "독백",
+      "artist": "정동원 (JD1)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bf9fa02d",
+      "title": "Call My Name",
+      "artist": "솔진 (soul_Jin)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1a8bae10",
+      "title": "Hong Kong (feat. 王菲季候風)",
+      "artist": "The Weeknd",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5ef60bbe",
+      "title": "bad guy",
+      "artist": "Billie Eilish",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d12fb6a0",
+      "title": "Don`t Start Now",
+      "artist": "Dua Lipa",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f4573513",
+      "title": "Animal",
+      "artist": "KATSEYE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d89fce60",
+      "title": "Never Not",
+      "artist": "Lauv",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cba07f83",
+      "title": "グッバイバイ / Good bye-bye",
+      "artist": "Ai Tomioka",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f3ec4176",
+      "title": "Levitating",
+      "artist": "Dua Lipa",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f8cb29a4",
+      "title": "Suiheisen",
+      "artist": "Back Number",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-070002b3",
+      "title": "Flower",
+      "artist": "Johnny Stimson",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c93d7df5",
+      "title": "ピスサイン / Peace Sign",
+      "artist": "Kenshi Yonezu",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a7dd7729",
+      "title": "Hanataba",
+      "artist": "Back Number",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2541ab10",
+      "title": "I Want You",
+      "artist": "ENHYPEN",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-56d13a06",
+      "title": "Boogie Woogie",
+      "artist": "NCT DREAM",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-87495033",
+      "title": "봄여름가을겨울 (Still Life)",
+      "artist": "BIGBANG (빅뱅)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6a36bde1",
+      "title": "Vitamin ME",
+      "artist": "프로미스나인 (fromis_9)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4e4d8676",
+      "title": "떠나가요, 떠나지마요 : 시대를 초월한 마음",
+      "artist": "순순희(기태), 백예슬",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6c1af988",
+      "title": "Lovesick",
+      "artist": "채령 (ITZY)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-efac9761",
+      "title": "잘 지내자, 우리",
+      "artist": "최유리",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-85067e5b",
+      "title": "Timeless",
+      "artist": "SG 워너비",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a48bbe60",
+      "title": "가시",
+      "artist": "버즈 (Buzz)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6e55b3e6",
+      "title": "Timeless (w/ Playboi Carti)",
+      "artist": "The Weeknd",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d87102a0",
+      "title": "Amor",
+      "artist": "Emmanuel Cortes",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e8c96069",
+      "title": "I Love You, I'm Sorry",
+      "artist": "Gracie Abrams",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-7e286406",
+      "title": "Love Me Harder (w/ The Weeknd)",
+      "artist": "Ariana Grande",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2b8d9d2d",
+      "title": "Lovers Rock",
+      "artist": "TV Girl",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2fb02a02",
+      "title": "Legendary Lovers",
+      "artist": "Katy Perry",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1ed56a88",
+      "title": "New York",
+      "artist": "Lim Young Woong",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-36d8f7be",
+      "title": "For Us",
+      "artist": "Lim Young Woong",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bf3be6f6",
+      "title": "Slightly Tipsy (She is My Type♡ X SANDEUL)",
+      "artist": "Sandeul",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ba89a80e",
+      "title": "A Bientot RE",
+      "artist": "Lim Young Woong",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-96f0889c",
+      "title": "눈의 꽃 - 미안하다, 사랑한다 (Original Television Soundtrack)",
+      "artist": "Park Hyo Shin",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fb30221c",
+      "title": "I'm a Little Drunk",
+      "artist": "Lim Jae Hyun",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c30a7db3",
+      "title": "작은 것들을 위한 시 (Boy With Luv) [feat. Halsey]",
+      "artist": "방탄소년단",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4e69ef58",
+      "title": "Save our lives",
+      "artist": "포레스텔라(Forestella)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-390a6384",
+      "title": "White Night (백야) (Remaster ver.)",
+      "artist": "포레스텔라(Forestella)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ea6c10c6",
+      "title": "Dream A Little Dream Of Me",
+      "artist": "포레스텔라(Forestella)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d4cc59b8",
+      "title": "그리고 봄",
+      "artist": "포레스텔라(Forestella)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-23cbf2ef",
+      "title": "Etude",
+      "artist": "포레스텔라(Forestella)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9f563b94",
+      "title": "Still Here",
+      "artist": "포레스텔라(Forestella)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-dfdf68b8",
+      "title": "Armageddon",
+      "artist": "포레스텔라(Forestella)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1457d2b8",
+      "title": "Snow Globe",
+      "artist": "포레스텔라(Forestella)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-720589fc",
+      "title": "함께라는 이유",
+      "artist": "포레스텔라(Forestella)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3bd5845d",
+      "title": "For Life",
+      "artist": "포레스텔라(Forestella)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a4a0400d",
+      "title": "A Nonsense Christmas",
+      "artist": "Sabrina Carpenter",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1fcdbfc3",
+      "title": "Thank God It's Christmas",
+      "artist": "Queen",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1444c1df",
+      "title": "Postinho de Gasolina (w/ Grelo)",
+      "artist": "João Gustavo e Murilo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-08e3f4d6",
+      "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+      "artist": "Gene Autry",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-93782d3f",
+      "title": "Christmas Time Is Here - Vocal / Remastered 2026",
+      "artist": "Vince Guaraldi Trio",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fe069fd4",
+      "title": "Christmas Lights",
+      "artist": "Coldplay",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3c600851",
+      "title": "Resenha dos Amigos 2.0 ( Especial ) (w/ Iguzin, DLIMA7, Bernardo Gomes, Ana Liz, Sofia Reis, Davi Motta, Camila Miranda)",
+      "artist": "DG e Batidão Stronda",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3d7e8118",
+      "title": "I Saw Mommy Kissing Santa Claus",
+      "artist": "The Jackson 5",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8db8fa2a",
+      "title": "Iqro'",
+      "artist": "Raim Laode",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3ba935c2",
+      "title": "Rudolph The Red-Nosed Reindeer",
+      "artist": "Burl Ives",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6c58516c",
+      "title": "Sesi Potret (w/ Ari Lesmana)",
+      "artist": "eńau",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-db84eda4",
+      "title": "Fall in Fall",
+      "artist": "VIBE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b1e9b6da",
+      "title": "Silently Completely Eternally",
+      "artist": "Nerd Connection",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1208ecf9",
+      "title": "Spring Is Gone by chance (w/ YUJU)",
+      "artist": "Loco",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8fce3e47",
+      "title": "KOKO NI ARU",
+      "artist": "D-Hack",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a1b6c555",
+      "title": "Stay (w/ Justin Bieber)",
+      "artist": "The Kid LAROI",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-048f1bc3",
+      "title": "BEEF (w/ Lil Moshpit)",
+      "artist": "Sik-K",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9e5a357e",
+      "title": "Sunset Glow",
+      "artist": "BIGBANG",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-29d05112",
+      "title": "Y (Please Tell Me Why)",
+      "artist": "freestyle",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-daf1df98",
+      "title": "미안해서 미안해 (w/ G.NA)",
+      "artist": "Kim Jin Pyo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b30e4238",
+      "title": "Baby I need you",
+      "artist": "JANNABI",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f4879f8f",
+      "title": "Officially Missing You",
+      "artist": "Geeks",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8d4344ad",
+      "title": "BEEF",
+      "artist": "식케이 & 릴 모쉬핏",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-82469225",
+      "title": "GO WITH THE FLOW (feat. BewhY)",
+      "artist": "식케이 & 릴 모쉬핏",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0c51a05f",
+      "title": "화이트 (White)",
+      "artist": "온앤오프(ONF)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-22d67a66",
+      "title": "마지막 밤차",
+      "artist": "찐이",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-714f2c51",
+      "title": "사랑.. 슬프고도 우습다",
+      "artist": "도아지환",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-503a2542",
+      "title": "다시는 오지 않을 밤",
+      "artist": "성연(SUNGYEON)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-22d64fd2",
+      "title": "지금 이 순간 내 곁에 머물러줘",
+      "artist": "서도아[Do-A]",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2e145324",
+      "title": "ABC",
+      "artist": "하데스(HADES)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-931e7a20",
+      "title": "Tu Boda (w/ Fuerza Regida)",
+      "artist": "Oscar Maydon",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8af7b87e",
+      "title": "Take on Me - 2015 Remaster",
+      "artist": "a-ha",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cf32f924",
+      "title": "Hips Don't Lie (w/ Wyclef Jean)",
+      "artist": "Shakira",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-40be0e1d",
+      "title": "No Scrubs",
+      "artist": "TLC",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f177c155",
+      "title": "Movin' To The Sun (w/ Imael Angel, Ultra Naté)",
+      "artist": "HUGEL",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-02bea8e5",
+      "title": "Veezha Veera (From \"O.M: Operation Mole\") (w/ Tippu, Arun Srinivasan)",
+      "artist": "Sai Abhyankkar",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c5c3e3da",
+      "title": "여전히 아름다운지 (w/ 김연우)",
+      "artist": "TOY | YOO HEE YEOL",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ce0a9308",
+      "title": "GO WITH THE FLOW (Feat. BewhY) (w/ Lil Moshpit, BewhY)",
+      "artist": "Sik-K",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-36eeddd3",
+      "title": "LOV3 (Feat. Bryan Chase, Okasian) (w/ Lil Moshpit, Bryan Chase, Okasian)",
+      "artist": "Sik-K",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-578c1eb1",
+      "title": "Episode",
+      "artist": "LEE MU JIN",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d2b664ba",
+      "title": "U (w/ Lil Moshpit)",
+      "artist": "Sik-K",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a5a42b8d",
+      "title": "SOMETHING LIKE THAT (Feat. HAON, DIMO REX) (w/ Lil Moshpit, HAON, DIMO REX)",
+      "artist": "Sik-K",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-68cadb51",
+      "title": "SOMETHING LIKE THAT (feat. HAON & DIMO REX)",
+      "artist": "식케이 & 릴 모쉬핏",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4d9140b7",
+      "title": "Pretty Girl",
+      "artist": "리센느",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-656fda09",
+      "title": "너밖에 안 보여(feat. 서도아)",
+      "artist": "Velvet Arcade",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-da1e9302",
+      "title": "너만 보여 난 (feat.성연 SUNGYEON)​",
+      "artist": "Velvet Arcade",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a6d8d506",
+      "title": "WHERE IS MY HUSBAND!",
+      "artist": "RAYE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-886a5202",
+      "title": "S&M",
+      "artist": "Rihanna",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a584ff2b",
+      "title": "12 to 12",
+      "artist": "sombr",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-30593431",
+      "title": "SUN IN THE DARK (w/ Lil Moshpit)",
+      "artist": "Sik-K",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3813c4ee",
+      "title": "SIK INTERLUDE (w/ Lil Moshpit)",
+      "artist": "Sik-K",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d132fef1",
+      "title": "Born Savage",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-59e2bbce",
+      "title": "CALL MY BLUFF (Feat. Paloalto, JUSTHIS) (w/ Lil Moshpit, Paloalto, 저스디스 (JUSTHIS))",
+      "artist": "Sik-K",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1476d3c0",
+      "title": "SUPERSTAR",
+      "artist": "A2O",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-88f06017",
+      "title": "SUN IN THE DARK",
+      "artist": "식케이 & 릴 모쉬핏",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-50ee62de",
+      "title": "U",
+      "artist": "식케이 & 릴 모쉬핏",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8c5adb6d",
+      "title": "Orbiter",
+      "artist": "Noah Kahan",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f54ab402",
+      "title": "Homewrecker",
+      "artist": "sombr",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ed36bb73",
+      "title": "MSG (w/ SZA)",
+      "artist": "Don Toliver",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b31d1b03",
+      "title": "Flashing Lights (w/ Dwele)",
+      "artist": "Kanye West",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-31f3210d",
+      "title": "Payphone (w/ Wiz Khalifa)",
+      "artist": "Maroon 5",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c39d759d",
+      "title": "Cinnamon Girl",
+      "artist": "Lana Del Rey",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-60a13a66",
+      "title": "GGUN",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-dd465e73",
+      "title": "Good Goodbye",
+      "artist": "HWASA",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fc59a344",
+      "title": "Eyes (Feat. Crush) (w/ Crush)",
+      "artist": "CODE KUNST",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-14f10ae6",
+      "title": "그런 일은",
+      "artist": "Park Hwayobi",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6e0ffe1f",
+      "title": "It Takes Time (Feat. Colde) (w/ Colde)",
+      "artist": "Loco",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ca0f8486",
+      "title": "SIK INTERLUDE",
+      "artist": "식케이 & 릴 모쉬핏",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-dad93363",
+      "title": "Unspecial",
+      "artist": "태연",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0df83a63",
+      "title": "Sink!",
+      "artist": "코드 쿤스트 & WOODZ",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cfbd3eb2",
+      "title": "Closer (w/ Halsey)",
+      "artist": "The Chainsmokers",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-034c418d",
+      "title": "Escapism. (w/ 070 Shake)",
+      "artist": "RAYE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-966da2c7",
+      "title": "Lush Life",
+      "artist": "Zara Larsson",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-92b07e19",
+      "title": "Zombie - 2025 Remastered",
+      "artist": "The Cranberries",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2e73f7fc",
+      "title": "Duvet",
+      "artist": "bôa",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-809c6a0a",
+      "title": "Thunderstruck",
+      "artist": "AC/DC",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ba87f9db",
+      "title": "we can't be friends (wait for your love)",
+      "artist": "Ariana Grande",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ca2c39e6",
+      "title": "No One Noticed",
+      "artist": "The Marías",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-06d3f1c4",
+      "title": "Dilruba Dilnasheen (w/ Siddhant Kaushal)",
+      "artist": "Rito Riba",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-28042e41",
+      "title": "Stitches",
+      "artist": "Shawn Mendes",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2199c850",
+      "title": "Love Is Enough - Original",
+      "artist": "PLAVE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-37c6c82c",
+      "title": "I Hate You RE",
+      "artist": "Lim Young Woong",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-78348033",
+      "title": "Love Always Runs Away RE",
+      "artist": "Lim Young Woong",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-212ed4fc",
+      "title": "Grain of Sand RE",
+      "artist": "Lim Young Woong",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-b216c7c0",
+      "title": "I'll Like You",
+      "artist": "ILLIT",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-63e57778",
+      "title": "Backseat Promises (Band Ver.)",
+      "artist": "강다니엘(KANG DANIEL)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f28b353f",
+      "title": "Little Bit Lost (Band Ver.)",
+      "artist": "강다니엘(KANG DANIEL)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a103d8ee",
+      "title": "Blue (White Ver.)",
+      "artist": "강다니엘(KANG DANIEL)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ece26488",
+      "title": "수채화 (Band Ver.)",
+      "artist": "강다니엘(KANG DANIEL)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c130ad7b",
+      "title": "Stay (Band Ver.)",
+      "artist": "강다니엘(KANG DANIEL)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-af9b5dd3",
+      "title": "그 사람 너라서",
+      "artist": "서도아[Do-A]",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-660774e0",
+      "title": "두번째 지구",
+      "artist": "하데스(HADES)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-240c365a",
+      "title": "MEGA PIECE HARMONY",
+      "artist": "하데스(HADES)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2b8241bf",
+      "title": "어린 나 (Little Me)",
+      "artist": "키마",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-44440750",
+      "title": "태양",
+      "artist": "키마",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-38b7f9f1",
+      "title": "CENTERSTAGE (w/ Roy Blair)",
+      "artist": "Don Toliver",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-df0f9f23",
+      "title": "Party With The Boys",
+      "artist": "Don Toliver",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c909706d",
+      "title": "Boston",
+      "artist": "STELLA LEFTY",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-8066ae83",
+      "title": "If you lovingly call my name (w/ Jeon Gunho)",
+      "artist": "GyeongseoYeji",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2dfdb992",
+      "title": "너 (w/ ycs)",
+      "artist": "SYSTEM SEOUL",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-fbf523f0",
+      "title": "A Little Girl",
+      "artist": "OHHYUK",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1765651a",
+      "title": "Candy Interlude",
+      "artist": "코드 쿤스트, Bryan Chase & Cero Ismael",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-1949e456",
+      "title": "Angel Number 999",
+      "artist": "코드 쿤스트 & 김민하",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-124c1759",
+      "title": "I'll Like You",
+      "artist": "아일릿",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0095c103",
+      "title": "Eyes (Feat. Crush)",
+      "artist": "코드 쿤스트, Crush",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-3c527cc5",
+      "title": "IF U",
+      "artist": "YESUKI",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-9e5bb23d",
+      "title": "In My Head",
+      "artist": "태연 (TAEYEON)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-4e783c24",
+      "title": "ABC (inst.)",
+      "artist": "하데스(HADES)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a8fd2d33",
+      "title": "ZOOM (inst.)",
+      "artist": "하데스(HADES)",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5062a8c9",
+      "title": "Confident - Single Version (w/ Chance the Rapper)",
+      "artist": "Justin Bieber",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-e41138d7",
+      "title": "Who Knows",
+      "artist": "Daniel Caesar",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-df1fea9f",
+      "title": "NUEVAYoL",
+      "artist": "Bad Bunny",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-754c4058",
+      "title": "NEW LIFE (w/ Ye)",
+      "artist": "Don Toliver",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-64906b9d",
+      "title": "DONCHELLA",
+      "artist": "Don Toliver",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-f8834247",
+      "title": "NORMAL",
+      "artist": "BTS",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d61e464d",
+      "title": "Fade Into You",
+      "artist": "Mazzy Star",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-ab7aca82",
+      "title": "Don`t you know(PROD.ROCOBERRY)",
+      "artist": "ZO ZAZZ",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-cc279a45",
+      "title": "Popcorn",
+      "artist": "D.O.",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-c2e2c688",
+      "title": "사랑은 봄비처럼...이별은 겨울비처럼... - Bonus Track Version",
+      "artist": "Lim Hyun Jung",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5a28c1fa",
+      "title": "You Were Beautiful",
+      "artist": "DAY6",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5274628c",
+      "title": "Cherry Blossom Ending",
+      "artist": "Busker Busker",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-5979405a",
+      "title": "I say \"I love you\" again",
+      "artist": "Kim Dong Ryul",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0bad823c",
+      "title": "인형의 꿈",
+      "artist": "일기예보",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-6b02fcbd",
+      "title": "Timeless",
+      "artist": "SG Wannabe",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d637eae9",
+      "title": "Finest Thing",
+      "artist": "RESCENE",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2c1fc499",
+      "title": "TOMBOY",
+      "artist": "HYUKOH",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-2807ae0e",
+      "title": "Writings On The Wall (feat. Mack Keane)",
+      "artist": "코드 쿤스트",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-bdf30113",
+      "title": "파스텔",
+      "artist": "이무진",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-a8a2a8b1",
+      "title": "아크라포빅 (Akrapovic)",
+      "artist": "hamo",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-06fb3fb1",
+      "title": "Beyond Love (Feat. 10CM) (w/ 10CM)",
+      "artist": "BIG Naughty",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0977fc53",
+      "title": "KISS KISS KISS (Feat. SUNWOO (THE BOYZ)) (Prod. by Hukky Shibaseki) (w/ Royal 44, SUNWOO)",
+      "artist": "NOWIMYOUNG",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-edfc699c",
+      "title": "Lovesick",
+      "artist": "CHAERYEONG",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-0d8f2f83",
+      "title": "My Love (And)",
+      "artist": "BUZZ",
+      "source_status": "archived_chart_snapshot"
+    },
+    {
+      "entity_id": "archive-song-d948a473",
+      "title": "애상",
+      "artist": "COOL",
+      "source_status": "archived_chart_snapshot"
+    }
+  ]
 }
