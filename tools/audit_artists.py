@@ -8,7 +8,8 @@ INDEX=json.load(urllib.request.urlopen(ROOT+"/db/index.json?t="+str(time.time())
 name=INDEX["latest"]
 raw=urllib.request.urlopen(ROOT+"/db/"+name+"?t="+str(time.time())).read()
 assert raw[:4] in (b"KPD1",b"KPD2"), "unknown encrypted format"
-password=b"KPL-data-26x"
+password=os.environ.get("KPD_DATA_PASSWORD","").encode()
+if not password: raise SystemExit("KPD_DATA_PASSWORD secret is required; no hard-coded fallback is allowed.")
 salt=bytes.fromhex(INDEX["salt"])
 key=hashlib.pbkdf2_hmac("sha256",password,salt,INDEX["iter"],dklen=32)
 plain=AESGCM(key).decrypt(raw[20:32],raw[32:],name.removesuffix(".enc").encode())

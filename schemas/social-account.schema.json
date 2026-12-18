@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "K-POP social account",
+  "type": "object",
+  "required": [
+    "account_id",
+    "entity_id",
+    "platform_id",
+    "account_url",
+    "official_status",
+    "schema_version"
+  ],
+  "properties": {
+    "account_id": {
+      "type": "string"
+    },
+    "entity_id": {
+      "type": "string"
+    },
+    "platform_id": {
+      "type": "string"
+    },
+    "handle": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "account_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "official_status": {
+      "type": "string",
+      "enum": [
+        "verified_official",
+        "probable_official",
+        "fan_account",
+        "unverified",
+        "inactive"
+      ]
+    },
+    "verification_source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verified_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "first_seen_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "last_seen_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "schema_version": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

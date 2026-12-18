@@ -588,5 +588,81 @@
     "merged_duplicate_groups": [],
     "merge_field_conflicts": [],
     "note": "Alias collisions are audit-only. No source rows are automatically merged or deleted; only strict one-to-one cross-table alias links receive a shared entity ID."
+  },
+  "legacy_generation_policy": {
+    "version": "k-pulse-date-rule-1",
+    "basis": "official_group_debut_date",
+    "fifth_start": "2018-01-01",
+    "fifth_end": "2022-12-31",
+    "sixth_start": "2023-01-01",
+    "pre_fifth": "五代以前",
+    "missing": "待核实"
+  },
+  "ordinal_generation_policy": {
+    "schema_version": "1.0.0",
+    "policy_id": "kpop-generation-standard-v1",
+    "effective_from": "2026-12-18",
+    "description": "Unofficial configurable working convention; boundaries are not an official industry standard.",
+    "date_basis": "group_official_debut_date",
+    "generations": [
+      {
+        "number": 1,
+        "label_zh": "第1代",
+        "label_en": "1st Gen",
+        "start": "1996-01-01",
+        "end": "2002-12-31"
+      },
+      {
+        "number": 2,
+        "label_zh": "第2代",
+        "label_en": "2nd Gen",
+        "start": "2003-01-01",
+        "end": "2011-12-31"
+      },
+      {
+        "number": 3,
+        "label_zh": "第3代",
+        "label_en": "3rd Gen",
+        "start": "2012-01-01",
+        "end": "2017-12-31"
+      },
+      {
+        "number": 4,
+        "label_zh": "第4代",
+        "label_en": "4th Gen",
+        "start": "2018-01-01",
+        "end": "2022-12-31"
+      },
+      {
+        "number": 5,
+        "label_zh": "第5代",
+        "label_en": "5th Gen",
+        "start": "2023-01-01",
+        "end": null
+      }
+    ],
+    "future_generation_rule": "Add a new generation only through a reviewed policy version; do not infer from calendar year alone.",
+    "unknown_date": "unverified",
+    "borderline_policy": "Keep official debut date and source; mark review_required where credible sources or industry classifications conflict.",
+    "legacy_mapping": {
+      "legacy_5th_2018_2022": 4,
+      "legacy_6th_2023_onward": 5
+    }
+  },
+  "schema_version": "1.0.0",
+  "registries": {
+    "platforms": "registries/platforms.json",
+    "sources": "registries/sources.json",
+    "generation_policy": "schemas/generation-policy.json",
+    "group_overrides": "schemas/group-overrides.json"
+  },
+  "observation_contract": "schemas/observation.schema.json",
+  "entity_schemas": {
+    "group": "schemas/group.schema.json",
+    "member": "schemas/member.schema.json",
+    "song": "schemas/song.schema.json",
+    "news_article": "schemas/news-article.schema.json",
+    "social_account": "schemas/social-account.schema.json",
+    "social_content": "schemas/social-content.schema.json"
   }
 }

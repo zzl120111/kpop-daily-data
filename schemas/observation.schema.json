@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "K-POP platform observation",
+  "type": "object",
+  "required": [
+    "observation_id",
+    "entity_id",
+    "platform_id",
+    "metric",
+    "event_date",
+    "collected_at",
+    "status",
+    "schema_version"
+  ],
+  "properties": {
+    "observation_id": {
+      "type": "string"
+    },
+    "entity_id": {
+      "type": "string"
+    },
+    "platform_id": {
+      "type": "string"
+    },
+    "metric": {
+      "type": "string",
+      "enum": [
+        "rank",
+        "streams",
+        "views",
+        "likes",
+        "comments",
+        "followers",
+        "subscribers",
+        "reposts",
+        "replies",
+        "shares",
+        "video_views",
+        "hashtag_views",
+        "community_members",
+        "sales",
+        "downloads",
+        "listeners",
+        "chart_score",
+        "engagement_rate",
+        "other"
+      ]
+    },
+    "value": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "unit": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "event_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "collected_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "verified",
+        "estimated",
+        "not_published",
+        "unavailable",
+        "failed",
+        "disputed"
+      ]
+    },
+    "confidence": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        null
+      ]
+    },
+    "timezone": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "raw_record_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

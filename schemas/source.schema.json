@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Source registry item",
+  "type": "object",
+  "required": [
+    "source_id",
+    "name",
+    "source_type",
+    "trust_tier",
+    "schema_version"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "official_platform",
+        "official_chart",
+        "official_agency",
+        "media",
+        "industry_report",
+        "community",
+        "manual_review"
+      ]
+    },
+    "trust_tier": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "collection_method": {
+      "type": "string",
+      "enum": [
+        "api",
+        "public_page",
+        "feed",
+        "manual",
+        "not_yet_defined"
+      ]
+    },
+    "terms_review_status": {
+      "type": "string",
+      "enum": [
+        "reviewed",
+        "required",
+        "not_applicable",
+        "unknown"
+      ]
+    },
+    "schema_version": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

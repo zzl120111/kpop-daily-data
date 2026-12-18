@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2026-12-18",
+  "sources": [
+    {
+      "source_id": "spotify_official",
+      "name": "Spotify official",
+      "source_type": "official_platform",
+      "trust_tier": "A",
+      "url": "https://developer.spotify.com/documentation/web-api",
+      "collection_method": "api",
+      "terms_review_status": "required",
+      "schema_version": "1.0.0"
+    },
+    {
+      "source_id": "apple_music_official",
+      "name": "Apple Music official",
+      "source_type": "official_platform",
+      "trust_tier": "A",
+      "url": "https://developer.apple.com/documentation/applemusicapi",
+      "collection_method": "api",
+      "terms_review_status": "required",
+      "schema_version": "1.0.0"
+    },
+    {
+      "source_id": "youtube_official",
+      "name": "YouTube Data API",
+      "source_type": "official_platform",
+      "trust_tier": "A",
+      "url": "https://developers.google.com/youtube/v3",
+      "collection_method": "api",
+      "terms_review_status": "required",
+      "schema_version": "1.0.0"
+    },
+    {
+      "source_id": "circle_chart_official",
+      "name": "Circle Chart",
+      "source_type": "official_chart",
+      "trust_tier": "A",
+      "url": "https://circlechart.kr",
+      "collection_method": "public_page",
+      "terms_review_status": "required",
+      "schema_version": "1.0.0"
+    },
+    {
+      "source_id": "melon_official",
+      "name": "Melon",
+      "source_type": "official_platform",
+      "trust_tier": "A",
+      "url": "https://www.melon.com",
+      "collection_method": "public_page",
+      "terms_review_status": "required",
+      "schema_version": "1.0.0"
+    },
+    {
+      "source_id": "genie_official",
+      "name": "Genie",
+      "source_type": "official_platform",
+      "trust_tier": "A",
+      "url": "https://www.genie.co.kr",
+      "collection_method": "public_page",
+      "terms_review_status": "required",
+      "schema_version": "1.0.0"
+    },
+    {
+      "source_id": "bugs_official",
+      "name": "Bugs!",
+      "source_type": "official_platform",
+      "trust_tier": "A",
+      "url": "https://music.bugs.co.kr",
+      "collection_method": "public_page",
+      "terms_review_status": "required",
+      "schema_version": "1.0.0"
+    },
+    {
+      "source_id": "flo_official",
+      "name": "FLO",
+      "source_type": "official_platform",
+      "trust_tier": "A",
+      "url": "https://www.music-flo.com",
+      "collection_method": "public_page",
+      "terms_review_status": "required",
+      "schema_version": "1.0.0"
+    },
+    {
+      "source_id": "vibe_official",
+      "name": "VIBE",
+      "source_type": "official_platform",
+      "trust_tier": "A",
+      "url": "https://vibe.naver.com",
+      "collection_method": "public_page",
+      "terms_review_status": "required",
+      "schema_version": "1.0.0"
+    },
+    {
+      "source_id": "hanteo_official",
+      "name": "Hanteo Chart",
+      "source_type": "official_chart",
+      "trust_tier": "A",
+      "url": "https://www.hanteochart.com",
+      "collection_method": "public_page",
+      "terms_review_status": "required",
+      "schema_version": "1.0.0"
+    }
+  ]
+}

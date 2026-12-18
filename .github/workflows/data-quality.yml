@@ -1,0 +1,45 @@
+name: K-POP data schema and migration validation
+on:
+  push:
+    branches: [rebuild/2026-12-18]
+    paths:
+      - "schemas/**"
+      - "tools/migrate_generation.py"
+      - ".github/workflows/data-quality.yml"
+  pull_request:
+    paths:
+      - "schemas/**"
+      - "tools/migrate_generation.py"
+      - ".github/workflows/data-quality.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate JSON schemas and policy
+        run: |
+          python -m json.tool schemas/generation-policy.json >/dev/null
+          python -m json.tool schemas/group.schema.json >/dev/null
+          python -m json.tool schemas/observation.schema.json >/dev/null
+          python -m json.tool schemas/group-overrides.json >/dev/null
+          python -m json.tool schemas/song.schema.json >/dev/null
+          python -m json.tool schemas/member.schema.json >/dev/null
+          python -m json.tool schemas/platform.schema.json >/dev/null
+          python -m json.tool schemas/source.schema.json >/dev/null
+          python -m json.tool schemas/observation-manifest.schema.json >/dev/null
+          python -m json.tool schemas/news-article.schema.json >/dev/null
+          python -m json.tool schemas/social-account.schema.json >/dev/null
+          python -m json.tool schemas/social-content.schema.json >/dev/null
+          python -m json.tool observations/index.json >/dev/null
+          python -m json.tool registries/platforms.json >/dev/null
+          python -m json.tool registries/sources.json >/dev/null
+      - name: Compile data tools
+        run: python -m py_compile tools/migrate_generation.py tools/observation_pipeline.py
+      - name: Run observation pipeline tests
+        run: python -m unittest discover -s tests -v

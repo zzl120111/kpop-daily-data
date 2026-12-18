@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "K-POP song entity",
+  "type": "object",
+  "required": [
+    "song_id",
+    "canonical_title",
+    "artists",
+    "release_date_status",
+    "schema_version"
+  ],
+  "properties": {
+    "song_id": {
+      "type": "string"
+    },
+    "canonical_title": {
+      "type": "string"
+    },
+    "title_aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "artists": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "entity_id",
+          "role"
+        ],
+        "properties": {
+          "entity_id": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "primary",
+              "featured",
+              "producer",
+              "composer",
+              "lyricist"
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "group_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "generation_number": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "release_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "release_date_status": {
+      "type": "string",
+      "enum": [
+        "verified",
+        "conflicting",
+        "unverified",
+        "not_applicable"
+      ]
+    },
+    "versions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "is_title_track": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "schema_version": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
