@@ -39,6 +39,16 @@ for label,table in [("bk",bk),("prof",prof)]:
         if isinstance(v,dict) and is_group_record(v):
             groups.append((k,v))
     print("GROUP_CANDIDATES",label,len(groups))
+    if label=="prof":
+        fallback=[]
+        for k,v in table.items():
+            if not isinstance(v,dict): continue
+            typ=str(v.get("type") or "").lower()
+            members=str(v.get("members") or v.get("mem") or "")
+            nmem=len([x for x in re.split(r"[、·,，/\\s]+",members) if x])
+            if nmem>=2 and not any(x in typ for x in ("团","group","乐队","组合","band","duo")) and "多团体" not in typ and "个人" not in typ:
+                fallback.append({"key":k,"type":v.get("type"),"debut":v.get("deb"),"members":members[:100]})
+        print("GROUP_MEMBER_FALLBACK",json.dumps(fallback,ensure_ascii=False))
     aliases=defaultdict(list)
     for k,v in groups:
         for a in [k,v.get("zh"),v.get("en"),*(v.get("keys") or [])]:
