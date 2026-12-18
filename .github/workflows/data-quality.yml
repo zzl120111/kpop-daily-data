@@ -5,6 +5,10 @@ on:
     paths:
       - "schemas/**"
       - "tools/migrate_generation.py"
+      - "tools/publish_public_artist_library.py"
+      - "public/artist-library.json"
+      - "public/artist-library-manifest.json"
+      - "public/artist-library/**"
       - "tools/collectors/**"
       - "tests/**"
       - "catalog/**"
@@ -29,6 +33,8 @@ jobs:
       - name: Validate JSON schemas and policy
         run: |
           python -m json.tool schemas/generation-policy.json >/dev/null
+          python -m json.tool public/artist-library.json >/dev/null
+          python -m json.tool public/artist-library-manifest.json >/dev/null
           python -m json.tool schemas/group.schema.json >/dev/null
           python -m json.tool schemas/observation.schema.json >/dev/null
           python -m json.tool schemas/group-overrides.json >/dev/null
@@ -46,7 +52,25 @@ jobs:
           python -m json.tool registries/platforms.json >/dev/null
           python -m json.tool registries/sources.json >/dev/null
       - name: Compile data tools
-        run: python -m py_compile tools/migrate_generation.py tools/observation_pipeline.py tools/collectors/official_api_collector.py tools/collectors/import_legacy_history.py tools/collectors/import_archive_json.py
+        run: python -m py_compile tools/migrate_generation.py tools/publish_public_artist_library.py tools/observation_pipeline.py tools/collectors/official_api_collector.py tools/collectors/import_legacy_history.py tools/collectors/import_archive_json.py
+      - name: Validate public artist library shards and generation scope
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path(".")
+          manifest = json.loads((root / "public/artist-library.json").read_text("utf-8"))
+          assert manifest.get("visibility") == "public"
+          assert manifest.get("schema_version") == 2
+          assert len(manifest.get("generation_policy", {}).get("generations", [])) == 5
+          assert manifest["generation_policy"].get("non_kpop") == "不适用"
+          for table, relpath in manifest.get("shards", {}).items():
+              path = root / relpath
+              if not path.is_file():
+                  raise SystemExit(f"missing public shard: {relpath}")
+              json.loads(path.read_text("utf-8"))
+          print(f"Validated {len(manifest['shards'])} public artist shards.")
+          PY
       - name: Run observation pipeline tests
         run: python -m unittest discover -s tests -v
       - name: Validate every stored observation partition
