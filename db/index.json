@@ -22,16 +22,13 @@
   "reports": "reports-20261211-205546.enc",
   "reports_updated": "2026-12-11 20:55:46",
   "generation_policy": {
-    "version": "2.0",
+    "version": "k-pulse-date-rule-1",
     "basis": "official_group_debut_date",
     "fifth_start": "2018-01-01",
     "fifth_end": "2022-12-31",
     "sixth_start": "2023-01-01",
-    "pre_fifth": "before 2018-01-01",
-    "soloists": "not_assigned",
-    "unknown": "待核实",
-    "classification_source": "artist record debut/deb field; no inferred generation labels",
-    "note": "K-PULSE user-defined date-based generation rule. This policy is consumed by the main program when decrypting the artist database."
+    "pre_fifth": "pre5",
+    "missing": "none"
   },
   "artist_library_audit": {
     "version": "1.0",
@@ -43,5 +40,6 @@
       "official debut date for group classification"
     ],
     "last_rule_sync": "2026-12-18"
-  }
+  },
+  "generation_policy_note": "K-PULSE generation classification uses official group debut date only. Do not infer from song release date, media labels, or member solo debut. Cross-border/project groups require explicit group identity and verified official debut date."
 }
