@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18 07:47:39 UTC",
-  "latest": "artists-20261218-074739.enc",
-  "n": 4,
+  "updated": "2026-12-18 07:51:01 UTC",
+  "latest": "artists-20261218-075101.enc",
+  "n": 5,
   "v": 6,
   "entries": {
     "bio": 489,
@@ -45,14 +45,14 @@
   },
   "generation_policy_note": "Generation is assigned only to group entities using the official group debut date. Song release dates and media-generation labels are not used. Multi-group umbrella projects are not classified as a group.",
   "data_quality": {
-    "checked_at": "2026-12-18T07:47:39.070653+00:00",
+    "checked_at": "2026-12-18T07:51:01.379368+00:00",
     "generation_counts": {
       "bk": {
         "groups": 38,
         "fifth": 8,
-        "sixth": 9,
-        "pre_fifth": 15,
-        "missing_date": 6
+        "sixth": 10,
+        "pre_fifth": 17,
+        "missing_date": 3
       },
       "prof": {
         "groups": 102,
@@ -62,34 +62,530 @@
         "missing_date": 8
       }
     },
+    "missing_group_debut_dates": {
+      "bk": [
+        "볼빨간사춘기",
+        "Dynamicduo",
+        "OFFICIAL HIGE DANDISM"
+      ],
+      "prof": [
+        "nerd connection",
+        "볼빨간사춘기",
+        "베스티",
+        "official hige dandism",
+        "huntr/x",
+        "아샤트리",
+        "먼데이 키즈",
+        "씨야"
+      ]
+    },
+    "cross_table_fields_synced": 121,
+    "cross_table_conflicts": [
+      {
+        "bk": "IVE(아이브)",
+        "profile": "ive",
+        "field": "co",
+        "bk_value": "Starship Entertainment",
+        "profile_value": "Starship 娱乐"
+      },
+      {
+        "bk": "I.O.I",
+        "profile": "i.o.i",
+        "field": "type",
+        "bk_value": "女团",
+        "profile_value": "限定女团"
+      },
+      {
+        "bk": "I.O.I",
+        "profile": "i.o.i",
+        "field": "co",
+        "bk_value": "YMC Entertainment",
+        "profile_value": "企划组合"
+      },
+      {
+        "bk": "악뮤",
+        "profile": "akmu",
+        "field": "type",
+        "bk_value": "团体",
+        "profile_value": "兄妹二人组"
+      },
+      {
+        "bk": "BLACKPINK",
+        "profile": "blackpink",
+        "field": "co",
+        "bk_value": "YG Entertainment",
+        "profile_value": "YG 娱乐"
+      },
+      {
+        "bk": "JANNABI",
+        "profiles": [
+          "jannabi",
+          "잔나비"
+        ],
+        "reason": "ambiguous alias match"
+      },
+      {
+        "bk": "LEE MU JIN",
+        "profiles": [
+          "lee mu jin",
+          "이무진"
+        ],
+        "reason": "ambiguous alias match"
+      },
+      {
+        "bk": "BESTie",
+        "profile": "bestie",
+        "field": "co",
+        "bk_value": "YNB Entertainment",
+        "profile_value": "YNB 娱乐（原属）"
+      },
+      {
+        "bk": "GOT7",
+        "profile": "got7",
+        "field": "deb",
+        "bk_value": "2014年",
+        "profile_value": "2014-01-16"
+      },
+      {
+        "bk": "로이킴",
+        "profile": "로이킴",
+        "field": "co",
+        "bk_value": "Wake One Entertainment",
+        "profile_value": "Stone Music"
+      },
+      {
+        "bk": "BIGBANG (빅뱅)",
+        "profile": "bigbang",
+        "field": "co",
+        "bk_value": "YG娱乐公司",
+        "profile_value": "YG 娱乐"
+      },
+      {
+        "bk": "아일릿(ILLIT)",
+        "profile": "illit",
+        "field": "co",
+        "bk_value": "BELIFT LAB",
+        "profile_value": "HYBE · BELIFT LAB"
+      },
+      {
+        "bk": "Hearts2Hearts (하츠투하츠)",
+        "profile": "hearts2hearts",
+        "field": "co",
+        "bk_value": "韩国SM娱乐有限公司",
+        "profile_value": "SM 娱乐"
+      },
+      {
+        "bk": "멜로망스",
+        "profile": "멜로망스",
+        "field": "deb",
+        "bk_value": "2015-03-10",
+        "profile_value": "2015"
+      },
+      {
+        "bk": "멜로망스",
+        "profile": "멜로망스",
+        "field": "type",
+        "bk_value": "男团",
+        "profile_value": "二人组"
+      },
+      {
+        "bk": "멜로망스",
+        "profile": "멜로망스",
+        "field": "co",
+        "bk_value": "光合作用",
+        "profile_value": "MINE FIELD"
+      },
+      {
+        "bk": "에픽하이 (EPIK HIGH)",
+        "profile": "epik high",
+        "field": "type",
+        "bk_value": "团体",
+        "profile_value": "男团"
+      },
+      {
+        "bk": "Yerin Baek",
+        "profiles": [
+          "yerin baek",
+          "백예린"
+        ],
+        "reason": "ambiguous alias match"
+      },
+      {
+        "bk": "볼빨간사춘기",
+        "profile": "볼빨간사춘기",
+        "field": "type",
+        "bk_value": "女团",
+        "profile_value": "二人组"
+      },
+      {
+        "bk": "뉴진스",
+        "profile": "newjeans",
+        "field": "co",
+        "bk_value": "ADOR",
+        "profile_value": "HYBE · ADOR"
+      },
+      {
+        "bk": "Dynamicduo",
+        "profiles": [
+          "dynamicduo",
+          "다이나믹 듀오 (dynamic duo)"
+        ],
+        "reason": "ambiguous alias match"
+      },
+      {
+        "bk": "Paul Kim",
+        "profiles": [
+          "paul kim",
+          "폴킴"
+        ],
+        "reason": "ambiguous alias match"
+      },
+      {
+        "bk": "aespa",
+        "profile": "aespa",
+        "field": "co",
+        "bk_value": "韩国SM娱乐有限公司（韩国）华纳唱片（美国）",
+        "profile_value": "SM 娱乐"
+      },
+      {
+        "bk": "Jung Seung Hwan",
+        "profiles": [
+          "jung seung hwan",
+          "정승환"
+        ],
+        "reason": "ambiguous alias match"
+      },
+      {
+        "bk": "다비치",
+        "profile": "다비치",
+        "field": "deb",
+        "bk_value": "2008年",
+        "profile_value": "2008-02"
+      },
+      {
+        "bk": "다비치",
+        "profile": "다비치",
+        "field": "type",
+        "bk_value": "女团",
+        "profile_value": "二人组"
+      },
+      {
+        "bk": "다비치",
+        "profile": "다비치",
+        "field": "co",
+        "bk_value": "Wake One Entertainment",
+        "profile_value": "WAKEONE"
+      },
+      {
+        "bk": "RESCENE (리센느)",
+        "profile": "rescene",
+        "field": "co",
+        "bk_value": "The Muse娱乐公司",
+        "profile_value": "THE MUZE 娱乐"
+      },
+      {
+        "bk": "ATEEZ(에이티즈)",
+        "profile": "ateez",
+        "field": "co",
+        "bk_value": "KQ Entertainment",
+        "profile_value": "KQ 娱乐"
+      },
+      {
+        "bk": "Ariana Grande",
+        "profile": "ariana grande",
+        "field": "co",
+        "bk_value": "Good World Management",
+        "profile_value": "Republic Records（美国）"
+      },
+      {
+        "bk": "LE SSERAFIM",
+        "profile": "le sserafim",
+        "field": "co",
+        "bk_value": "SOURCE MUSIC",
+        "profile_value": "Source Music"
+      },
+      {
+        "bk": "투모로우바이투게더",
+        "profile": "tomorrow x together",
+        "field": "co",
+        "bk_value": "HYBE旗下BIGHIT MUSIC（原Big Hit Entertainment）",
+        "profile_value": "HYBE · BIGHIT MUSIC"
+      },
+      {
+        "bk": "Jimin",
+        "profile": "jimin",
+        "field": "co",
+        "bk_value": "HYBE旗下BIGHIT MUSIC （原Big Hit Entertainment ）",
+        "profile_value": "HYBE · BIGHIT MUSIC"
+      },
+      {
+        "bk": "A2O LITE",
+        "profile": "a2o lite",
+        "field": "deb",
+        "bk_value": "2026-10",
+        "profile_value": "2026-10-13"
+      },
+      {
+        "bk": "tuki.",
+        "profile": "tuki.",
+        "field": "type",
+        "bk_value": "个人歌手",
+        "profile_value": "艺人"
+      },
+      {
+        "bk": "BOYNEXTDOOR",
+        "profile": "boynextdoor",
+        "field": "co",
+        "bk_value": "KOZ ENTERTAINMENT",
+        "profile_value": "HYBE · KOZ"
+      },
+      {
+        "bk": "CORTIS (코르티스)",
+        "profile": "cortis",
+        "field": "deb",
+        "bk_value": "2025-08-18",
+        "profile_value": "2025"
+      },
+      {
+        "bk": "CORTIS (코르티스)",
+        "profile": "cortis",
+        "field": "co",
+        "bk_value": "BIGHIT MUSIC",
+        "profile_value": "HYBE · BIGHIT MUSIC"
+      },
+      {
+        "bk": "임영웅",
+        "profiles": [
+          "lim young woong",
+          "임영웅"
+        ],
+        "reason": "ambiguous alias match"
+      },
+      {
+        "bk": "back number",
+        "profile": "back number",
+        "field": "deb",
+        "bk_value": "2004年",
+        "profile_value": "2011"
+      },
+      {
+        "bk": "back number",
+        "profile": "back number",
+        "field": "co",
+        "bk_value": "イドエンターテインメント",
+        "profile_value": "Universal Sigma（日本）"
+      },
+      {
+        "bk": "EXO",
+        "profile": "exo",
+        "field": "co",
+        "bk_value": "韩国SM娱乐有限公司",
+        "profile_value": "SM 娱乐"
+      },
+      {
+        "bk": "엔하이픈",
+        "profile": "enhypen",
+        "field": "deb",
+        "bk_value": "2020-09-18",
+        "profile_value": "2020-11-30"
+      },
+      {
+        "bk": "엔하이픈",
+        "profile": "enhypen",
+        "field": "co",
+        "bk_value": "BELIFT LAB",
+        "profile_value": "HYBE · BELIFT LAB"
+      },
+      {
+        "bk": "Brown Eyes",
+        "profile": "brown eyes",
+        "field": "type",
+        "bk_value": "个人歌手",
+        "profile_value": "艺人"
+      },
+      {
+        "bk": "헤이즈",
+        "profiles": [
+          "heize",
+          "헤이즈"
+        ],
+        "reason": "ambiguous alias match"
+      },
+      {
+        "bk": "김나영",
+        "profile": "김나영",
+        "field": "co",
+        "bk_value": "GOODMAN STORY",
+        "profile_value": "CJ ENM"
+      },
+      {
+        "bk": "Jung Kook",
+        "profile": "jung kook",
+        "field": "co",
+        "bk_value": "HYBE旗下BIGHIT MUSIC （原Big Hit Entertainment ）",
+        "profile_value": "HYBE · BIGHIT MUSIC"
+      },
+      {
+        "bk": "Wham!",
+        "profile": "wham!",
+        "field": "deb",
+        "bk_value": "1979年",
+        "profile_value": "1981"
+      },
+      {
+        "bk": "Wham!",
+        "profile": "wham!",
+        "field": "type",
+        "bk_value": "乐队",
+        "profile_value": "二人组"
+      },
+      {
+        "bk": "키키",
+        "profile": "kiiikiii",
+        "field": "deb",
+        "bk_value": "2025-02-16",
+        "profile_value": "2025-03-24"
+      },
+      {
+        "bk": "키키",
+        "profile": "kiiikiii",
+        "field": "co",
+        "bk_value": "STARSHIP Entertainment",
+        "profile_value": "Starship 娱乐"
+      },
+      {
+        "bk": "태연 (TAEYEON)",
+        "profile": "taeyeon",
+        "field": "co",
+        "bk_value": "韩国SM娱乐有限公司",
+        "profile_value": "SM 娱乐"
+      },
+      {
+        "bk": "PLAVE",
+        "profile": "plave",
+        "field": "type",
+        "bk_value": "男团",
+        "profile_value": "虚拟男团"
+      },
+      {
+        "bk": "10CM",
+        "profile": "10cm",
+        "field": "deb",
+        "bk_value": "2010-04-22",
+        "profile_value": "2010"
+      },
+      {
+        "bk": "10CM",
+        "profile": "10cm",
+        "field": "type",
+        "bk_value": "乐队",
+        "profile_value": "二人组"
+      },
+      {
+        "bk": "10CM",
+        "profile": "10cm",
+        "field": "co",
+        "bk_value": "매직스트로베리사운드",
+        "profile_value": "MAGIC STRAWBERRY SOUND"
+      },
+      {
+        "bk": "Crush",
+        "profile": "crush",
+        "field": "co",
+        "bk_value": "P Nation",
+        "profile_value": "Amoeba Culture"
+      },
+      {
+        "bk": "화사 (HWASA)",
+        "profile": "hwasa",
+        "field": "co",
+        "bk_value": "P Nation",
+        "profile_value": "P NATION（原 RBW）"
+      },
+      {
+        "bk": "Sia(시아)",
+        "profile": "sia",
+        "field": "co",
+        "bk_value": "大西洋唱片",
+        "profile_value": "Monkey Puzzle / RCA（澳大利亚）"
+      },
+      {
+        "bk": "에일리(Ailee)",
+        "profile": "에일리 (ailee)",
+        "field": "type",
+        "bk_value": "个人歌手",
+        "profile_value": "艺人"
+      },
+      {
+        "bk": "WOODZ",
+        "profile": "woodz",
+        "field": "type",
+        "bk_value": "个人歌手",
+        "profile_value": "个人歌手 · 制作人"
+      },
+      {
+        "bk": "WOODZ",
+        "profile": "woodz",
+        "field": "co",
+        "bk_value": "EDAM ENTERTAINMENT",
+        "profile_value": "EDAM 娱乐"
+      },
+      {
+        "bk": "NMIXX",
+        "profile": "nmixx",
+        "field": "co",
+        "bk_value": "JYP Entertainment",
+        "profile_value": "JYP 娱乐"
+      },
+      {
+        "bk": "G-DRAGON",
+        "profile": "g-dragon",
+        "field": "type",
+        "bk_value": "个人歌手",
+        "profile_value": "个人歌手 · 制作人"
+      },
+      {
+        "bk": "G-DRAGON",
+        "profile": "g-dragon",
+        "field": "co",
+        "bk_value": "Galaxy Corporation",
+        "profile_value": "GALAXY CORP（原 YG）"
+      },
+      {
+        "bk": "KATSEYE",
+        "profile": "katseye",
+        "field": "co",
+        "bk_value": "HYBE x Geffen唱片",
+        "profile_value": "HYBE × Geffen Records"
+      },
+      {
+        "bk": "방탄소년단",
+        "profile": "bts",
+        "field": "co",
+        "bk_value": "BIGHIT MUSIC",
+        "profile_value": "HYBE · BIGHIT MUSIC"
+      },
+      {
+        "bk": "Sung Si Kyung",
+        "profiles": [
+          "sung si kyung",
+          "성시경"
+        ],
+        "reason": "ambiguous alias match"
+      },
+      {
+        "bk": "먼데이 키즈",
+        "profile": "먼데이 키즈",
+        "field": "type",
+        "bk_value": "乐队",
+        "profile_value": "团体（待核实）"
+      }
+    ],
     "duplicate_alias_collision_count": 0,
     "duplicate_alias_collisions": [],
     "auto_merge_performed": true,
-    "merged_duplicate_groups": [
-      {
-        "canonical": "Jung Seung Hwan",
-        "merged_keys": [
-          "Jung Seung Hwan",
-          "정승환"
-        ]
-      },
-      {
-        "canonical": "Sung Si Kyung",
-        "merged_keys": [
-          "Sung Si Kyung",
-          "성시경"
-        ]
-      },
-      {
-        "canonical": "화사 (HWASA)",
-        "merged_keys": [
-          "HWASA",
-          "화사 (HWASA)",
-          "화사(HWASA)"
-        ]
-      }
-    ],
+    "merged_duplicate_groups": [],
     "merge_field_conflicts": [],
-    "note": "Only records connected by explicit shared aliases were merged; all original aliases were retained and conflicting field values recorded."
+    "note": "Exact shared aliases synchronize non-conflicting profile fields; ambiguous/conflicting values remain flagged. Confirmed duplicate aliases are merged with original aliases retained."
   }
 }
