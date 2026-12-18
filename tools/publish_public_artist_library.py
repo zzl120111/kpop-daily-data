@@ -64,7 +64,7 @@ if CURRENT_MANIFEST.is_file():
         source_updated = str(SOURCE.get("updated") or "")
         if current_version > source_version or (
             current_version == source_version and current_updated and source_updated
-            and current_updated > source_updated
+            and current_updated >= source_updated
         ):
             print("PUBLIC_ARTIST_LIBRARY_SKIPPED_NOT_NEWER_SOURCE", json.dumps({
                 "current_version": current_version,
