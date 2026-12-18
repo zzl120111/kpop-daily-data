@@ -19,4 +19,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install cryptography
-      - run: python tools/repair_artists.py
+      - name: Repair encrypted artist library
+        env:
+          KPD_DATA_PASSWORD: ${{ secrets.KPD_DATA_PASSWORD }}
+        run: python tools/repair_artists.py
