@@ -6,6 +6,7 @@ on:
       - 'tools/artists/**'
       - 'public/artist-library.json'
       - 'public/artist-library/**'
+      - 'baike/member_fix.json'
       - '.github/workflows/public-artist-integrity.yml'
   workflow_dispatch:
   schedule:
@@ -42,6 +43,7 @@ jobs:
               shutil.copyfile(path, dest / f"{name}.json")
           PY
           python tools/artists/audit_artist.py "$RUNNER_TEMP/artist-input" "$RUNNER_TEMP/artist-audit" --base-ref "$GITHUB_SHA"
+          python tools/artists/audit_member_names.py "$RUNNER_TEMP/artist-input/membk.json" baike/member_fix.json "$RUNNER_TEMP/artist-audit/member-review-queue.json"
       - uses: actions/upload-artifact@v4
         with:
           name: public-artist-integrity-audit
