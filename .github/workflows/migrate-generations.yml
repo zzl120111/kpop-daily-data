@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: rebuild/2026-12-18
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -30,4 +30,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add db/index.json db/artists-ordinal-*.enc
           git commit -m "data: migrate artist generation labels to ordinal policy"
-          git push origin HEAD:rebuild/2026-12-18
+          git push origin HEAD:main
