@@ -1,0 +1,37 @@
+{
+  "schema_version": "2.0.0",
+  "description": "Manual decisions for borderline or missing group identity/debut data. These overrides take precedence over year-based generation bands. Non-K-pop and disputed global acts are not forced into a K-pop generation.",
+  "overrides": [
+    {
+      "entity_id": "BESTie",
+      "aliases": [
+        "베스티",
+        "베스티(BESTie)"
+      ],
+      "gen_scope": "kpop_group",
+      "official_debut_date": "2013-07-11",
+      "generation": "三代",
+      "status": "confirmed",
+      "reason": "韩国女子组合，官方出道曲《Pitapat》于 2013-07-11 发布；按团体正式出道时间属于三代。",
+      "sources": [
+        "https://www.youtube.com/watch?v=gtyi5LQdfBE",
+        "https://www.soompi.com/article/507497wpp/former-exid-members-to-debut-as-new-girl-group-bestie"
+      ]
+    },
+    {
+      "entity_id": "KATSEYE",
+      "aliases": [
+        "캣츠아이"
+      ],
+      "gen_scope": "unverified",
+      "official_debut_date": "2024-06-28",
+      "generation": "待核实",
+      "status": "review_required",
+      "reason": "HYBE x Geffen 将其定位为全球女团，采用 K-pop 培训体系，但并非典型韩国 K-pop 团体；粉丝与媒体分类存在边界争议，暂不强行纳入代际。",
+      "sources": [
+        "https://en.yna.co.kr/view/AEN20240628006400315",
+        "https://www.universalmusic.ca/2024/08/16/katseyes-debut-ep-sis-soft-is-strong-is-out-today/"
+      ]
+    }
+  ]
+}
