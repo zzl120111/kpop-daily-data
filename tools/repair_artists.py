@@ -38,7 +38,36 @@ def generation(rec):
     if y>=2023:return "六代"
     return "五代以前"
 
+# Synchronize shared entity fields between the encyclopedia (bk) and profile (prof)
+# tables before classification. Only exact normalized aliases are used; ambiguous
+# multi-profile matches are reported and left untouched.
+bk=db.get("bk") or {}; prof=db.get("prof") or {}
+profile_aliases=defaultdict(set)
+for pk,p in prof.items():
+    if not isinstance(p,dict): continue
+    for alias in [pk,p.get("name"),p.get("zh"),p.get("en"),*(p.get("keys") or [])]:
+        n=norm(alias)
+        if n: profile_aliases[n].add(pk)
+synced_fields=0
+cross_table_conflicts=[]
+for bk_key,rec in bk.items():
+    if not isinstance(rec,dict): continue
+    matches=set()
+    for alias in [bk_key,rec.get("name"),rec.get("zh"),rec.get("en"),*(rec.get("keys") or [])]:
+        n=norm(alias)
+        if n: matches.update(profile_aliases.get(n,set()))
+    if len(matches)!=1: 
+        if len(matches)>1: cross_table_conflicts.append({"bk":bk_key,"profiles":sorted(matches),"reason":"ambiguous alias match"})
+        continue
+    pk=next(iter(matches)); p=prof[pk]
+    for field in ("deb","type","co","mem","style","site"):
+        if not rec.get(field) and p.get(field):
+            rec[field]=p[field]; synced_fields+=1
+        elif rec.get(field) and p.get(field) and str(rec[field]).strip()!=str(p[field]).strip() and field in ("deb","type","co"):
+            cross_table_conflicts.append({"bk":bk_key,"profile":pk,"field":field,"bk_value":str(rec[field]),"profile_value":str(p[field])})
+
 counts={"bk":{"groups":0,"fifth":0,"sixth":0,"pre_fifth":0,"missing_date":0},"prof":{"groups":0,"fifth":0,"sixth":0,"pre_fifth":0,"missing_date":0}}
+missing_group_dates={"bk":[],"prof":[]}
 for table_name in ("bk","prof"):
     table=db.get(table_name) or {}
     for key_name,rec in table.items():
@@ -52,7 +81,9 @@ for table_name in ("bk","prof"):
         if gen=="五代":c["fifth"]+=1
         elif gen=="六代":c["sixth"]+=1
         elif gen=="五代以前":c["pre_fifth"]+=1
-        else:c["missing_date"]+=1
+        else:
+            c["missing_date"]+=1
+            missing_group_dates[table_name].append(key_name)
 
 # Merge only unambiguous same-person duplicate records that share an explicit alias.
 # Keep all source aliases and non-conflicting fields; preserve conflicting values in audit metadata.
@@ -118,7 +149,7 @@ for key_name,rec in (db.get("bk") or {}).items():
 collisions=[{"alias":k,"records":sorted(v)} for k,v in aliases.items() if len(v)>1]
 idx["generation_policy"]={"version":"k-pulse-date-rule-1","basis":"official_group_debut_date","fifth_start":"2018-01-01","fifth_end":"2022-12-31","sixth_start":"2023-01-01","pre_fifth":"五代以前","missing":"待核实"}
 idx["generation_policy_note"]="Generation is assigned only to group entities using the official group debut date. Song release dates and media-generation labels are not used. Multi-group umbrella projects are not classified as a group."
-idx["data_quality"]={"checked_at":datetime.now(timezone.utc).isoformat(),"generation_counts":counts,"duplicate_alias_collision_count":len(collisions),"duplicate_alias_collisions":collisions,"auto_merge_performed":True,"merged_duplicate_groups":merged_duplicates,"merge_field_conflicts":merge_conflicts,"note":"Only records connected by explicit shared aliases were merged; all original aliases were retained and conflicting field values recorded."}
+idx["data_quality"]={"checked_at":datetime.now(timezone.utc).isoformat(),"generation_counts":counts,"missing_group_debut_dates":missing_group_dates,"cross_table_fields_synced":synced_fields,"cross_table_conflicts":cross_table_conflicts,"duplicate_alias_collision_count":len(collisions),"duplicate_alias_collisions":collisions,"auto_merge_performed":True,"merged_duplicate_groups":merged_duplicates,"merge_field_conflicts":merge_conflicts,"note":"Exact shared aliases synchronize non-conflicting profile fields; ambiguous/conflicting values remain flagged. Confirmed duplicate aliases are merged with original aliases retained."}
 idx["updated"]=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
 new_name="artists-"+datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")+".enc"
 payload=gzip.compress(json.dumps(db,ensure_ascii=False,separators=(",",":")).encode("utf-8"),mtime=0)
@@ -133,6 +164,8 @@ idx["entries"]={k:len(v) for k,v in db.items() if isinstance(v,(dict,list))}
 idx_path.write_text(json.dumps(idx,ensure_ascii=False,indent=2)+"\n","utf-8")
 print("REPAIRED_PACK",new_name,"bytes",len(new_pack))
 print("GENERATION_COUNTS",json.dumps(counts,ensure_ascii=False))
+print("CROSS_TABLE_FIELDS_SYNCED",synced_fields,"CROSS_TABLE_CONFLICTS",json.dumps(cross_table_conflicts,ensure_ascii=False))
+print("MISSING_GROUP_DATES",json.dumps(missing_group_dates,ensure_ascii=False))
 print("DUPLICATE_ALIAS_COLLISIONS",len(collisions),json.dumps(collisions,ensure_ascii=False))
 print("MERGED_DUPLICATE_GROUPS",json.dumps(merged_duplicates,ensure_ascii=False))
 print("MERGE_FIELD_CONFLICTS",json.dumps(merge_conflicts,ensure_ascii=False))
