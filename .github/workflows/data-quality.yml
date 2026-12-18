@@ -1,10 +1,13 @@
 name: K-POP data schema and migration validation
 on:
   push:
-    branches: [rebuild/2026-12-18]
+    branches: [main, rebuild/2026-12-18]
     paths:
       - "schemas/**"
       - "tools/migrate_generation.py"
+      - "tools/collectors/**"
+      - "catalog/**"
+      - "observations/**"
       - ".github/workflows/data-quality.yml"
   pull_request:
     paths:
