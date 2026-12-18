@@ -1,0 +1,83 @@
+{
+  "schema_version": 2,
+  "updated": "2026-12-18 15:36:00",
+  "source_version": 7,
+  "source_updated": "2026-12-18 15:36:00",
+  "source_repository": "kpop-daily-vault/db/artists.json",
+  "visibility": "public",
+  "tables": {
+    "bio": 479,
+    "prof": 507,
+    "ex": 86,
+    "memx": 98,
+    "bk": 84,
+    "naver": 365,
+    "membk": 219,
+    "mchg": 3,
+    "songs": 2,
+    "ambig": 1,
+    "alias": 17,
+    "generation_rules": 8,
+    "generation_policy": 5,
+    "audit": 12
+  },
+  "shards": {
+    "bio": "public/artist-library/bio.json",
+    "prof": "public/artist-library/prof.json",
+    "ex": "public/artist-library/ex.json",
+    "memx": "public/artist-library/memx.json",
+    "bk": "public/artist-library/bk.json",
+    "naver": "public/artist-library/naver.json",
+    "membk": "public/artist-library/membk.json",
+    "mchg": "public/artist-library/mchg.json",
+    "songs": "public/artist-library/songs.json",
+    "ambig": "public/artist-library/ambig.json",
+    "alias": "public/artist-library/alias.json",
+    "generation_rules": "public/artist-library/generation_rules.json",
+    "generation_policy": "public/artist-library/generation_policy.json",
+    "audit": "public/artist-library/audit.json"
+  },
+  "privacy_filter": {
+    "removed_private_fields": 0
+  },
+  "generation_policy": {
+    "basis": "K-pop fan/industry consensus; group official debut date; K-pop groups only",
+    "generations": [
+      {
+        "number": 1,
+        "label": "一代",
+        "start": "1996",
+        "end": "2002"
+      },
+      {
+        "number": 2,
+        "label": "二代",
+        "start": "2003",
+        "end": "2011"
+      },
+      {
+        "number": 3,
+        "label": "三代",
+        "start": "2012",
+        "end": "2017"
+      },
+      {
+        "number": 4,
+        "label": "四代",
+        "start": "2018",
+        "end": "2022"
+      },
+      {
+        "number": 5,
+        "label": "五代",
+        "start": "2023",
+        "end": null
+      }
+    ],
+    "non_kpop": "不适用",
+    "individual_artists": "不适用",
+    "project_parent": "不适用",
+    "uncertain": "待核实",
+    "note": "代际边界为粉丝圈及行业常见工作划分，并非官方统一标准。"
+  }
+}
