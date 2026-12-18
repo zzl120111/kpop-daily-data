@@ -6,6 +6,7 @@ on:
       - "db/index.json"
       - "db/*.enc"
       - "tools/publish_public_artist_library.py"
+      - "schemas/group-overrides.json"
       - ".github/workflows/publish-public-artist-library.yml"
   workflow_dispatch:
 permissions:
