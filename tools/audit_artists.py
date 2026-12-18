@@ -26,12 +26,17 @@ bk=db.get("bk") or {}; prof=db.get("prof") or {}; bio=db.get("bio") or []
 print("COUNTS","bk",len(bk),"prof",len(prof),"bio",len(bio),"membk",len(db.get("membk") or {}),"naver",len(db.get("naver") or {}))
 def norm(s):
     return re.sub(r"[^0-9a-z\u3400-\u9fff\uac00-\ud7a3]","",str(s or "").casefold())
+def is_group_record(v):
+    typ=str(v.get("type") or "").strip().lower()
+    if any(x in typ for x in ("个人歌手","个人艺人","solo artist","solo singer","个人")): return False
+    if "多团体" in typ or "multi-group" in typ: return False
+    if re.search(r"(男团|女团|混声|乐队|组合|团体|企划团|二人组|group|band|duo)",typ,re.I): return True
+    members=str(v.get("members") or v.get("mem") or "").strip()
+    return len([x for x in re.split(r"[、·,，/\\s]+",members) if x])>=2
 for label,table in [("bk",bk),("prof",prof)]:
     groups=[]
     for k,v in table.items():
-        if not isinstance(v,dict): continue
-        typ=str(v.get("type") or "")
-        if label=="bk" or any(x in typ.lower() for x in ("团","group","乐队","组合")):
+        if isinstance(v,dict) and is_group_record(v):
             groups.append((k,v))
     print("GROUP_CANDIDATES",label,len(groups))
     aliases=defaultdict(list)
