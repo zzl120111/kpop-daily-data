@@ -47,6 +47,7 @@ def validate(records):
 
 def ingest(input_path, output_root, dry_run=False, skip_existing=False):
     records=read_records(Path(input_path))
+    input_count=len(records)
     errors=validate(records)
     if errors: raise ValueError("\n".join(errors))
     buckets={}
@@ -63,7 +64,7 @@ def ingest(input_path, output_root, dry_run=False, skip_existing=False):
         if skip_existing:
             buckets[path]=[x for x in items if x["observation_id"] not in existing]
     buckets={path:items for path,items in buckets.items() if items}
-    if not dry_run:
+    if not dry_run and buckets:
         for path,items in buckets.items():
             path.parent.mkdir(parents=True,exist_ok=True)
             with path.open("a",encoding="utf-8") as f:
@@ -79,7 +80,7 @@ def ingest(input_path, output_root, dry_run=False, skip_existing=False):
         manifest["updated_at"]=datetime.now(timezone.utc).isoformat()
         manifest_path.parent.mkdir(parents=True,exist_ok=True)
         manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n","utf-8")
-    return {"records":len(records),"partitions":len(buckets),"dry_run":dry_run}
+    return {"records":sum(len(items) for items in buckets.values()),"input_records":input_count,"partitions":len(buckets),"dry_run":dry_run}
 
 def main():
     ap=argparse.ArgumentParser()
