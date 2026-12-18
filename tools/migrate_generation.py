@@ -41,8 +41,8 @@ def classify(rec):
     if not is_group(rec): return {"generation_number":None,"generation_label":None,"generation_status":"not_applicable","generation_date_precision":None}
     year,precision=debut_year(rec)
     if year is None:return {"generation_number":None,"generation_label":None,"generation_status":"unverified","generation_date_precision":None}
-    hit=next((g for g in policy["generations"] if year>=int(g["start"][:4]) and (not g.get("end") or year<=int(g["end"][:4]))),None)
-    if not hit:return {"generation_number":None,"generation_label":"第一代以前","generation_status":"pre_generation","generation_date_precision":precision}
+    hit=next((g for g in policy["generations"] if g.get("start") and year>=int(g["start"][:4]) and (not g.get("end") or year<=int(g["end"][:4]))),None)
+    if not hit:return {"generation_number":None,"generation_label":"待划分","generation_status":"unverified","generation_date_precision":precision}
     return {"generation_number":hit["number"],"generation_label":hit["label_zh"],"generation_status":"assigned","generation_date_precision":precision}
 counts={}
 for table_name in ("bk","prof"):
