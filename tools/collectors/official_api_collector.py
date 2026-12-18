@@ -46,7 +46,7 @@ def apple_music_rss(records):
     payload=request_json(url)
     def key(value):
         value=unicodedata.normalize("NFKC",str(value or "")).casefold()
-        return re.sub(r"[^\\w]+","",value,flags=re.UNICODE)
+        return re.sub(r"[^\w]+","",value,flags=re.UNICODE)
     mapping={}
     for row in records:
         if row.get("entity_id") and row.get("title") and row.get("artist"):
