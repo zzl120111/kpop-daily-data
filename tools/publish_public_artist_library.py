@@ -1,37 +1,59 @@
 #!/usr/bin/env python3
-import gzip, hashlib, json, os, re
+"""Decrypt the private source package in Actions and publish public, sharded JSON.
+
+Visitors never decrypt anything. Only this trusted backend job reads KPD_DATA_PASSWORD.
+"""
+import gzip
+import hashlib
+import json
+import os
+import re
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
+
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 ROOT = Path(__file__).resolve().parents[1]
-idx = json.loads((ROOT / "db/index.json").read_text("utf-8"))
-filename = idx.get("latest")
-if not filename or not filename.endswith(".enc"):
+INDEX = json.loads((ROOT / "db/index.json").read_text("utf-8"))
+FILENAME = INDEX.get("latest")
+if not FILENAME or not FILENAME.endswith(".enc"):
     raise SystemExit("db/index.json has no valid encrypted package filename")
-password = os.environ.get("KPD_DATA_PASSWORD", "")
-if not password:
-    raise SystemExit("Missing repository Actions secret KPD_DATA_PASSWORD")
-pack = (ROOT / "db" / filename).read_bytes()
-if pack[:4] not in (b"KPD1", b"KPD2"):
+PASSWORD = os.environ.get("KPD_DATA_PASSWORD", "")
+if not PASSWORD:
+    raise SystemExit("Missing repository Actions secret KPD_DATA_PASSWORD; visitor access is unaffected")
+
+PACK = (ROOT / "db" / FILENAME).read_bytes()
+if PACK[:4] not in (b"KPD1", b"KPD2"):
     raise SystemExit("Unsupported KPD package format")
-key = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), bytes.fromhex(idx["salt"]), int(idx.get("iter", 200000)), dklen=32)
-plain = AESGCM(key).decrypt(pack[20:32], pack[32:], filename.removesuffix(".enc").encode())
-if plain[:2] == b"\x1f\x8b":
-    plain = gzip.decompress(plain)
-db = json.loads(plain)
-if not isinstance(db, dict):
+KEY = hashlib.pbkdf2_hmac(
+    "sha256", PASSWORD.encode("utf-8"), bytes.fromhex(INDEX["salt"]),
+    int(INDEX.get("iter", 200000)), dklen=32
+)
+PLAIN = AESGCM(KEY).decrypt(
+    PACK[20:32], PACK[32:], FILENAME.removesuffix(".enc").encode("utf-8")
+)
+if PLAIN[:2] == b"\\x1f\\x8b":
+    PLAIN = gzip.decompress(PLAIN)
+SOURCE = json.loads(PLAIN)
+if not isinstance(SOURCE, dict):
     raise SystemExit("Decrypted database is not an object")
 
-BLOCKED = re.compile(r"(?:^|_)(?:password|passwd|secret|token|api[_-]?key|private[_-]?key|email|e.?mail|phone|mobile|address|home[_-]?address|personal[_-]?contact|private[_-]?contact|account[_-]?number)(?:$|_)", re.I)
-removed = []
+BLOCKED = re.compile(
+    r"(?:^|[_-])(?:password|passwd|secret|token|api[_-]?key|private[_-]?key|"
+    r"email|e.?mail|phone|mobile|address|home[_-]?address|personal[_-]?contact|"
+    r"private[_-]?contact|account[_-]?number)(?:$|[_-])", re.I
+)
+REMOVED = []
+
+
 def clean(value, path="$"):
     if isinstance(value, dict):
         out = {}
         for key, item in value.items():
             key = str(key)
             if BLOCKED.search(key.replace("-", "_")):
-                removed.append(path + "." + key)
+                REMOVED.append(path + "." + key)
                 continue
             out[key] = clean(item, path + "." + key)
         return out
@@ -39,21 +61,172 @@ def clean(value, path="$"):
         return [clean(item, f"{path}[{i}]") for i, item in enumerate(value)]
     return value
 
-public_db = clean(db)
-payload = json.dumps(public_db, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
-out = ROOT / "public"
-out.mkdir(exist_ok=True)
-(out / "artist-library.json").write_bytes(payload)
-manifest = {
-    "schema_version": 1,
-    "generated_at": datetime.now(timezone.utc).isoformat(),
-    "source_package": filename,
-    "source_updated": idx.get("updated"),
-    "sha256": hashlib.sha256(payload).hexdigest(),
-    "bytes": len(payload),
-    "tables": {k: len(v) if isinstance(v, (dict, list)) else 1 for k, v in public_db.items()},
-    "privacy_filter": {"removed_private_field_count": len(removed), "removed_field_paths": removed[:100]},
-    "visibility": "public"
+
+def norm(value):
+    value = unicodedata.normalize("NFKC", str(value or "")).lower()
+    return re.sub(r"[^0-9a-z\\u3400-\\u9fff\\uac00-\\ud7a3]", "", value)
+
+
+def is_group(record):
+    kind = str(record.get("type", "")).lower()
+    if re.search(r"个人|solo|歌手", kind) and not re.search(r"组合|团体", kind):
+        return False
+    if re.search(r"多团体|厂牌|label", kind):
+        return False
+    return bool(re.search(r"男团|女团|混声|乐队|组合|团体|group|band|duo", kind))
+
+
+def generation(record):
+    if not is_group(record):
+        return {"gen_scope": record.get("gen_scope", "not_applicable"),
+                "gen": "不适用", "generation_label": "不适用",
+                "generation_status": "not_applicable"}
+    scope = record.get("gen_scope")
+    if scope in ("non_kpop", "project_parent"):
+        return {"gen_scope": scope, "gen": "不适用",
+                "generation_label": "不适用", "generation_status": "not_applicable"}
+    if scope != "kpop_group":
+        return {"gen_scope": "unverified", "gen": "待核实",
+                "generation_label": "待核实", "generation_status": "unverified"}
+    date = str(record.get("official_debut_date") or record.get("deb") or record.get("debut") or "")
+    match = re.search(r"(?:19|20)\\d{2}", date)
+    if not match:
+        return {"gen_scope": "kpop_group", "gen": "待核实",
+                "generation_label": "待核实", "generation_status": "unverified"}
+    year = int(match.group(0))
+    ranges = [
+        (1996, 2002, "一代"), (2003, 2011, "二代"),
+        (2012, 2017, "三代"), (2018, 2022, "四代"),
+        (2023, 9999, "五代"),
+    ]
+    for start, end, label in ranges:
+        if start <= year <= end:
+            return {"gen_scope": "kpop_group", "gen": label,
+                    "generation_label": label, "generation_status": "assigned"}
+    return {"gen_scope": "kpop_group", "gen": "早期 / 待核实",
+            "generation_label": "早期 / 待核实", "generation_status": "unverified"}
+
+
+PUBLIC = clean(SOURCE)
+PROFILES = PUBLIC.get("prof", {})
+for record in PROFILES.values():
+    if isinstance(record, dict):
+        record.update(generation(record))
+
+# Propagate K-pop scope to BK records only when a unique profile alias match exists.
+PROFILE_SCOPE = {}
+for key, record in PROFILES.items():
+    if not isinstance(record, dict):
+        continue
+    for alias in {norm(key), norm(record.get("name")), norm(record.get("zh")),
+                  norm(record.get("en")), *(norm(x) for x in record.get("keys", []) if x)}:
+        if alias:
+            PROFILE_SCOPE.setdefault(alias, set()).add(record.get("gen_scope", "unverified"))
+for key, record in (PUBLIC.get("bk", {}) or {}).items():
+    if not isinstance(record, dict):
+        continue
+    aliases = {norm(key), norm(record.get("name")), norm(record.get("zh")),
+               norm(record.get("en")), *(norm(x) for x in record.get("keys", []) if x)}
+    scopes = set().union(*(PROFILE_SCOPE.get(alias, set()) for alias in aliases if alias))
+    if len(scopes) == 1:
+        record.update(generation({
+            "type": record.get("type", ""),
+            "deb": record.get("deb") or record.get("debut"),
+            "gen_scope": next(iter(scopes)),
+        }))
+    else:
+        record.update({"gen_scope": "unverified", "gen": "不适用",
+                       "generation_label": "不适用",
+                       "generation_status": "not_applicable"})
+
+POLICY = {
+    "basis": "official_group_debut_date",
+    "scope": "K-pop groups only; gen_scope=kpop_group",
+    "non_kpop": "不适用",
+    "individual_artist": "不适用",
+    "project_parent": "不适用",
+    "uncertain": "待核实",
+    "generations": [
+        {"number": 1, "label": "一代", "start": "1996-01-01", "end": "2002-12-31"},
+        {"number": 2, "label": "二代", "start": "2003-01-01", "end": "2011-12-31"},
+        {"number": 3, "label": "三代", "start": "2012-01-01", "end": "2017-12-31"},
+        {"number": 4, "label": "四代", "start": "2018-01-01", "end": "2022-12-31"},
+        {"number": 5, "label": "五代", "start": "2023-01-01", "end": None},
+    ],
+    "note": "粉丝圈与行业常见工作划分，并非官方统一标准；不建立尚无稳定共识的第六代。",
 }
-(out / "artist-library-manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", "utf-8")
-print("PUBLIC_ARTIST_LIBRARY_PUBLISHED", json.dumps({"source": filename, "tables": manifest["tables"], "bytes": len(payload), "removed_private_fields": len(removed)}, ensure_ascii=False))
+PUBLIC["generation_policy"] = POLICY
+PUBLIC["generation_rules"] = {
+    "version": "fan-consensus-2026-12",
+    "date_basis": POLICY["basis"],
+    "scope": POLICY["scope"],
+    "generations": POLICY["generations"],
+    "excluded": ["non_kpop", "solo_artist", "fictional_act", "project_parent"],
+    "unknown": "待核实",
+    "note": POLICY["note"],
+}
+
+# Keep the existing audit trail, but make its policy reference current.
+AUDIT = PUBLIC.get("audit", {})
+if isinstance(AUDIT, dict):
+    AUDIT["updated"] = datetime.now(timezone.utc).date().isoformat()
+    AUDIT["generation_rule"] = "kpop-generation-fan-consensus-v1"
+    AUDIT["generation_policy_source"] = "schemas/generation-policy.json"
+    AUDIT["note"] = POLICY["note"]
+    PUBLIC["audit"] = AUDIT
+
+TABLES = [
+    "bio", "prof", "ex", "memx", "bk", "naver", "membk", "mchg",
+    "songs", "ambig", "alias", "generation_rules", "generation_policy",
+    "audit", "entity_registry",
+]
+SHARDS = {}
+TABLE_COUNTS = {}
+OUT = ROOT / "public"
+SHARD_DIR = OUT / "artist-library"
+SHARD_DIR.mkdir(parents=True, exist_ok=True)
+for table in TABLES:
+    if table not in PUBLIC:
+        continue
+    path = f"public/artist-library/{table}.json"
+    SHARDS[table] = path
+    value = PUBLIC[table]
+    if table == "songs" and isinstance(value, dict) and isinstance(value.get("s"), dict):
+        TABLE_COUNTS[table] = len(value["s"])
+    else:
+        TABLE_COUNTS[table] = len(value) if isinstance(value, (dict, list)) else 1
+    (ROOT / path).write_text(
+        json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\\n", "utf-8"
+    )
+
+MANIFEST = {
+    "schema_version": 2,
+    "generated_at": datetime.now(timezone.utc).isoformat(),
+    "source_version": PUBLIC.get("v"),
+    "source_updated": PUBLIC.get("updated") or INDEX.get("updated"),
+    "source_package": FILENAME,
+    "visibility": "public",
+    "tables": TABLE_COUNTS,
+    "shards": SHARDS,
+    "generation_policy": POLICY,
+    "privacy_filter": {"removed_private_fields": len(REMOVED)},
+}
+(OUT / "artist-library.json").write_text(
+    json.dumps(MANIFEST, ensure_ascii=False, indent=2) + "\\n", "utf-8"
+)
+SUMMARY = {
+    "schema_version": 2,
+    "generated_at": MANIFEST["generated_at"],
+    "source_version": MANIFEST["source_version"],
+    "source_updated": MANIFEST["source_updated"],
+    "tables": TABLE_COUNTS,
+    "privacy_filter": MANIFEST["privacy_filter"],
+    "generation_policy": POLICY,
+}
+(OUT / "artist-library-manifest.json").write_text(
+    json.dumps(SUMMARY, ensure_ascii=False, indent=2) + "\\n", "utf-8"
+)
+print("PUBLIC_ARTIST_LIBRARY_PUBLISHED", json.dumps({
+    "source": FILENAME, "tables": TABLE_COUNTS,
+    "shards": len(SHARDS), "removed_private_fields": len(REMOVED),
+}, ensure_ascii=False))
