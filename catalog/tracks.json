@@ -1,0 +1,5 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Canonical song mapping. Populate from decrypted song library; ISRC is preferred for Apple Music matching. No synthetic entries.",
+  "tracks": []
+}
