@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "K-POP group entity",
+  "type": "object",
+  "required": [
+    "group_id",
+    "official_name",
+    "debut_date_status",
+    "generation_status",
+    "schema_version"
+  ],
+  "properties": {
+    "group_id": {
+      "type": "string"
+    },
+    "official_name": {
+      "type": "string"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "debut_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "debut_date_status": {
+      "type": "string",
+      "enum": [
+        "verified",
+        "conflicting",
+        "unverified",
+        "not_applicable"
+      ]
+    },
+    "generation_number": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "generation_status": {
+      "type": "string",
+      "enum": [
+        "assigned",
+        "review_required",
+        "unverified",
+        "not_applicable"
+      ]
+    },
+    "generation_policy_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source"
+        ],
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          },
+          "checked_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "schema_version": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
