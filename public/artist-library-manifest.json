@@ -17,7 +17,8 @@
     "alias": 17,
     "generation_rules": 7,
     "generation_policy": 8,
-    "audit": 20
+    "audit": 23,
+    "group_overrides": 2
   },
   "privacy_filter": {
     "removed_private_fields": 0
