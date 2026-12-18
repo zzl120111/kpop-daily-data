@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-18T08:49:25.623Z",
+  "updated_at": "2026-12-18T08:59:51.534Z",
   "files": [
     {
       "path": "archive/2026-12-18.jsonl",
@@ -132,7 +132,7 @@
     {
       "path": "archive/2026-12-16.jsonl",
       "platform_id": "archive_snapshot",
-      "records": 2620,
+      "records": 2386,
       "min_date": "2026-12-01",
       "max_date": "2026-12-16",
       "metrics": [
@@ -141,12 +141,12 @@
         "rank",
         "views"
       ],
-      "entity_count": 975
+      "entity_count": 969
     },
     {
       "path": "archive/2026-12-15.jsonl",
       "platform_id": "archive_snapshot",
-      "records": 2620,
+      "records": 2359,
       "min_date": "2026-11-30",
       "max_date": "2026-12-15",
       "metrics": [
@@ -155,7 +155,7 @@
         "rank",
         "views"
       ],
-      "entity_count": 985
+      "entity_count": 976
     },
     {
       "path": "2026/12/youtube.jsonl",
@@ -171,7 +171,7 @@
     {
       "path": "archive/2026-12-14.jsonl",
       "platform_id": "archive_snapshot",
-      "records": 2592,
+      "records": 2353,
       "min_date": "2026-11-29",
       "max_date": "2026-12-14",
       "metrics": [
@@ -180,12 +180,12 @@
         "rank",
         "views"
       ],
-      "entity_count": 969
+      "entity_count": 963
     },
     {
       "path": "archive/2026-12-13.jsonl",
       "platform_id": "archive_snapshot",
-      "records": 2618,
+      "records": 2354,
       "min_date": "2026-11-28",
       "max_date": "2026-12-13",
       "metrics": [
@@ -194,12 +194,12 @@
         "rank",
         "views"
       ],
-      "entity_count": 971
+      "entity_count": 960
     },
     {
       "path": "archive/2026-12-12.jsonl",
       "platform_id": "archive_snapshot",
-      "records": 2608,
+      "records": 2328,
       "min_date": "2026-11-27",
       "max_date": "2026-12-12",
       "metrics": [
@@ -208,12 +208,12 @@
         "rank",
         "views"
       ],
-      "entity_count": 961
+      "entity_count": 954
     },
     {
       "path": "archive/2026-12-11.jsonl",
       "platform_id": "archive_snapshot",
-      "records": 2554,
+      "records": 2313,
       "min_date": "2026-11-26",
       "max_date": "2026-12-11",
       "metrics": [
@@ -222,12 +222,12 @@
         "rank",
         "views"
       ],
-      "entity_count": 967
+      "entity_count": 959
     },
     {
       "path": "archive/2026-12-10.jsonl",
       "platform_id": "archive_snapshot",
-      "records": 2498,
+      "records": 2235,
       "min_date": "2026-11-25",
       "max_date": "2026-12-10",
       "metrics": [
@@ -236,12 +236,12 @@
         "rank",
         "views"
       ],
-      "entity_count": 915
+      "entity_count": 906
     },
     {
       "path": "archive/2026-12-09.jsonl",
       "platform_id": "archive_snapshot",
-      "records": 2500,
+      "records": 2330,
       "min_date": "2026-11-25",
       "max_date": "2026-12-09",
       "metrics": [
@@ -250,7 +250,7 @@
         "rank",
         "views"
       ],
-      "entity_count": 972
+      "entity_count": 961
     },
     {
       "path": "archive/2026-12-08.jsonl",
@@ -276,5 +276,5 @@
       "entity_count": 10
     }
   ],
-  "note": "Imported from archived raw snapshots 2026-12-08 through 2026-12-18. Charts are platform-specific; Spotify totals use cumulative_streams, YouTube counts use views/views_per_day, Circle uses chart_score/rank. No synthetic values."
+  "note": "Deduplicated archive snapshots imported from 2026-12-08 through 2026-12-18. Each platform metric is retained separately; overlapping daily YouTube observations keep the latest captured snapshot. Spotify totals are cumulative_streams, not daily streams. No synthetic values."
 }
