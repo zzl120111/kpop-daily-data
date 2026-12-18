@@ -1,0 +1,139 @@
+name: K-PULSE verified nightly chart evidence
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verified-nightly-charts.yml'
+  workflow_dispatch:
+  schedule:
+    # 23:15 and 23:45 Asia/Singapore, after the 23:10 daily cutoff.
+    - cron: '15,45 15 * * *'
+
+permissions:
+  contents: read
+concurrency:
+  group: k-pulse-verified-nightly-charts
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      day: ${{ steps.collect.outputs.day }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: dba90fe67764f245670c7741dafafb7b22ac7d6d
+          path: .first-party
+          sparse-checkout: tools/collectors
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: zzl120111/kpop-daily-board
+          ref: bf50711e42e33896fd3d674e7d433cd584a3fd34
+          path: .intake
+          sparse-checkout: data/config
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Collect and verify against the official-only intake gate
+        id: collect
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/verified-kpulse"
+          mkdir -p "$out"
+          python -m pip install -r .first-party/tools/collectors/requirements-fresh-daily.txt
+          python .first-party/tools/collectors/fresh_daily_sources.py --out "$out/source.json"
+          day="$(python - "$out/source.json" "$EVENT_NAME" <<'PY'
+          import json, sys
+          from datetime import datetime, time
+          from zoneinfo import ZoneInfo
+          with open(sys.argv[1], encoding="utf-8") as fh:
+              d = json.load(fh)
+          t = datetime.fromisoformat(d["captured_at"]).astimezone(ZoneInfo("Asia/Singapore"))
+          if d["capture_date"] != t.date().isoformat():
+              raise SystemExit("Capture date does not match Asia/Singapore.")
+          if sys.argv[2] == "schedule" and t.time() < time(23, 10):
+              raise SystemExit("Too early to publish tonight's evidence, or runner delayed past midnight.")
+          print(t.date().isoformat())
+          PY
+          )"
+          python .intake/kpipe.py --date "$day" --data-root "$GITHUB_WORKSPACE" --official-snapshot "$out/source.json" --out "$RUNNER_TEMP/snapshot" > "$out/intake.json"
+          python .intake/check_health.py --gate stage1 --snapshot "$RUNNER_TEMP/snapshot/$day" > "$out/stage1-gate.json"
+          python - "$out" <<'PY'
+          import json, sys
+          from pathlib import Path
+          root = Path(sys.argv[1])
+          source = json.loads((root / "source.json").read_text("utf-8"))
+          gate = json.loads((root / "stage1-gate.json").read_text("utf-8"))
+          assert gate["gate"] == "stage1" and gate["fail"] == 0
+          assert source["release_status"] == "preview_only"
+          platforms = source["platforms"]
+          for p in platforms.values():
+              assert p["status"] in {"official", "unavailable"}
+              if p["status"] == "official":
+                  assert [r["rank"] for r in p["rows"]] == list(range(1, p["expected"] + 1))
+              else:
+                  assert not p["rows"]
+          n = sum(len(p["rows"]) for p in platforms.values())
+          assert n > 0
+          bundle = {
+              **source,
+              "schema": "kpulse-public-nightly-chart-evidence.v1",
+              "release_status": "chart_evidence_only",
+              "notes": "Not a published daily report. Provider periods differ. Unavailable sources have no rows. No historical fallback.",
+              "row_count": n,
+              "validation": {key: gate[key] for key in ("gate", "ok", "warn", "fail")},
+          }
+          (root / "charts.json").write_text(json.dumps(bundle, ensure_ascii=False, separators=(",", ":")) + chr(10), "utf-8")
+          print(f"Verified {n} official chart rows; no archives used.")
+          PY
+          echo "day=$day" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-kpulse-charts
+          path: |
+            ${{ runner.temp }}/verified-kpulse/charts.json
+            ${{ runner.temp }}/verified-kpulse/stage1-gate.json
+          if-no-files-found: error
+          retention-days: 10
+
+  publish-evidence:
+    # Only the schedule can write. Push/dispatch are preview runs.
+    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: verified-kpulse-charts
+          path: ${{ runner.temp }}/verified-kpulse
+      - name: Publish immutable chart evidence, not Pages or a daily report
+        env:
+          CAPTURE_DAY: ${{ needs.verify.outputs.day }}
+        run: |
+          set -euo pipefail
+          [[ "$CAPTURE_DAY" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
+          [[ "$CAPTURE_DAY" == "$(TZ=Asia/Singapore date +%F)" ]]
+          daydir="verified-evidence/$CAPTURE_DAY"
+          [[ ! -e "$daydir/nightly-charts.json" ]] || { echo "Already published; not overwritten."; exit 0; }
+          mkdir -p "$daydir"
+          cp "$RUNNER_TEMP/verified-kpulse/charts.json" "$daydir/nightly-charts.json"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$daydir/nightly-charts.json"
+          git commit -m "data: verified nightly chart evidence $CAPTURE_DAY"
+          git push origin HEAD:main
