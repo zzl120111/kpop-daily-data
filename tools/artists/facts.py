@@ -39,3 +39,21 @@ duplicate_keys=[
 ('HWASA',['화사 (HWASA)','화사(HWASA)'],'https://music.bugs.co.kr/artist/80177861'),
 ('Jung Seung Hwan',['정승환'],'https://www.antenna.co.kr/JungSeungHwan'),
 ]
+from pathlib import Path
+import json
+catalog = json.loads(Path(__file__).with_name('catalog_expansion.json').read_text('utf-8'))
+works = {}
+catalog_rosters = {}
+for r in catalog:
+    sources = [w['source'] for w in r['works']] + r['additional']
+    if r.get('roster'):
+        catalog_rosters[r['id']] = r['roster']
+        sources.append(r['roster']['source'])
+    precision = r['precision']
+    note = ('可核对的早期发行，发行日期与首次出道舞台不是同一口径。' if precision == 'release' else
+            '仅记录来源能确认的年份，不推定具体月日。' if precision == 'year' else
+            '出道由官方艺人介绍或出道发行资料确认。')
+    if r['id'] in ('jinusean','1tym'): note += '收录韩国嘻哈活动资料；暂不强行套偶像团体代际。'
+    if r['id'] == '82major': note += '先行曲和单曲专辑分别列示。'
+    rows.append((r['id'],r['name'],r['aliases'],r['kind'],r['co'],r['date'],precision,r['works'][0]['title'],list(dict.fromkeys(sources)),note))
+    works[r['id']] = r['works']

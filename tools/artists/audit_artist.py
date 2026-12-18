@@ -2,7 +2,7 @@
 """Audit public snapshots without asserting that a missing field or alias is false."""
 import argparse, collections, datetime as dt, json, re, unicodedata
 from pathlib import Path
-from facts import rows,rosters,duplicate_keys
+from facts import rows,rosters,duplicate_keys,works,catalog_rosters
 from urllib.parse import urlsplit
 p=argparse.ArgumentParser();p.add_argument('input',type=Path);p.add_argument('out',type=Path);p.add_argument('--base-ref',default='02ca965eddf591818d9c4936932ac9177d7af0e3');a=p.parse_args()
 a.out.mkdir(parents=True,exist_ok=True)
@@ -64,10 +64,20 @@ for key,name,extra,kind,company,date,precision,work,sources,note in rows:
  matches={t:sorted(k for k,v in d[t].items() if any(norm(x) in keys for x in ids(k,v))) for t in ('bk','prof')}
  assert len(matches['prof'])<=1 and len(matches['bk'])<=1,(key,matches)
  year=int(date[:4])
- category='individual_artist' if key=='boa' else 'unverified' if key in {'nexz','먼데이 키즈','아샤트리'} else 'kpop_group'
+ category='individual_artist' if key=='boa' else 'unverified' if key in {'nexz','먼데이 키즈','아샤트리','jinusean','1tym'} else 'kpop_group'
  g=next((b['number'] for b in m['generation_policy']['generations'] if year>=int(b['start'][:4]) and (not b['end'] or year<=int(b['end'][:4]))),None) if category=='kpop_group' else None
- items.append({'id':key,'display_name':name,'aliases':extra,'type':kind,'company_credit':company or None,'date':date,'date_precision':precision,'verified_work':work,'gen_scope':category,'generation':g,'sources':sources,'note':note,'profile_key':next(iter(matches['prof']),key),'bk_key':next(iter(matches['bk']),name),'existing':matches,'official_roster':rosters.get(key,[])})
+ items.append({'id':key,'display_name':name,'aliases':extra,'type':kind,'company_credit':company or None,'date':date,'date_precision':precision,'verified_work':work,'gen_scope':category,'generation':g,'sources':sources,'note':note,'profile_key':next(iter(matches['prof']),key),'bk_key':next(iter(matches['bk']),name),'existing':matches,'official_roster':catalog_rosters.get(key,{}).get('names',rosters.get(key,[])),'roster_source':catalog_rosters.get(key,{}).get('source'),'roster_label':catalog_rosters.get(key,{}).get('label'),'verified_works':works.get(key,[])})
 assert len({x['profile_key'] for x in items})==len(items)
+for item in items:
+  seen=set()
+  for work in item['verified_works']:
+    assert work['source'] in item['sources'] and work['title'].strip()
+    assert work['title'].casefold() not in seen
+    seen.add(work['title'].casefold())
+    if len(work['date'])==10:dt.date.fromisoformat(work['date'])
+    else:assert len(work['date'])==4 and work['date'].isdigit()
+  if item['roster_source']:assert item['roster_source'] in item['sources']
+
 duplicates=[]
 for primary,others,source in duplicate_keys:
  instances=[d['bk'][key] for key in [primary,*others]]
@@ -75,7 +85,7 @@ for primary,others,source in duplicate_keys:
  assert all(x==content[0] for x in content[1:]), 'Do not auto-collapse nonidentical records'
  duplicates.append({'keep':primary,'aliases':others,'source':source})
 
-report={'schema':'k-pulse-artist-integrity-audit.v1','base_ref':a.base_ref,'source_shards':len(d),'table_records':{'artist_profiles':len(profile),'encyclopedia_profiles':len(d['bk']),'group_profiles_marked_kpop':len(group),'member_encyclopedia':len(d['membk']),'song_records':len(song['s']),'bio_records':len(d['bio'])},'missing_fields_group_profiles':missing(group,f),'duplicate_json_keys':dupes,'duplicate_member_ids':{k:v for k,v in member_ids.items() if len(v)>1},'same_table_alias_candidates':collisions,'cross_table_exact_date_candidates':date_conflicts,'invalid_song_positions':rejected,'confirmed_duplicate_profile_rows':sum(len(z['aliases']) for z in duplicates),'covered_facts':len(items),'new_profile_rows':sum(not i['existing']['prof'] for i in items),'notes':['Checks cover all public shards. Findings are candidates, not automatic merges or case-by-case re-verification.','Only sourced records in the accompanying overlay are changed in the official report library.','Unconfirmed fields and same-name people remain separate.']}
+report={'schema':'k-pulse-artist-integrity-audit.v1','base_ref':a.base_ref,'source_shards':len(d),'table_records':{'artist_profiles':len(profile),'encyclopedia_profiles':len(d['bk']),'group_profiles_marked_kpop':len(group),'member_encyclopedia':len(d['membk']),'song_records':len(song['s']),'bio_records':len(d['bio'])},'missing_fields_group_profiles':missing(group,f),'duplicate_json_keys':dupes,'duplicate_member_ids':{k:v for k,v in member_ids.items() if len(v)>1},'same_table_alias_candidates':collisions,'cross_table_exact_date_candidates':date_conflicts,'invalid_song_positions':rejected,'confirmed_duplicate_profile_rows':sum(len(z['aliases']) for z in duplicates),'covered_facts':len(items),'verified_catalog_works':sum(len(x['verified_works']) for x in items),'new_profile_rows':sum(not i['existing']['prof'] for i in items),'notes':['Checks cover all public shards. Findings are candidates, not automatic merges or case-by-case re-verification.','Only sourced records in the accompanying overlay are changed in the official report library.','Unconfirmed fields and same-name people remain separate.']}
 dump('verified-artist-upgrades.json',{'schema':'k-pulse-verified-artist-upgrades.v1','base_ref':report['base_ref'],'records':items,'duplicate_profiles':duplicates})
 dump('artist-integrity-audit.json', report)
 print({k:v for k,v in report.items() if k not in {'same_table_alias_candidates','cross_table_exact_date_candidates','notes','invalid_song_positions'}})

@@ -1,0 +1,615 @@
+[
+  {
+    "id": "jinusean",
+    "name": "JINUSEAN",
+    "aliases": [
+      "지누션"
+    ],
+    "kind": "嘻哈二人组",
+    "co": "YG Entertainment",
+    "date": "1997",
+    "precision": "year",
+    "works": [
+      {
+        "date": "1997",
+        "title": "Jinusean",
+        "source": "https://music.apple.com/us/album/jinusean/1342475366"
+      },
+      {
+        "date": "1997",
+        "title": "Tell Me (feat. 엄정화)",
+        "source": "https://music.apple.com/us/song/1342475376"
+      }
+    ],
+    "additional": [
+      "https://ygfamily.com/en/about/history"
+    ]
+  },
+  {
+    "id": "1tym",
+    "name": "1TYM",
+    "aliases": [
+      "원타임"
+    ],
+    "kind": "嘻哈男团",
+    "co": "YG Entertainment",
+    "date": "1998",
+    "precision": "year",
+    "works": [
+      {
+        "date": "1998-11-01",
+        "title": "One Time For Your Mind",
+        "source": "https://music.apple.com/us/album/one-time-for-your-mind/1329507280"
+      }
+    ],
+    "additional": [
+      "https://ygfamily.com/en/about/history"
+    ]
+  },
+  {
+    "id": "fly to the sky",
+    "name": "FLY TO THE SKY",
+    "aliases": [
+      "플라이 투 더 스카이"
+    ],
+    "kind": "R&B 二人组",
+    "co": "SM Entertainment（出道时）",
+    "date": "1999",
+    "precision": "year",
+    "works": [
+      {
+        "date": "1999-12-14",
+        "title": "Day by Day",
+        "source": "https://music.apple.com/us/album/day-by-day-the-1st-album/1060985038"
+      },
+      {
+        "date": "2003-07-07",
+        "title": "Missing You",
+        "source": "https://music.apple.com/us/album/missing-you-the-4th-album/1061013958"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "koyote",
+    "name": "KOYOTE",
+    "aliases": [
+      "코요태"
+    ],
+    "kind": "混声团体",
+    "co": "",
+    "date": "1998",
+    "precision": "year",
+    "works": [
+      {
+        "date": "1998-12-02",
+        "title": "Pure Love",
+        "source": "https://music.apple.com/us/album/pure-love/1622109674"
+      },
+      {
+        "date": "1999-11-06",
+        "title": "Broken Heart",
+        "source": "https://music.apple.com/us/album/broken-heart/1623123062"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "ss501",
+    "name": "SS501",
+    "aliases": [
+      "더블에스오공일"
+    ],
+    "kind": "男团",
+    "co": "",
+    "date": "2005-06-23",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2005-06-23",
+        "title": "SS501",
+        "source": "https://music.apple.com/us/album/ss501-ep/1456219682"
+      },
+      {
+        "date": "2008-03-13",
+        "title": "Dejavu",
+        "source": "https://music.apple.com/us/song/1456219252"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "brown eyed girls",
+    "name": "Brown Eyed Girls",
+    "aliases": [
+      "브라운아이드걸스",
+      "브라운 아이드 걸스",
+      "BEG"
+    ],
+    "kind": "女团",
+    "co": "",
+    "date": "2006-03-02",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2006-03-02",
+        "title": "Your Story",
+        "source": "https://music.apple.com/us/album/your-story/1576144305"
+      },
+      {
+        "date": "2009-07-21",
+        "title": "Sound G.",
+        "source": "https://music.apple.com/us/album/sound-g/1804699148"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "2am",
+    "name": "2AM",
+    "aliases": [
+      "투에이엠"
+    ],
+    "kind": "男团",
+    "co": "JYP Entertainment（早期作品版权方）",
+    "date": "2008-07-11",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2008-07-11",
+        "title": "This Song",
+        "source": "https://music.apple.com/us/album/this-song-ep/1696907194"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "4minute",
+    "name": "4Minute",
+    "aliases": [
+      "포미닛"
+    ],
+    "kind": "女团",
+    "co": "Cube Entertainment（出道时）",
+    "date": "2009-06-15",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2009-06-15",
+        "title": "Hot Issue",
+        "source": "https://music.apple.com/us/album/hot-issue-single/1465489939"
+      },
+      {
+        "date": "2015-02-09",
+        "title": "Crazy",
+        "source": "https://music.apple.com/us/album/crazy-ep/1550907838"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "lovelyz",
+    "name": "Lovelyz",
+    "aliases": [
+      "러블리즈"
+    ],
+    "kind": "女团",
+    "co": "Woollim（早期作品）",
+    "date": "2014-11-17",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2014-11-17",
+        "title": "Girls’ Invasion",
+        "source": "https://music.apple.com/us/album/girls-invasion/1476490412"
+      },
+      {
+        "date": "2015-10-01",
+        "title": "Lovelyz8",
+        "source": "https://music.apple.com/us/album/lovelyz8/1476479159"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "clc",
+    "name": "CLC",
+    "aliases": [
+      "씨엘씨"
+    ],
+    "kind": "女团",
+    "co": "Cube Entertainment（出道时）",
+    "date": "2015-03-19",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2015-03-19",
+        "title": "First Love",
+        "source": "https://music.apple.com/us/album/first-love-ep/1466265566"
+      },
+      {
+        "date": "2017-01-17",
+        "title": "Crystyle",
+        "source": "https://music.apple.com/us/album/crystyle-ep/1465973554"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "wjsn",
+    "name": "WJSN",
+    "aliases": [
+      "우주소녀",
+      "Cosmic Girls",
+      "宇宙少女"
+    ],
+    "kind": "女团",
+    "co": "Starship Entertainment",
+    "date": "2016-02-25",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2016-02-25",
+        "title": "Would You Like?",
+        "source": "https://music.apple.com/us/song/1087651012"
+      },
+      {
+        "date": "2016-08-17",
+        "title": "The Secret",
+        "source": "https://music.apple.com/us/album/the-secret/1144767453"
+      }
+    ],
+    "additional": [],
+    "roster": {
+      "names": [
+        "엑시",
+        "설아",
+        "보나",
+        "수빈",
+        "은서",
+        "여름",
+        "다영",
+        "연정"
+      ],
+      "source": "https://www.starship-ent.com/musician/wjsn?page=1&tab=1",
+      "label": "Starship 官网列示，不等同于完整历史阵容"
+    }
+  },
+  {
+    "id": "dreamcatcher",
+    "name": "Dreamcatcher",
+    "aliases": [
+      "드림캐쳐",
+      "드림캐처"
+    ],
+    "kind": "女团",
+    "co": "Happy Face Entertainment（出道时）",
+    "date": "2017-01-13",
+    "precision": "day",
+    "works": [
+      {
+        "date": "2017-01-13",
+        "title": "Nightmare",
+        "source": "https://music.apple.com/us/playlist/artist-dreamcatcher/pl.e1bb4fe774a9426c90a4d10c2cd90d29"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "oneus",
+    "name": "ONEUS",
+    "aliases": [
+      "원어스"
+    ],
+    "kind": "男团",
+    "co": "RBW",
+    "date": "2019-01-09",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2019-01-09",
+        "title": "Light Us",
+        "source": "https://music.apple.com/us/album/light-us/1448995706"
+      },
+      {
+        "date": "2021-11-09",
+        "title": "BLOOD MOON",
+        "source": "https://music.apple.com/us/album/blood-moon/1593129786"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "purple kiss",
+    "name": "PURPLE KISS",
+    "aliases": [
+      "퍼플키스"
+    ],
+    "kind": "女团",
+    "co": "RBW",
+    "date": "2021-03-15",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2021-03-15",
+        "title": "INTO VIOLET",
+        "source": "https://music.apple.com/us/album/into-violet/1557629729"
+      },
+      {
+        "date": "2021-09-08",
+        "title": "HIDE & SEEK",
+        "source": "https://music.apple.com/us/album/hide-seek-ep/1584051243"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "billlie",
+    "name": "Billlie",
+    "aliases": [
+      "빌리"
+    ],
+    "kind": "女团",
+    "co": "",
+    "date": "2021-11-10",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2021-11-10",
+        "title": "the Billage of perception : chapter one",
+        "source": "https://music.apple.com/us/album/the-billage-of-perception-chapter-one-ep/1787820495"
+      },
+      {
+        "date": "2022-02-23",
+        "title": "the collective soul and unconscious: chapter one",
+        "source": "https://music.apple.com/us/album/the-collective-soul-and-unconscious-chapter-one-ep/1788004242"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "h1key",
+    "name": "H1-KEY",
+    "aliases": [
+      "하이키",
+      "H1KEY"
+    ],
+    "kind": "女团",
+    "co": "GLG（作品版权方）",
+    "date": "2022-01-05",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2022-01-05",
+        "title": "ATHLETIC GIRL",
+        "source": "https://music.apple.com/us/album/athletic-girl-single/1600831804"
+      },
+      {
+        "date": "2023-01-05",
+        "title": "Rose Blossom",
+        "source": "https://music.apple.com/us/album/h1-key-1st-mini-album-rose-blossom/1661207539"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "xikers",
+    "name": "xikers",
+    "aliases": [
+      "싸이커스"
+    ],
+    "kind": "男团",
+    "co": "KQ Entertainment",
+    "date": "2023-03-30",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2023-03-30",
+        "title": "HOUSE OF TRICKY : Doorbell Ringing",
+        "source": "https://music.apple.com/us/album/house-of-tricky-doorbell-ringing/1679267833"
+      },
+      {
+        "date": "2023-08-02",
+        "title": "HOUSE OF TRICKY : HOW TO PLAY",
+        "source": "https://music.apple.com/us/album/house-of-tricky-how-to-play-ep/1699503592"
+      }
+    ],
+    "additional": [],
+    "roster": {
+      "names": [
+        "MINJAE",
+        "JUNMIN",
+        "SUMIN",
+        "JINSIK",
+        "HYUNWOO",
+        "JUNGHOON",
+        "SEEUN",
+        "YUJUN",
+        "HUNTER",
+        "YECHAN"
+      ],
+      "source": "https://xikers-official.jp/profiles",
+      "label": "官方日本站列示"
+    }
+  },
+  {
+    "id": "evnne",
+    "name": "EVNNE",
+    "aliases": [
+      "이븐"
+    ],
+    "kind": "男团",
+    "co": "Jellyfish Entertainment",
+    "date": "2023-09-19",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2023-09-19",
+        "title": "Target: ME",
+        "source": "https://music.apple.com/us/album/target-me-ep/1707350049"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "82major",
+    "name": "82MAJOR",
+    "aliases": [
+      "에이티투메이저",
+      "82 MAJOR"
+    ],
+    "kind": "男团",
+    "co": "GREAT M Entertainment",
+    "date": "2023-10-11",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2023-10-11",
+        "title": "ON",
+        "source": "https://music.apple.com/us/album/on-single/1718049507"
+      },
+      {
+        "date": "2023-10-05",
+        "title": "Sure Thing（先行曲）",
+        "source": "https://music.apple.com/us/song/1718049514"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "young posse",
+    "name": "YOUNG POSSE",
+    "aliases": [
+      "영파씨"
+    ],
+    "kind": "女团",
+    "co": "DSPmedia / BEATS ENTERTAINMENT",
+    "date": "2023-10-18",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2023-10-18",
+        "title": "MACARONI CHEESE EP",
+        "source": "https://music.apple.com/us/album/macaroni-cheese-ep/1711365456"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "say my name",
+    "name": "SAY MY NAME",
+    "aliases": [
+      "세이마이네임"
+    ],
+    "kind": "女团",
+    "co": "iNKODE Entertainment",
+    "date": "2024-10-16",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2024-10-16",
+        "title": "SAY MY NAME",
+        "source": "https://music.apple.com/us/album/say-my-name-ep/1773253619"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "ifeye",
+    "name": "ifeye",
+    "aliases": [
+      "이프아이"
+    ],
+    "kind": "女团",
+    "co": "Hi-Hat",
+    "date": "2025-04-08",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2025-04-08",
+        "title": "ERLU BLUE",
+        "source": "https://music.apple.com/us/album/erlu-blue-ep/1804025120"
+      }
+    ],
+    "additional": []
+  },
+  {
+    "id": "baby dont cry",
+    "name": "Baby DONT Cry",
+    "aliases": [
+      "베이비돈크라이",
+      "Baby Don't Cry"
+    ],
+    "kind": "女团",
+    "co": "P NATION",
+    "date": "2025-06-23",
+    "precision": "day",
+    "works": [
+      {
+        "date": "2025-06-23",
+        "title": "F Girl",
+        "source": "https://music.apple.com/us/album/f-girl-single/1820835247"
+      },
+      {
+        "date": "2025-11-19",
+        "title": "I DONT CARE",
+        "source": "https://music.apple.com/us/album/i-dont-care-single/1851961756"
+      },
+      {
+        "date": "2026-03-24",
+        "title": "AFTER CRY",
+        "source": "https://music.apple.com/us/album/the-1st-mini-album-after-cry-ep/1886088507"
+      }
+    ],
+    "additional": [],
+    "roster": {
+      "names": [
+        "Yihyun",
+        "Kumi",
+        "Mia",
+        "Beni"
+      ],
+      "source": "https://pnation.com/releases/119",
+      "label": "出道阵容（公司公告）"
+    }
+  },
+  {
+    "id": "ahof",
+    "name": "AHOF",
+    "aliases": [
+      "아홉"
+    ],
+    "kind": "男团",
+    "co": "F&F Entertainment",
+    "date": "2025-07-01",
+    "precision": "release",
+    "works": [
+      {
+        "date": "2025-07-01",
+        "title": "WHO WE ARE",
+        "source": "https://music.apple.com/us/album/who-we-are-ep/1821576514"
+      },
+      {
+        "date": "2025-11-04",
+        "title": "The Passage",
+        "source": "https://music.apple.com/us/album/the-passage-ep/1848022908"
+      }
+    ],
+    "additional": [],
+    "roster": {
+      "names": [
+        "STEVEN",
+        "JEONGWOO",
+        "WOONGKI",
+        "SHUAIBO",
+        "HAN",
+        "JL",
+        "JUWON",
+        "CHIHEN",
+        "DAISUKE"
+      ],
+      "source": "https://www.fnfent.com/sub/artist/artist_view.html?artist_idx=40",
+      "label": "公司官网列示"
+    }
+  }
+]
