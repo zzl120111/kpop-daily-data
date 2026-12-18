@@ -146,10 +146,38 @@ def generation(record):
 
 
 PUBLIC = clean(SOURCE)
+OVERRIDE_DOC = json.loads((ROOT / "schemas/group-overrides.json").read_text("utf-8"))
+OVERRIDES = OVERRIDE_DOC.get("overrides", [])
+PUBLIC["group_overrides"] = OVERRIDE_DOC
+
+def apply_group_overrides(table):
+    for key, record in table.items():
+        if not isinstance(record, dict):
+            continue
+        aliases = {norm(key), norm(record.get("name")), norm(record.get("zh")),
+                   norm(record.get("en")), norm(record.get("aka")),
+                   *(norm(x) for x in record.get("keys", []) if x)}
+        for override in OVERRIDES:
+            targets = {norm(override.get("entity_id"))}
+            targets.update(norm(x) for x in override.get("aliases", []))
+            if not aliases.intersection(targets):
+                continue
+            scope = override.get("gen_scope", "unverified")
+            label = override.get("generation", "待核实")
+            record["gen_scope"] = scope
+            record["gen"] = label
+            record["generation_label"] = label
+            record["generation_status"] = "assigned" if scope == "kpop_group" and label != "待核实" else "unverified"
+            record["deb"] = override.get("official_debut_date") or record.get("deb")
+            record["gen_note"] = override.get("reason", "")
+            record["gen_override_status"] = override.get("status", "review_required")
+            record["gen_sources"] = override.get("sources", [])
+
 PROFILES = PUBLIC.get("prof", {})
 for record in PROFILES.values():
     if isinstance(record, dict):
         record.update(generation(record))
+apply_group_overrides(PROFILES)
 
 # Propagate K-pop scope to BK records only when a unique profile alias match exists.
 PROFILE_SCOPE = {}
@@ -191,6 +219,8 @@ for key, record in (PUBLIC.get("bk", {}) or {}).items():
                            "generation_label": "不适用",
                            "generation_status": "not_applicable"})
 
+apply_group_overrides(PUBLIC.get("bk", {}) or {})
+
 POLICY = {
     "basis": "official_group_debut_date",
     "scope": "K-pop groups only; gen_scope=kpop_group",
@@ -215,7 +245,7 @@ PUBLIC["generation_rules"] = {
     "generations": POLICY["generations"],
     "excluded": ["non_kpop", "solo_artist", "fictional_act", "project_parent"],
     "unknown": "待核实",
-    "note": POLICY["note"],
+    "override_file": POLICY["override_file"],\n    "override_precedence": POLICY["override_precedence"],\n    "note": POLICY["note"],
 }
 
 # Keep the existing audit trail, but make its policy reference current.
@@ -240,13 +270,13 @@ if isinstance(AUDIT, dict):
         if isinstance(r, dict) and r.get("gen_scope") == "kpop_group" and r.get("gen") == "待核实"
     ]
     AUDIT["non_kpop_excluded"] = sum(1 for r in PROFILES.values() if isinstance(r, dict) and r.get("gen_scope") == "non_kpop")
-    AUDIT["note"] = POLICY["note"]
+    AUDIT["note"] = POLICY["note"]\n    AUDIT["group_override_count"] = len(OVERRIDES)\n    AUDIT["review_required_groups"] = [o.get("entity_id") for o in OVERRIDES if o.get("status") == "review_required"]
     PUBLIC["audit"] = AUDIT
 
 TABLES = [
     "bio", "prof", "ex", "memx", "bk", "naver", "membk", "mchg",
     "songs", "ambig", "alias", "generation_rules", "generation_policy",
-    "audit", "entity_registry",
+    "audit", "entity_registry", "group_overrides",
 ]
 SHARDS = {}
 TABLE_COUNTS = {}
