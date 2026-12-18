@@ -1,0 +1,627 @@
+{
+  "schema": "k-pulse-verified-artist-upgrades.v1",
+  "base_ref": "02ca965eddf591818d9c4936932ac9177d7af0e3",
+  "records": [
+    {
+      "id": "hot",
+      "display_name": "H.O.T.",
+      "aliases": [
+        "에이치오티"
+      ],
+      "type": "男團",
+      "company_credit": "SM Entertainment",
+      "date": "1996",
+      "date_precision": "year",
+      "verified_work": "We Hate All Kinds of Violence",
+      "gen_scope": "kpop_group",
+      "generation": 1,
+      "sources": [
+        "https://music.apple.com/us/album/we-hate-all-kinds-of-violence-the-1st-album/1060455860"
+      ],
+      "note": "團體早期發行可追溯至 1996；未用專輯上架日代替正式出道日。",
+      "profile_key": "hot",
+      "bk_key": "H.O.T.",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": []
+    },
+    {
+      "id": "ses",
+      "display_name": "S.E.S.",
+      "aliases": [
+        "에스이에스"
+      ],
+      "type": "女團",
+      "company_credit": "SM Entertainment",
+      "date": "1997",
+      "date_precision": "year",
+      "verified_work": "I'm Your Girl",
+      "gen_scope": "kpop_group",
+      "generation": 1,
+      "sources": [
+        "https://music.apple.com/us/song/1060481744",
+        "https://www.youtube.com/watch?v=fBge8oUfFwU"
+      ],
+      "note": "原版發行在 1997；重製 MV 的上傳日期不是出道日。",
+      "profile_key": "ses",
+      "bk_key": "S.E.S.",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": []
+    },
+    {
+      "id": "sechskies",
+      "display_name": "SECHSKIES",
+      "aliases": [
+        "젝스키스",
+        "Sechs Kies"
+      ],
+      "type": "男團",
+      "company_credit": null,
+      "date": "1997-04-15",
+      "date_precision": "day",
+      "verified_work": "School Byeolgok",
+      "gen_scope": "kpop_group",
+      "generation": 1,
+      "sources": [
+        "https://ygfamily.com/ko/artists/sechskies/profile",
+        "https://ygfamily.com/ko/artists/sechskies/discography/153"
+      ],
+      "note": "出道日依 YG 官方團體頁；不把後期經紀公司寫成出道公司。",
+      "profile_key": "sechskies",
+      "bk_key": "SECHSKIES",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": []
+    },
+    {
+      "id": "finkl",
+      "display_name": "Fin.K.L",
+      "aliases": [
+        "핑클",
+        "Fin K L"
+      ],
+      "type": "女團",
+      "company_credit": "DSP Media",
+      "date": "1998",
+      "date_precision": "year",
+      "verified_work": "Fine Killing Liberty : Blue Rain",
+      "gen_scope": "kpop_group",
+      "generation": 1,
+      "sources": [
+        "https://music.apple.com/us/album/fine-killing-liberty-blue-rain/1456211552"
+      ],
+      "note": "唱片目錄日期與出道舞台是不同欄位，暫只標年份。",
+      "profile_key": "finkl",
+      "bk_key": "Fin.K.L",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": []
+    },
+    {
+      "id": "shinhwa",
+      "display_name": "SHINHWA",
+      "aliases": [
+        "신화",
+        "神話"
+      ],
+      "type": "男團",
+      "company_credit": "SM Entertainment（出道時）",
+      "date": "1998",
+      "date_precision": "year",
+      "verified_work": "Resolver",
+      "gen_scope": "kpop_group",
+      "generation": 1,
+      "sources": [
+        "https://music.apple.com/us/album/%ED%95%B4%EA%B2%B0%EC%82%AC-the-1st-album/1060504276"
+      ],
+      "note": "僅記唱片可核對的早期活動年份，不推定現任公司。",
+      "profile_key": "shinhwa",
+      "bk_key": "SHINHWA",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": []
+    },
+    {
+      "id": "god",
+      "display_name": "g.o.d",
+      "aliases": [
+        "지오디"
+      ],
+      "type": "男團",
+      "company_credit": null,
+      "date": "1999",
+      "date_precision": "year",
+      "verified_work": "Chapter 1",
+      "gen_scope": "kpop_group",
+      "generation": 1,
+      "sources": [
+        "https://music.apple.com/us/album/chapter-1/1671479286"
+      ],
+      "note": "唱片目錄支持 1999 年；未將平台日期當作首次演出。",
+      "profile_key": "god",
+      "bk_key": "g.o.d",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": []
+    },
+    {
+      "id": "babyvox",
+      "display_name": "Baby V.O.X",
+      "aliases": [
+        "베이비복스",
+        "Baby Vox"
+      ],
+      "type": "女團",
+      "company_credit": null,
+      "date": "1997",
+      "date_precision": "year",
+      "verified_work": "Equalizeher",
+      "gen_scope": "kpop_group",
+      "generation": 1,
+      "sources": [
+        "https://music.apple.com/us/album/equalizeher/1811924661",
+        "https://music.apple.com/us/album/equalize-her/1681505660"
+      ],
+      "note": "兩份授權發行目錄支持 1997 年，但月份日期不一致。",
+      "profile_key": "babyvox",
+      "bk_key": "Baby V.O.X",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": []
+    },
+    {
+      "id": "boa",
+      "display_name": "BoA",
+      "aliases": [
+        "보아",
+        "寶兒"
+      ],
+      "type": "個人歌手",
+      "company_credit": "SM Entertainment",
+      "date": "2000-08-25",
+      "date_precision": "release",
+      "verified_work": "ID;Peace B",
+      "gen_scope": "individual_artist",
+      "generation": null,
+      "sources": [
+        "https://music.apple.com/us/album/id-peace-b-the-1st-album/1061840907"
+      ],
+      "note": "韓國首張專輯發行日；個人藝人不列團體代際。",
+      "profile_key": "boa",
+      "bk_key": "BoA",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": []
+    },
+    {
+      "id": "wonder girls",
+      "display_name": "Wonder Girls",
+      "aliases": [
+        "원더걸스"
+      ],
+      "type": "女團",
+      "company_credit": "JYP Entertainment",
+      "date": "2007",
+      "date_precision": "year",
+      "verified_work": "The Wonder Begins",
+      "gen_scope": "kpop_group",
+      "generation": 2,
+      "sources": [
+        "https://music.apple.com/us/album/the-wonder-begins-ep/1698682216"
+      ],
+      "note": "發行目錄支持 2007 年；首次舞台日期不直接由音源目錄推定。",
+      "profile_key": "wonder girls",
+      "bk_key": "Wonder Girls",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": []
+    },
+    {
+      "id": "kickflip",
+      "display_name": "KickFlip",
+      "aliases": [
+        "킥플립"
+      ],
+      "type": "男團",
+      "company_credit": "JYP Entertainment",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "verified_work": "Flip it, Kick it!",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://kickflip.jype.com/discography/816e3l0w",
+        "https://kickflip.jype.com/profile"
+      ],
+      "note": "首張迷你專輯日期及官方名單已核對。",
+      "profile_key": "kickflip",
+      "bk_key": "KickFlip",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [
+        "Kyehoon",
+        "Amaru",
+        "Donghwa",
+        "Juwang",
+        "Minje",
+        "Keiju",
+        "Donghyeon"
+      ]
+    },
+    {
+      "id": "nexz",
+      "display_name": "NEXZ",
+      "aliases": [
+        "넥스지"
+      ],
+      "type": "男團",
+      "company_credit": "JYP Entertainment",
+      "date": "2024-05-20",
+      "date_precision": "day",
+      "verified_work": "Ride the Vibe",
+      "gen_scope": "unverified",
+      "generation": null,
+      "sources": [
+        "https://nexz.jype.com/discography/i4k507u4"
+      ],
+      "note": "JYP 與 Sony Music 合作選秀出身，官方為全球出道；資料收錄，代際邊界待核。",
+      "profile_key": "nexz",
+      "bk_key": "NEXZ",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [
+        "Tomoya",
+        "Yu",
+        "Haru",
+        "So Geon",
+        "Seita",
+        "Hyui",
+        "Yuki"
+      ]
+    },
+    {
+      "id": "kiiikiii",
+      "display_name": "KiiiKiii",
+      "aliases": [
+        "키키",
+        "KiiKii"
+      ],
+      "type": "女團",
+      "company_credit": "Starship Entertainment",
+      "date": "2025-03-24",
+      "date_precision": "day",
+      "verified_work": "UNCUT GEM",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://www.starship-ent.com/musician/kiiikiii",
+        "https://www.starship-ent.com/board/mv/632",
+        "https://www.starship-ent.com/board/notice/802"
+      ],
+      "note": "2 月 16 日是 I DO ME 宣傳 MV；3 月 24 日才是出道專輯發行。",
+      "profile_key": "kiiikiii",
+      "bk_key": "키키",
+      "existing": {
+        "bk": [
+          "키키"
+        ],
+        "prof": [
+          "kiiikiii"
+        ]
+      },
+      "official_roster": []
+    },
+    {
+      "id": "babymonster",
+      "display_name": "BABYMONSTER",
+      "aliases": [
+        "베이비몬스터"
+      ],
+      "type": "女團",
+      "company_credit": "YG Entertainment",
+      "date": "2023-11-27",
+      "date_precision": "day",
+      "verified_work": "BATTER UP",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://www.ygfamily.com/en/artists/babymonster/discography/1578",
+        "https://www.ygfamily.com/en/news/report/5875"
+      ],
+      "note": "YG 曲庫稱 BATTER UP 為出道單曲；2024-04-01 是七人完整陣容出道，兩日期分列。",
+      "profile_key": "babymonster",
+      "bk_key": "BABYMONSTER",
+      "existing": {
+        "bk": [],
+        "prof": [
+          "babymonster"
+        ]
+      },
+      "official_roster": []
+    },
+    {
+      "id": "cortis",
+      "display_name": "CORTIS",
+      "aliases": [
+        "코르티스"
+      ],
+      "type": "男團",
+      "company_credit": "BIGHIT MUSIC",
+      "date": "2025-08-18",
+      "date_precision": "day",
+      "verified_work": "What You Want",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://weverse.io/cortis/notice/29183",
+        "https://hybecorp.com/en/company/artist/"
+      ],
+      "note": "8 月 18 日是首支單曲；9 月 8 日是出道 EP 發行。",
+      "profile_key": "cortis",
+      "bk_key": "CORTIS (코르티스)",
+      "existing": {
+        "bk": [
+          "CORTIS (코르티스)"
+        ],
+        "prof": [
+          "cortis"
+        ]
+      },
+      "official_roster": []
+    },
+    {
+      "id": "allday project",
+      "display_name": "ALLDAY PROJECT",
+      "aliases": [
+        "올데이프로젝트",
+        "ALLDAYPROJECT"
+      ],
+      "type": "混聲團體",
+      "company_credit": "THEBLACKLABEL",
+      "date": "2025-06-23",
+      "date_precision": "release",
+      "verified_work": "FAMOUS",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://music.apple.com/us/album/famous-single/1819675760"
+      ],
+      "note": "以唱片公司供應的單曲發行日為查核依據，不把原庫 6 月 16 日當作正式發行日。",
+      "profile_key": "allday project",
+      "bk_key": "ALLDAY PROJECT",
+      "existing": {
+        "bk": [],
+        "prof": [
+          "allday project"
+        ]
+      },
+      "official_roster": []
+    },
+    {
+      "id": "rescene",
+      "display_name": "RESCENE",
+      "aliases": [
+        "리센느"
+      ],
+      "type": "女團",
+      "company_credit": "THE MUZE Entertainment",
+      "date": "2024-03-26",
+      "date_precision": "release",
+      "verified_work": "Re:Scene",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://music.apple.com/us/album/re-scene-single/1737172693",
+        "https://www.youtube.com/watch?v=zpSejlkSXLA"
+      ],
+      "note": "核對正式單曲專輯，不混入先行發行日期。",
+      "profile_key": "rescene",
+      "bk_key": "RESCENE (리센느)",
+      "existing": {
+        "bk": [
+          "RESCENE (리센느)"
+        ],
+        "prof": [
+          "rescene"
+        ]
+      },
+      "official_roster": []
+    },
+    {
+      "id": "nmixx",
+      "display_name": "NMIXX",
+      "aliases": [
+        "엔믹스"
+      ],
+      "type": "女團",
+      "company_credit": "JYP Entertainment",
+      "date": "2022-02-22",
+      "date_precision": "day",
+      "verified_work": "AD MARE",
+      "gen_scope": "kpop_group",
+      "generation": 4,
+      "sources": [
+        "https://nmixx.jype.com/discography/514qe3en",
+        "https://nmixx.jype.com/profile"
+      ],
+      "note": "維持原出道日，補公司原始作品及現行官方資料來源。",
+      "profile_key": "nmixx",
+      "bk_key": "NMIXX",
+      "existing": {
+        "bk": [
+          "NMIXX"
+        ],
+        "prof": [
+          "nmixx"
+        ]
+      },
+      "official_roster": []
+    },
+    {
+      "id": "illit",
+      "display_name": "ILLIT",
+      "aliases": [
+        "아일릿"
+      ],
+      "type": "女團",
+      "company_credit": "BELIFT LAB",
+      "date": "2024-03-25",
+      "date_precision": "day",
+      "verified_work": "SUPER REAL ME",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://beliftlab.com/artist/profile/ILLIT?lang=en",
+        "https://beliftlab.com/artist/discography/ILLIT/8"
+      ],
+      "note": "BELIFT 官方出道日和作品一致。",
+      "profile_key": "illit",
+      "bk_key": "아일릿(ILLIT)",
+      "existing": {
+        "bk": [
+          "아일릿(ILLIT)"
+        ],
+        "prof": [
+          "illit"
+        ]
+      },
+      "official_roster": []
+    },
+    {
+      "id": "enhypen",
+      "display_name": "ENHYPEN",
+      "aliases": [
+        "엔하이픈"
+      ],
+      "type": "男團",
+      "company_credit": "BELIFT LAB",
+      "date": "2020-11-30",
+      "date_precision": "day",
+      "verified_work": "BORDER : DAY ONE",
+      "gen_scope": "kpop_group",
+      "generation": 4,
+      "sources": [
+        "https://beliftlab.com/artist/profile/ENHYPEN?lang=en",
+        "https://beliftlab.com/artist/discography/ENHYPEN/1?lang=en"
+      ],
+      "note": "以官方藝人頁明列的出道日取代舊百科 2020-09-18。",
+      "profile_key": "enhypen",
+      "bk_key": "엔하이픈",
+      "existing": {
+        "bk": [
+          "엔하이픈"
+        ],
+        "prof": [
+          "enhypen"
+        ]
+      },
+      "official_roster": []
+    },
+    {
+      "id": "먼데이 키즈",
+      "display_name": "Monday Kiz",
+      "aliases": [
+        "먼데이 키즈"
+      ],
+      "type": "抒情演唱組合",
+      "company_credit": null,
+      "date": "2005-11-03",
+      "date_precision": "release",
+      "verified_work": "First One… Bye Bye Bye",
+      "gen_scope": "unverified",
+      "generation": null,
+      "sources": [
+        "https://www.melon.com/artist/album.htm?artistId=175155",
+        "https://music.apple.com/us/album/mondaykiz-first-one-bye-bye-bye/1804630061"
+      ],
+      "note": "填早期原團體發行日期，不把其後以同名活動的個人另算團體代際。",
+      "profile_key": "먼데이 키즈",
+      "bk_key": "먼데이 키즈",
+      "existing": {
+        "bk": [
+          "먼데이 키즈"
+        ],
+        "prof": [
+          "먼데이 키즈"
+        ]
+      },
+      "official_roster": []
+    },
+    {
+      "id": "아샤트리",
+      "display_name": "Ashatree",
+      "aliases": [
+        "아샤트리",
+        "ASHA TREE"
+      ],
+      "type": "抒情女聲二人組",
+      "company_credit": null,
+      "date": "2022",
+      "date_precision": "year",
+      "verified_work": "그대 에너지",
+      "gen_scope": "unverified",
+      "generation": null,
+      "sources": [
+        "https://music.bugs.co.kr/album/20467457",
+        "https://music.apple.com/us/artist/ashatree/1561526788"
+      ],
+      "note": "發行介紹稱其為首支出道曲，早期客席演唱不等於出道；不強行套偶像團體代際。",
+      "profile_key": "아샤트리",
+      "bk_key": "Ashatree",
+      "existing": {
+        "bk": [],
+        "prof": [
+          "아샤트리"
+        ]
+      },
+      "official_roster": []
+    }
+  ],
+  "duplicate_profiles": [
+    {
+      "keep": "Sung Si Kyung",
+      "aliases": [
+        "성시경"
+      ],
+      "source": "https://ssk-purpleocean.kr/profiles/"
+    },
+    {
+      "keep": "HWASA",
+      "aliases": [
+        "화사 (HWASA)",
+        "화사(HWASA)"
+      ],
+      "source": "https://music.bugs.co.kr/artist/80177861"
+    },
+    {
+      "keep": "Jung Seung Hwan",
+      "aliases": [
+        "정승환"
+      ],
+      "source": "https://www.antenna.co.kr/JungSeungHwan"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema": "k-pulse-artist-integrity-audit.v1",
+  "base_ref": "02ca965eddf591818d9c4936932ac9177d7af0e3",
+  "source_shards": 15,
+  "table_records": {
+    "artist_profiles": 507,
+    "encyclopedia_profiles": 84,
+    "group_profiles_marked_kpop": 90,
+    "member_encyclopedia": 219,
+    "song_records": 843,
+    "bio_records": 479
+  },
+  "missing_fields_group_profiles": {
+    "company": 6,
+    "debut": 2,
+    "members": 4,
+    "style": 9,
+    "source_label": 16
+  },
+  "duplicate_json_keys": {},
+  "duplicate_member_ids": {},
+  "same_table_alias_candidates": [
+    {
+      "alias_key": "성시경",
+      "records": [
+        [
+          "bk",
+          "Sung Si Kyung"
+        ],
+        [
+          "bk",
+          "성시경"
+        ],
+        [
+          "prof",
+          "성시경"
+        ]
+      ]
+    },
+    {
+      "alias_key": "안혜진",
+      "records": [
+        [
+          "bk",
+          "HWASA"
+        ],
+        [
+          "bk",
+          "화사 (HWASA)"
+        ],
+        [
+          "bk",
+          "화사(HWASA)"
+        ]
+      ]
+    },
+    {
+      "alias_key": "정승환",
+      "records": [
+        [
+          "bk",
+          "Jung Seung Hwan"
+        ],
+        [
+          "bk",
+          "정승환"
+        ],
+        [
+          "prof",
+          "정승환"
+        ]
+      ]
+    },
+    {
+      "alias_key": "화사hwasa",
+      "records": [
+        [
+          "bk",
+          "화사 (HWASA)"
+        ],
+        [
+          "bk",
+          "화사(HWASA)"
+        ]
+      ]
+    }
+  ],
+  "cross_table_exact_date_candidates": [
+    {
+      "alias_key": "enhypen",
+      "records": [
+        [
+          "bk",
+          "엔하이픈"
+        ],
+        [
+          "prof",
+          "enhypen"
+        ]
+      ],
+      "dates": [
+        "2020-09-18",
+        "2020-11-30"
+      ]
+    },
+    {
+      "alias_key": "kiiikiii",
+      "records": [
+        [
+          "bk",
+          "키키"
+        ],
+        [
+          "prof",
+          "kiiikiii"
+        ]
+      ],
+      "dates": [
+        "2025-02-16",
+        "2025-03-24"
+      ]
+    }
+  ],
+  "invalid_song_positions": [],
+  "confirmed_duplicate_profile_rows": 4,
+  "covered_facts": 21,
+  "new_profile_rows": 11,
+  "notes": [
+    "Checks cover all public shards. Findings are candidates, not automatic merges or case-by-case re-verification.",
+    "Only sourced records in the accompanying overlay are changed in the official report library.",
+    "Unconfirmed fields and same-name people remain separate."
+  ]
+}
