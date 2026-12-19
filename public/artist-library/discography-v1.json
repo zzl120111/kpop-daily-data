@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 254,
-  "track_count": 662,
+  "release_count": 255,
+  "track_count": 672,
   "records": [
     {
       "artist_id": "youra",
@@ -9354,6 +9354,106 @@
           "number": 6,
           "provider_id": "854928845",
           "url": "https://music.apple.com/us/song/854928845"
+        }
+      ]
+    },
+    {
+      "artist_id": "f(x)",
+      "artist_credit": "f(x)",
+      "credit_scope": "lead",
+      "album_title": "Pinocchio - The 1st Album",
+      "release_date": "2011-04-20",
+      "release_date_scope": "apple_us_digital_album_date",
+      "provider": "apple_music",
+      "provider_release_id": "854892507",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/pinocchio-the-1st-album/854892507",
+      "rights_credit": "℗ 2011 SM Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://music.amazon.com/albums/B094CY4WQ1",
+        "https://www.youtube.com/watch?v=kKS12iGFyEA"
+      ],
+      "tracks": [
+        {
+          "title": "Pinocchio (Danger)",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "854892534",
+          "url": "https://music.apple.com/us/song/854892534"
+        },
+        {
+          "title": "Sweet Witches",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "854892536",
+          "url": "https://music.apple.com/us/song/854892536"
+        },
+        {
+          "title": "Dangerous",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "854892539",
+          "url": "https://music.apple.com/us/song/854892539"
+        },
+        {
+          "title": "Beautiful Goodbye",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "854892541",
+          "url": "https://music.apple.com/us/song/854892541"
+        },
+        {
+          "title": "Gangsta Boy",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "854892544",
+          "url": "https://music.apple.com/us/song/854892544"
+        },
+        {
+          "title": "Love",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "854892546",
+          "url": "https://music.apple.com/us/song/854892546"
+        },
+        {
+          "title": "Stand Up!",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "854892548",
+          "url": "https://music.apple.com/us/song/854892548"
+        },
+        {
+          "title": "My Style",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 8,
+          "provider_id": "854892551",
+          "url": "https://music.apple.com/us/song/854892551"
+        },
+        {
+          "title": "So Into U",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 9,
+          "provider_id": "854892553",
+          "url": "https://music.apple.com/us/song/854892553"
+        },
+        {
+          "title": "Lollipop (feat. Shinee)",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 10,
+          "provider_id": "854892556",
+          "url": "https://music.apple.com/us/song/854892556"
         }
       ]
     }
