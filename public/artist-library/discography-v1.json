@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-19",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 249,
-  "track_count": 617,
+  "release_count": 250,
+  "track_count": 629,
   "records": [
     {
       "artist_id": "youra",
@@ -8886,6 +8886,131 @@
           "number": 10,
           "provider_id": "1019999308",
           "url": "https://music.apple.com/us/song/1019999308"
+        }
+      ]
+    },
+    {
+      "artist_id": "f(x)",
+      "artist_credit": "f(x)",
+      "credit_scope": "lead",
+      "album_title": "The 2nd Album 'Pink Tape'",
+      "release_date": "2013-07-29",
+      "release_date_scope": "apple_catalog_and_local_release_sources_agree",
+      "provider": "apple_music",
+      "provider_release_id": "905856933",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/905856933",
+      "rights_credit": "℗ 2013 SM Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://www.melon.com/album/detail.htm?albumId=2194266",
+        "https://music.bugs.co.kr/album/380675",
+        "https://www.avex.com.tw/fx/version07/Introduce/",
+        "https://en.wikipedia.org/wiki/Pink_Tape_(f(x)_album)"
+      ],
+      "tracks": [
+        {
+          "title": "첫 사랑니 (Rum Pum Pum Pum)",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "905856943",
+          "url": "https://music.apple.com/us/song/905856943"
+        },
+        {
+          "title": "미행 (그림자: Shadow)",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "905856944",
+          "url": "https://music.apple.com/us/song/905856944"
+        },
+        {
+          "title": "Pretty Girl",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "905856945",
+          "url": "https://music.apple.com/us/song/905856945"
+        },
+        {
+          "title": "Kick",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "905856947",
+          "url": "https://music.apple.com/us/song/905856947"
+        },
+        {
+          "title": "Signal",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "905856948",
+          "url": "https://music.apple.com/us/song/905856948"
+        },
+        {
+          "title": "Step",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "905856949",
+          "url": "https://music.apple.com/us/song/905856949"
+        },
+        {
+          "title": "Goodbye Summer (feat. D.O.)",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "905856950",
+          "url": "https://music.apple.com/us/song/905856950",
+          "performance_credit": "AMBER, LUNA & KRYSTAL",
+          "performance_credit_scope": "unit_performance_with_group_platform_credit_preserved",
+          "performance_credit_source": "https://www.avex.com.tw/fx/version07/Introduce/",
+          "featured_artists": [
+            "D.O."
+          ],
+          "featured_credit_source": "https://www.melon.com/album/detail.htm?albumId=2194266"
+        },
+        {
+          "title": "Airplane",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 8,
+          "provider_id": "905856951",
+          "url": "https://music.apple.com/us/song/905856951"
+        },
+        {
+          "title": "Toy",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 9,
+          "provider_id": "905856952",
+          "url": "https://music.apple.com/us/song/905856952"
+        },
+        {
+          "title": "No More",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 10,
+          "provider_id": "905856953",
+          "url": "https://music.apple.com/us/song/905856953"
+        },
+        {
+          "title": "Snapshot",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 11,
+          "provider_id": "905856955",
+          "url": "https://music.apple.com/us/song/905856955"
+        },
+        {
+          "title": "Ending Page",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 12,
+          "provider_id": "905856956",
+          "url": "https://music.apple.com/us/song/905856956"
         }
       ]
     }
