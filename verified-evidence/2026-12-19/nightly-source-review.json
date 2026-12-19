@@ -1,0 +1,121 @@
+{
+  "schema": "kpulse-nightly-source-audit.v1",
+  "report_date": "2026-12-19",
+  "timezone": "Asia/Seoul",
+  "scheduled_at_kst": "2026-12-20T00:30:00+09:00",
+  "verified_at_kst": "2026-12-20T00:33:29+09:00",
+  "formal_release": false,
+  "public_formal_report_date": "2026-12-18",
+  "separate_observation_only": true,
+  "previously_published_in_progress": {
+    "source": "https://zzl120111.github.io/kpop-daily-board/daily/2026-12-19.html",
+    "melOn": {
+      "status": "intraday_not_final",
+      "as_of_kst": "2026-12-19T23:00:00+09:00",
+      "rank_count": 10
+    },
+    "news_source_index": [
+      {
+        "id": "rescene",
+        "source": "https://www.xportsnews.com/article/2230385",
+        "corroborates": "https://www.news1.kr/entertain/music/6392393"
+      },
+      {
+        "id": "ive",
+        "source": "https://sports.khan.co.kr/article/202612191138003",
+        "corroborates": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02069686645680160"
+      },
+      {
+        "id": "eclipse",
+        "source": "https://m.ticket.yes24.com/Notice/18757",
+        "corroborates": null
+      },
+      {
+        "id": "andteam",
+        "source": "https://www.hybejapan-concert.com/statics/andteam_mark_on_you",
+        "corroborates": null
+      },
+      {
+        "id": "fifty",
+        "source": "https://weverse.io/fiftyfifty/notice/41572",
+        "corroborates": "https://weverse.io/fiftyfifty/notice/41673"
+      }
+    ]
+  },
+  "collection_results": [
+    {
+      "platform": "Melon",
+      "source": "https://www.melon.com/chart/day/index.htm",
+      "status": "different_date",
+      "visible_chart_date": "2026-12-18",
+      "response_sha256": "862fe19548a009f010367ff1cdc4dde3f6c10f75055934decf53ff769ceab917"
+    },
+    {
+      "platform": "Genie",
+      "source": "https://www.genie.co.kr/chart/top200?ditc=D&ymd=20261219&hh=00&rtm=N&pg=1",
+      "status": "visible_date_disagrees_with_request",
+      "requested_chart_date": "2026-12-19",
+      "visible_page_date": "2026-12-20",
+      "response_sha256": "730144959ba6ce1ead6aaf53d2dc25c94660ae048ab6c97d79f839d19bf24ec2"
+    },
+    {
+      "platform": "Bugs",
+      "source": "https://music.bugs.co.kr/chart/track/day/total?chartdate=20261219",
+      "status": "not_verified",
+      "http_status": 503
+    },
+    {
+      "platform": "Circle Retail",
+      "source": "https://circlechart.kr/page_chart/retail.circle",
+      "status": "requested_date_in_shell_only_no_verifiable_rows"
+    },
+    {
+      "platform": "Hanteo",
+      "source": "https://www.hanteochart.com/en/charts/album/daily/2026-12-19",
+      "status": "not_verified",
+      "http_status": 404
+    },
+    {
+      "platform": "Spotify Korea",
+      "source": "https://charts.spotify.com/charts/view/regional-kr-daily/2026-12-19",
+      "status": "utc_chart_day_still_open_at_run_time",
+      "comparison_only_source": "https://kworb.net/spotify/country/kr_daily.html",
+      "cached_comparison_date": "2026-12-17",
+      "comparison_response_sha256": "f6f4e73c3f4d02a42a156b295692b8106f96e854a765a795cac6453c4a8ba937"
+    },
+    {
+      "platform": "TME Global-K",
+      "source": "https://www.sina.cn/media/2169129705",
+      "status": "no_exact_date_chart_verified"
+    }
+  ],
+  "mv_media_observation": {
+    "publisher": "KPOP MAGAZINE",
+    "source": "https://thekpopmagazine.com/charts/daily/?date=2026-12-19",
+    "publisher_edition_date": "2026-12-19",
+    "metric": "video_view_increase_observed_by_publisher",
+    "window_start_kst": "2026-12-18T06:00:00+09:00",
+    "window_end_kst": "2026-12-19T06:00:00+09:00",
+    "published_source_table_size": 50,
+    "entries_stored": 1,
+    "official_youtube_chart": false,
+    "kst_calendar_day_total": false,
+    "response_sha256": "95f13ea94cbacec998f14e403049f2acceb6584a31ecc7e06a81c3f4b81958bc",
+    "leader": {
+      "rank": 1,
+      "track": "Irreplaceable",
+      "artist": "Stray Kids",
+      "observed_increase": 7541787,
+      "official_video": "https://www.youtube.com/watch?v=yiCVIT5q3Uw",
+      "release_confirmation": "https://straykids.jype.com/discography/yndzzves"
+    }
+  },
+  "release_gate": {
+    "decision": "retain_last_formal_report",
+    "blockers": [
+      "No matching post-cutoff finalized coverage from the checked primary chart sources",
+      "19 Dec recorded Melon TOP 10 is an intraday snapshot; all independent MV observations stay outside formal audio chart counts"
+    ],
+    "revisit": "Verify exact publisher chart dates again; preserve the independently published 06:00 observation separately."
+  }
+}
