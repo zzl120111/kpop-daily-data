@@ -1,9 +1,9 @@
 {
   "schema": "kpulse-sourced-discography.v1",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 250,
-  "track_count": 629,
+  "release_count": 251,
+  "track_count": 640,
   "records": [
     {
       "artist_id": "youra",
@@ -9011,6 +9011,114 @@
           "number": 12,
           "provider_id": "905856956",
           "url": "https://music.apple.com/us/song/905856956"
+        }
+      ]
+    },
+    {
+      "artist_id": "f(x)",
+      "artist_credit": "f(x)",
+      "credit_scope": "lead",
+      "album_title": "The 3rd Album ‘Red Light’",
+      "release_date": "2014-07-07",
+      "release_date_scope": "apple_us_and_melon_korea_digital_album_date_not_physical_or_other_storefront_dates",
+      "provider": "apple_music",
+      "provider_release_id": "896036646",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/896036646",
+      "rights_credit": "℗ 2014 SM Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://www.melon.com/album/detail.htm?albumId=2264531",
+        "https://en.smtownandstore.com/product/fx-the-3rd-album-red-light/2554/"
+      ],
+      "tracks": [
+        {
+          "title": "Red Light",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "896036652",
+          "url": "https://music.apple.com/us/song/896036652"
+        },
+        {
+          "title": "Milk",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "896036653",
+          "url": "https://music.apple.com/us/song/896036653"
+        },
+        {
+          "title": "Butterfly",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "896036654",
+          "url": "https://music.apple.com/us/song/896036654"
+        },
+        {
+          "title": "Rainbow",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "896036655",
+          "url": "https://music.apple.com/us/song/896036655"
+        },
+        {
+          "title": "All Night",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "896036656",
+          "url": "https://music.apple.com/us/song/896036656"
+        },
+        {
+          "title": "Vacance",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "896036657",
+          "url": "https://music.apple.com/us/song/896036657"
+        },
+        {
+          "title": "Spit It Out",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "896036658",
+          "url": "https://music.apple.com/us/song/896036658"
+        },
+        {
+          "title": "Boom Bang Boom",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 8,
+          "provider_id": "896036659",
+          "url": "https://music.apple.com/us/song/896036659"
+        },
+        {
+          "title": "Dracula",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 9,
+          "provider_id": "896036660",
+          "url": "https://music.apple.com/us/song/896036660"
+        },
+        {
+          "title": "Summer Lover",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 10,
+          "provider_id": "896036661",
+          "url": "https://music.apple.com/us/song/896036661"
+        },
+        {
+          "title": "Paper Heart",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 11,
+          "provider_id": "896036663",
+          "url": "https://music.apple.com/us/song/896036663"
         }
       ]
     }
