@@ -66,7 +66,7 @@
     },
     {
       "platform": "Circle Retail",
-      "source": "https://circlechart.kr/page_chart/retail.circle",
+      "source": "https://circlechart.kr/page_chart/retail.circle?termGbn=day&yyyymmdd=20261219",
       "status": "requested_date_in_shell_only_no_verifiable_rows"
     },
     {
@@ -87,6 +87,22 @@
       "platform": "TME Global-K",
       "source": "https://www.sina.cn/media/2169129705",
       "status": "no_exact_date_chart_verified"
+    },
+    {
+      "platform": "Circle Retail (23:00 KST)",
+      "source": "https://circlechart.kr/page_chart/retail.circle?termGbn=hour&yyyymmdd=20261219&thishour=23",
+      "status": "verified_official_hourly_snapshot",
+      "as_of_kst": "2026-12-19T23:00:00+09:00",
+      "metric": "retail_album_copies_as_displayed",
+      "daily_final": false,
+      "recording_audio_chart": false,
+      "leader": {
+        "rank": 1,
+        "title": "CONTINUE (Nemo)",
+        "artist": "규현 (KYUHYUN)",
+        "retail_copies": 941
+      },
+      "copy_scope": "Leader only; no bulk reproduction."
     }
   ],
   "mv_media_observation": {
