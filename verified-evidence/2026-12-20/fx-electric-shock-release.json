@@ -1,0 +1,49 @@
+{
+  "schema": "kpulse-release-tracklist-evidence.v1",
+  "checked_at": "2026-12-20T03:00:00+08:00",
+  "artist": "f(x)",
+  "release_title": "Electric Shock - The 2nd Mini Album",
+  "digital_release_date": "2012-06-10",
+  "label": "SM Entertainment",
+  "sources": [
+    {
+      "url": "https://www.qobuz.com/ca-en/album/electric-shock-the-2nd-mini-album-fx/ca4h0ti7kolya",
+      "scope": "public album track order, displayed credits and release date (indexed page; live browser returned a service error)"
+    },
+    {
+      "url": "https://music.amazon.com/tracks/B096YJ6V4V",
+      "scope": "public album tracklist and label metadata"
+    },
+    {
+      "url": "https://music.apple.com/us/album/electric-shock-ep/854917461",
+      "scope": "Apple US release date and six-track count, not a source of complete Apple track identifiers"
+    }
+  ],
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Electric Shock"
+    },
+    {
+      "number": 2,
+      "title": "제트별 Jet"
+    },
+    {
+      "number": 3,
+      "title": "지그재그 Zig Zag"
+    },
+    {
+      "number": 4,
+      "title": "Beautiful Stranger f(AMBER, LUNA & KRYSTAL )"
+    },
+    {
+      "number": 5,
+      "title": "Love Hate"
+    },
+    {
+      "number": 6,
+      "title": "훌쩍 Let's Try"
+    }
+  ],
+  "status": "verified_tracklist_pending_provider_track_ids"
+}
