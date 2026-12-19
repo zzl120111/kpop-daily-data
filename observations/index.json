@@ -1,7 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-18T19:26:46.049336+00:00",
+  "updated_at": "2026-12-19T08:03:29.649018+00:00",
   "files": [
+    {
+      "path": "2026/12/apple_music_kr.jsonl",
+      "platform_id": "apple_music_kr",
+      "records": 725,
+      "min_date": "2026-12-14",
+      "max_date": "2026-12-19",
+      "metrics": [
+        "rank"
+      ],
+      "entity_count": 208
+    },
     {
       "path": "archive/2026-12-18.jsonl",
       "platform_id": "archive_snapshot",
@@ -15,17 +26,6 @@
         "views"
       ],
       "entity_count": 951
-    },
-    {
-      "path": "2026/12/apple_music_kr.jsonl",
-      "platform_id": "apple_music_kr",
-      "records": 626,
-      "min_date": "2026-12-14",
-      "max_date": "2026-12-18",
-      "metrics": [
-        "rank"
-      ],
-      "entity_count": 208
     },
     {
       "path": "2026/12/apple_music.jsonl",
