@@ -1,0 +1,125 @@
+{
+  "schema": "kpulse-catalog-evidence.v1",
+  "reviewed_on": "2026-12-19",
+  "artist_id": "nmixx",
+  "scope": "16 separately enumerated Apple Music US/JP releases; not the artist's complete catalog; track counts are release-track entries, not unique songs",
+  "index_sources": [
+    "https://music.apple.com/us/artist/nmixx/1600411676",
+    "https://nmixx.jype.com/discography",
+    "https://nmixxjapan.com/s/222o/artist/nmixx/discography"
+  ],
+  "lookups": {
+    "artist_id": "1600411676",
+    "storefronts": [
+      "US",
+      "JP"
+    ],
+    "strict_provider_track_count": true
+  },
+  "verified_release_count": 16,
+  "track_entries": 33,
+  "distinct_provider_track_ids_this_batch": 33,
+  "known_remaining": [
+    "Japanese physical best-album editions",
+    "side-project and solo credits",
+    "territory-specific catalog editions not matched across providers"
+  ],
+  "releases": [
+    {
+      "id": "1621263895",
+      "source": "https://music.apple.com/us/album/1621263895",
+      "track_entries": 4,
+      "share": "lead"
+    },
+    {
+      "id": "1636458187",
+      "source": "https://music.apple.com/us/album/1636458187",
+      "track_entries": 2,
+      "share": "lead"
+    },
+    {
+      "id": "1689502306",
+      "source": "https://music.apple.com/us/album/1689502306",
+      "track_entries": 1,
+      "share": "lead"
+    },
+    {
+      "id": "1693911798",
+      "source": "https://music.apple.com/us/album/1693911798",
+      "track_entries": 1,
+      "share": "lead"
+    },
+    {
+      "id": "1695500827",
+      "source": "https://music.apple.com/us/album/1695500827",
+      "track_entries": 1,
+      "share": "lead"
+    },
+    {
+      "id": "1716864799",
+      "source": "https://music.apple.com/us/album/1716864799",
+      "track_entries": 1,
+      "share": "lead"
+    },
+    {
+      "id": "1729231103",
+      "source": "https://music.apple.com/us/album/1729231103",
+      "track_entries": 2,
+      "share": "joint_release"
+    },
+    {
+      "id": "1759518019",
+      "source": "https://music.apple.com/us/album/1759518019",
+      "track_entries": 2,
+      "share": "lead"
+    },
+    {
+      "id": "1767617666",
+      "source": "https://music.apple.com/us/album/1767617666",
+      "track_entries": 1,
+      "share": "joint_release"
+    },
+    {
+      "id": "1772771756",
+      "source": "https://music.apple.com/us/album/1772771756",
+      "track_entries": 1,
+      "share": "lead"
+    },
+    {
+      "id": "1797408188",
+      "source": "https://music.apple.com/us/album/1797408188",
+      "track_entries": 1,
+      "share": "lead"
+    },
+    {
+      "id": "1829473388",
+      "source": "https://music.apple.com/us/album/1829473388",
+      "track_entries": 1,
+      "share": "joint_release"
+    },
+    {
+      "id": "1843285591",
+      "source": "https://music.apple.com/us/album/1843285591",
+      "track_entries": 5,
+      "share": "lead"
+    },
+    {
+      "id": "1846647785",
+      "source": "https://music.apple.com/us/album/1846647785",
+      "track_entries": 3,
+      "share": "joint_release"
+    },
+    {
+      "id": "1876018126",
+      "source": "https://music.apple.com/us/album/1876018126",
+      "track_entries": 1,
+      "share": "joint_release"
+    },
+    {
+      "id": "6825716862",
+      "source": "https://music.apple.com/jp/album/6825716862",
+      "track_entries": 6,
+      "share": "lead"
+    }
+  ]
+}

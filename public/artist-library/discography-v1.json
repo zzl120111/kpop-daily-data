@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-19",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 30,
-  "track_count": 116,
+  "release_count": 46,
+  "track_count": 149,
   "records": [
     {
       "artist_id": "youra",
@@ -1279,6 +1279,556 @@
           "recording_variant": "band"
         }
       ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "credit_scope": "lead",
+      "album_title": "GABBY'S DOLLHOUSE X NMIXX (Original Soundtrack) - EP",
+      "release_date": "2022-05-02",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1621263895",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1621263895",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Hey Gabby!",
+          "credit": "NMIXX",
+          "provider_id": "1621263901",
+          "url": "https://music.apple.com/us/song/1621263901"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "Sprinkle Party",
+          "credit": "NMIXX",
+          "provider_id": "1621263904",
+          "url": "https://music.apple.com/us/song/1621263904"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "Hey Gabby! (Instrumental)",
+          "credit": "NMIXX",
+          "provider_id": "1621264058",
+          "url": "https://music.apple.com/us/song/1621264058",
+          "recording_variant": "instrumental"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "Sprinkle Party (Instrumental)",
+          "credit": "NMIXX",
+          "provider_id": "1621264061",
+          "url": "https://music.apple.com/us/song/1621264061",
+          "recording_variant": "instrumental"
+        }
+      ],
+      "release_role": "soundtrack"
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "credit_scope": "lead",
+      "album_title": "Kiss - Single",
+      "release_date": "2022-07-31",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1636458187",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1636458187",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Kiss",
+          "credit": "NMIXX",
+          "provider_id": "1636458188",
+          "url": "https://music.apple.com/us/song/1636458188"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "Kiss (Instrumental)",
+          "credit": "NMIXX",
+          "provider_id": "1636458190",
+          "url": "https://music.apple.com/us/song/1636458190",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "credit_scope": "lead",
+      "album_title": "1st Intermixxion Single <Funky Glitter Christmas> - Single",
+      "release_date": "2022-11-23",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1689502306",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1689502306",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Funky Glitter Christmas",
+          "credit": "NMIXX",
+          "provider_id": "1689502311",
+          "url": "https://music.apple.com/us/song/1689502311"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "credit_scope": "lead",
+      "album_title": "Roller Coaster - Single",
+      "release_date": "2023-07-03",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1693911798",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1693911798",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Roller Coaster",
+          "credit": "NMIXX",
+          "provider_id": "1693911799",
+          "url": "https://music.apple.com/us/song/1693911799"
+        }
+      ],
+      "release_role": "pre_release_single",
+      "related_release": {
+        "provider": "melon",
+        "provider_release_id": "11277698",
+        "relation": "song_also_listed_on_album_not_verified_same_recording"
+      }
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "credit_scope": "lead",
+      "album_title": "Young, Dumb, Stupid - Single",
+      "release_date": "2023-03-12",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1695500827",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1695500827",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Young, Dumb, Stupid",
+          "credit": "NMIXX",
+          "provider_id": "1695500828",
+          "url": "https://music.apple.com/us/song/1695500828"
+        }
+      ],
+      "release_role": "pre_release_single",
+      "related_release": {
+        "provider": "melon",
+        "provider_release_id": "11201031",
+        "relation": "song_also_listed_on_album_not_verified_same_recording"
+      }
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "credit_scope": "lead",
+      "album_title": "Soñar (Breaker) - Single",
+      "release_date": "2023-12-04",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1716864799",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1716864799",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Soñar (Breaker)",
+          "credit": "NMIXX",
+          "provider_id": "1716864806",
+          "url": "https://music.apple.com/us/song/1716864806"
+        }
+      ],
+      "release_role": "pre_release_single",
+      "related_release": {
+        "provider": "melon",
+        "provider_release_id": "11377680",
+        "relation": "song_also_listed_on_album_not_verified_same_recording"
+      }
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "J.Y. Park, Stray Kids, ITZY & NMIXX",
+      "credit_scope": "joint_release",
+      "album_title": "Like Magic - Single",
+      "release_date": "2024-02-20",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1729231103",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1729231103",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Like Magic",
+          "credit": "J.Y. Park, Stray Kids, ITZY & NMIXX",
+          "provider_id": "1729231119",
+          "url": "https://music.apple.com/us/song/1729231119"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "Like Magic (Instrumental)",
+          "credit": "J.Y. Park, Stray Kids, ITZY & NMIXX",
+          "provider_id": "1729231220",
+          "url": "https://music.apple.com/us/song/1729231220",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "credit_scope": "lead",
+      "album_title": "FEIFEI - Single",
+      "release_date": "2024-07-31",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1759518019",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1759518019",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "FEIFEI",
+          "credit": "NMIXX",
+          "provider_id": "1759518023",
+          "url": "https://music.apple.com/us/song/1759518023"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "FEIFEI (Instrumental)",
+          "credit": "NMIXX",
+          "provider_id": "1759518029",
+          "url": "https://music.apple.com/us/song/1759518029",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "Dimitri Vegas & Like Mike & NMIXX",
+      "credit_scope": "joint_release",
+      "album_title": "Come On - Single",
+      "release_date": "2024-09-27",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1767617666",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1767617666",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Come On",
+          "credit": "Dimitri Vegas & Like Mike & NMIXX",
+          "provider_id": "1767617677",
+          "url": "https://music.apple.com/us/song/1767617677"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "credit_scope": "lead",
+      "album_title": "Soñar (Spanish Ver.) - Single",
+      "release_date": "2024-10-11",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1772771756",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1772771756",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Soñar (Spanish Ver.)",
+          "credit": "NMIXX",
+          "provider_id": "1772771759",
+          "url": "https://music.apple.com/us/song/1772771759"
+        }
+      ],
+      "edition_family": "spanish"
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "credit_scope": "lead",
+      "album_title": "High Horse - Single",
+      "release_date": "2025-03-04",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1797408188",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1797408188",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "High Horse",
+          "credit": "NMIXX",
+          "provider_id": "1797408194",
+          "url": "https://music.apple.com/us/song/1797408194"
+        }
+      ],
+      "release_role": "pre_release_single",
+      "related_release": {
+        "provider": "melon",
+        "provider_release_id": "11726557",
+        "relation": "song_also_listed_on_album_not_verified_same_recording"
+      }
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "Pabllo Vittar & NMIXX",
+      "credit_scope": "joint_release",
+      "album_title": "MEXE - Single",
+      "release_date": "2025-08-21",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1829473388",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1829473388",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "MEXE",
+          "credit": "Pabllo Vittar & NMIXX",
+          "provider_id": "1829473390",
+          "url": "https://music.apple.com/us/song/1829473390"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "credit_scope": "lead",
+      "album_title": "Blue Valentine (MIXX Ver.) - Single",
+      "release_date": "2025-10-17",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1843285591",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1843285591",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Blue Valentine",
+          "credit": "NMIXX",
+          "provider_id": "1843285595",
+          "url": "https://music.apple.com/us/song/1843285595"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "Blue Valentine (English Ver.)",
+          "credit": "NMIXX",
+          "provider_id": "1843285607",
+          "url": "https://music.apple.com/us/song/1843285607"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "Blue Valentine (A Cappella Ver.)",
+          "credit": "NMIXX",
+          "provider_id": "1843285693",
+          "url": "https://music.apple.com/us/song/1843285693"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "Blue Valentine (Sped Up Ver.)",
+          "credit": "NMIXX",
+          "provider_id": "1843285696",
+          "url": "https://music.apple.com/us/song/1843285696"
+        },
+        {
+          "number": 5,
+          "disc": 1,
+          "title": "Blue Valentine (Inst.)",
+          "credit": "NMIXX",
+          "provider_id": "1843285834",
+          "url": "https://music.apple.com/us/song/1843285834",
+          "recording_variant": "instrumental"
+        }
+      ],
+      "edition_family": "mixx"
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "Pabllo Vittar & NMIXX",
+      "credit_scope": "joint_release",
+      "album_title": "MEXE (Remix) - Single",
+      "release_date": "2025-10-21",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1846647785",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1846647785",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "MEXE (Cobrah Remix)",
+          "credit": "Pabllo Vittar & NMIXX",
+          "provider_id": "1846648127",
+          "url": "https://music.apple.com/us/song/1846648127"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "MEXE (Miss Tacacá & LOFIHOUSEBOY Remix)",
+          "credit": "Pabllo Vittar & NMIXX",
+          "provider_id": "1846648129",
+          "url": "https://music.apple.com/us/song/1846648129"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "MEXE",
+          "credit": "Pabllo Vittar & NMIXX",
+          "provider_id": "1846648131",
+          "url": "https://music.apple.com/us/song/1846648131"
+        }
+      ],
+      "edition_family": "remix"
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX & Pabllo Vittar",
+      "credit_scope": "joint_release",
+      "album_title": "TIC TIC - Single",
+      "release_date": "2026-02-26",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1876018126",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1876018126",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "TIC TIC",
+          "credit": "NMIXX & Pabllo Vittar",
+          "provider_id": "1876018487",
+          "url": "https://music.apple.com/us/song/1876018487"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "credit_scope": "lead",
+      "album_title": "N=MIXX -Japanese ver.- - EP",
+      "release_date": "2026-12-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6825716862",
+      "storefront": "JP",
+      "source": "https://music.apple.com/jp/album/6825716862",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "O.O -Japanese ver.-",
+          "credit": "NMIXX",
+          "provider_id": "6825717135",
+          "url": "https://music.apple.com/jp/song/6825717135",
+          "recording_variant": "japanese"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "Love Me Like This -Japanese ver.-",
+          "credit": "NMIXX",
+          "provider_id": "6825717136",
+          "url": "https://music.apple.com/jp/song/6825717136",
+          "recording_variant": "japanese"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "DASH -Japanese ver.-",
+          "credit": "NMIXX",
+          "provider_id": "6825717137",
+          "url": "https://music.apple.com/jp/song/6825717137",
+          "recording_variant": "japanese"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "KNOW ABOUT ME -Japanese ver.-",
+          "credit": "NMIXX",
+          "provider_id": "6825717138",
+          "url": "https://music.apple.com/jp/song/6825717138",
+          "recording_variant": "japanese"
+        },
+        {
+          "number": 5,
+          "disc": 1,
+          "title": "Blue Valentine -Japanese ver.-",
+          "credit": "NMIXX",
+          "provider_id": "6825717142",
+          "url": "https://music.apple.com/jp/song/6825717142",
+          "recording_variant": "japanese"
+        },
+        {
+          "number": 6,
+          "disc": 1,
+          "title": "Birthday Wish -Japanese ver.-",
+          "credit": "NMIXX",
+          "provider_id": "6825717144",
+          "url": "https://music.apple.com/jp/song/6825717144",
+          "recording_variant": "japanese"
+        }
+      ],
+      "edition_family": "japanese",
+      "retail_reference": {
+        "source": "https://nmixxjapan.com/s/222o/discography/WPCL-13830",
+        "date": "2026-12-09",
+        "scope": "separately_listed_japan_best_album_physical_not_this_streaming_edition"
+      }
     }
   ],
   "artist_catalog_checks": [
