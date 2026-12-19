@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 253,
-  "track_count": 656,
+  "release_count": 254,
+  "track_count": 662,
   "records": [
     {
       "artist_id": "youra",
@@ -9286,6 +9286,74 @@
           "number": 6,
           "provider_id": "854917533",
           "url": "https://music.apple.com/us/song/854917533"
+        }
+      ]
+    },
+    {
+      "artist_id": "f(x)",
+      "artist_credit": "f(x)",
+      "credit_scope": "lead",
+      "album_title": "NU ABO - EP",
+      "release_date": "2010-05-04",
+      "release_date_scope": "apple_us_digital_album_date",
+      "provider": "apple_music",
+      "provider_release_id": "854928718",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/nu-abo-ep/854928718",
+      "rights_credit": "℗ 2010 SM Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://www.melon.com/album/detail.htm?albumId=876652",
+        "https://www.youtube.com/watch?v=E8ZrPFMr_nY"
+      ],
+      "tracks": [
+        {
+          "title": "NU ABO",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "854928840",
+          "url": "https://music.apple.com/us/song/854928840"
+        },
+        {
+          "title": "Mr. Boogie",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "854928841",
+          "url": "https://music.apple.com/us/song/854928841"
+        },
+        {
+          "title": "Ice Cream",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "854928842",
+          "url": "https://music.apple.com/us/song/854928842"
+        },
+        {
+          "title": "Me+U",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "854928843",
+          "url": "https://music.apple.com/us/song/854928843"
+        },
+        {
+          "title": "Surprise Party",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "854928844",
+          "url": "https://music.apple.com/us/song/854928844"
+        },
+        {
+          "title": "Sorry (Dear. Daddy)",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "854928845",
+          "url": "https://music.apple.com/us/song/854928845"
         }
       ]
     }
