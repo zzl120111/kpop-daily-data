@@ -7,7 +7,7 @@
   "members": {
     "path": "public/artist-library/member-profiles.json",
     "count": 95,
-    "groups": 48,
+    "groups": 15,
     "sha256": "e476db6d7ddf95b1b362bd3f1e70e9161515852355f71ac7bb3ea86647504d08"
   },
   "tracks": 843,
