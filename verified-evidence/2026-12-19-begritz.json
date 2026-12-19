@@ -1,0 +1,113 @@
+{
+  "schema": "kpulse-artist-addition-evidence.v1",
+  "group": {
+    "id": "begritz",
+    "display_name": "BEGRITZ",
+    "aliases": [
+      "비그릿츠"
+    ],
+    "type": "男团",
+    "company_credit": "DNABLE（发行版权署名）",
+    "date": "2026-11-27",
+    "date_precision": "day",
+    "verified_work": "X도 (Back Do)",
+    "gen_scope": "kpop_group",
+    "generation": 5,
+    "sources": [
+      "https://www.melon.com/artist/detail.htm?artistId=5333413",
+      "https://music.apple.com/us/album/back-do-single/6839000128",
+      "https://music.apple.com/us/album/snow-in-summer-single/6848002950"
+    ],
+    "note": "Melon 的出道日和首支单曲发行一致。版权署名不等同于已核实的经纪约；成员使用来源列出的韩文艺名。",
+    "profile_key": "begritz",
+    "bk_key": "BEGRITZ",
+    "existing": {
+      "bk": [],
+      "prof": []
+    },
+    "official_roster": [
+      "이루빈",
+      "문찬",
+      "백도하",
+      "윤태범",
+      "유신의"
+    ],
+    "roster_source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
+    "roster_label": "Melon 艺人页阵容",
+    "verified_works": [
+      {
+        "date": "2026-11-27",
+        "title": "X도 (Back Do)",
+        "source": "https://music.apple.com/us/album/back-do-single/6839000128"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Snow in Summer",
+        "source": "https://music.apple.com/us/album/snow-in-summer-single/6848002950"
+      }
+    ]
+  },
+  "members": [
+    {
+      "id": "begritz-lee-rubin",
+      "group_id": "begritz",
+      "group": "BEGRITZ",
+      "stage": "이루빈",
+      "native": "이루빈",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
+      "aliases": []
+    },
+    {
+      "id": "begritz-moon-chan",
+      "group_id": "begritz",
+      "group": "BEGRITZ",
+      "stage": "문찬",
+      "native": "문찬",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
+      "aliases": []
+    },
+    {
+      "id": "begritz-baek-doha",
+      "group_id": "begritz",
+      "group": "BEGRITZ",
+      "stage": "백도하",
+      "native": "백도하",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
+      "aliases": []
+    },
+    {
+      "id": "begritz-yoon-taebeom",
+      "group_id": "begritz",
+      "group": "BEGRITZ",
+      "stage": "윤태범",
+      "native": "윤태범",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
+      "aliases": []
+    },
+    {
+      "id": "begritz-yu-sinui",
+      "group_id": "begritz",
+      "group": "BEGRITZ",
+      "stage": "유신의",
+      "native": "유신의",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
+      "aliases": []
+    }
+  ],
+  "note": "只收可核对的公开舞台身份；无证据的本名、生日、队内职务不填写。公告中的 12/19 表演不作为已发生履历。"
+}

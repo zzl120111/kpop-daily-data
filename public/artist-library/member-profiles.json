@@ -1070,6 +1070,66 @@
       "aliases": [
         "スジン"
       ]
+    },
+    {
+      "id": "begritz-lee-rubin",
+      "group_id": "begritz",
+      "group": "BEGRITZ",
+      "stage": "이루빈",
+      "native": "이루빈",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
+      "aliases": []
+    },
+    {
+      "id": "begritz-moon-chan",
+      "group_id": "begritz",
+      "group": "BEGRITZ",
+      "stage": "문찬",
+      "native": "문찬",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
+      "aliases": []
+    },
+    {
+      "id": "begritz-baek-doha",
+      "group_id": "begritz",
+      "group": "BEGRITZ",
+      "stage": "백도하",
+      "native": "백도하",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
+      "aliases": []
+    },
+    {
+      "id": "begritz-yoon-taebeom",
+      "group_id": "begritz",
+      "group": "BEGRITZ",
+      "stage": "윤태범",
+      "native": "윤태범",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
+      "aliases": []
+    },
+    {
+      "id": "begritz-yu-sinui",
+      "group_id": "begritz",
+      "group": "BEGRITZ",
+      "stage": "유신의",
+      "native": "유신의",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
+      "aliases": []
     }
   ],
   "groups": {
@@ -2190,6 +2250,32 @@
           "date": "2026-12-18",
           "title": "ARCH//PE 365 (Selected Edition)",
           "source": "https://music.apple.com/us/album/arch-pe-365-selected-edition-ep/6846971651"
+        }
+      ]
+    },
+    "begritz": {
+      "group_id": "begritz",
+      "name": "BEGRITZ",
+      "aliases": [
+        "비그릿츠"
+      ],
+      "anchor": "artist-begritz",
+      "date": "2026-11-27",
+      "date_precision": "day",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
+      "publisher": "Melon",
+      "roster_source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
+      "roster_label": "Melon 艺人页阵容",
+      "works": [
+        {
+          "date": "2026-11-27",
+          "title": "X도 (Back Do)",
+          "source": "https://music.apple.com/us/album/back-do-single/6839000128"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "Snow in Summer",
+          "source": "https://music.apple.com/us/album/snow-in-summer-single/6848002950"
         }
       ]
     }
