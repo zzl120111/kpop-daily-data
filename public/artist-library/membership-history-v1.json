@@ -1,0 +1,295 @@
+{
+  "schema": "kpulse-sourced-former-memberships.v1",
+  "checked_on": "2026-12-19",
+  "scope": "Group-scoped sourced former memberships, not a complete member or withdrawal registry. confirmed means the state was confirmed by that date, not necessarily the effective departure date.",
+  "label_locales": {
+    "zh-CN": [
+      "曾为成员",
+      "生效日期",
+      "公告日期",
+      "确认日期"
+    ],
+    "zh-TW": [
+      "曾任成員",
+      "生效日期",
+      "公告日期",
+      "確認日期"
+    ],
+    "zh-HK": [
+      "曾為成員",
+      "生效日期",
+      "公布日期",
+      "確認日期"
+    ],
+    "zh-MO": [
+      "曾為成員",
+      "生效日期",
+      "公佈日期",
+      "確認日期"
+    ],
+    "en": [
+      "Former member",
+      "Effective date",
+      "Announcement date",
+      "Confirmation date"
+    ],
+    "ko": [
+      "이전 멤버",
+      "효력 발생일",
+      "발표일",
+      "확인일"
+    ]
+  },
+  "records": [
+    {
+      "id": "day6-jae",
+      "stage": "eaJ",
+      "native": "제이",
+      "aliases": [
+        "Jae",
+        "Jae Park",
+        "朴再兴",
+        "朴再興",
+        "박제형"
+      ],
+      "group": "DAY6",
+      "groupAliases": [
+        "데이식스"
+      ],
+      "from": "2015",
+      "to": "2021-12-31",
+      "basis": "effective",
+      "publisher": "JYP Entertainment · MBC",
+      "source": "https://enews.imbc.com/Tpl/View/334663?progcode=0",
+      "state": "former",
+      "exclude_from_active_roster": true
+    },
+    {
+      "id": "day6-junhyeok",
+      "stage": "JUNHYEOK",
+      "native": "준혁",
+      "aliases": [
+        "Junhyeok",
+        "Lim Jun Hyeok",
+        "任晙赫",
+        "임준혁"
+      ],
+      "group": "DAY6",
+      "groupAliases": [
+        "데이식스"
+      ],
+      "from": "2015",
+      "to": "2016-02-27",
+      "basis": "announced",
+      "publisher": "JYP Entertainment · OSEN",
+      "source": "https://www.osen.co.kr/article/G1110362821",
+      "state": "former",
+      "exclude_from_active_roster": true
+    },
+    {
+      "id": "nmixx-jinni",
+      "stage": "JINI",
+      "native": "지니",
+      "aliases": [
+        "Jinni",
+        "진니",
+        "崔允眞",
+        "崔允真",
+        "최윤진"
+      ],
+      "group": "NMIXX",
+      "groupAliases": [
+        "엔믹스"
+      ],
+      "from": "2022",
+      "to": "2022-12-09",
+      "basis": "announced",
+      "publisher": "JYP Entertainment · Yonhap",
+      "source": "https://en.yna.co.kr/view/AEN20221209001800315",
+      "state": "former",
+      "exclude_from_active_roster": true
+    },
+    {
+      "id": "enhypen-heeseung",
+      "stage": "HEESEUNG",
+      "native": "희승",
+      "aliases": [
+        "Lee Heeseung",
+        "李羲承",
+        "李熙承",
+        "이희승"
+      ],
+      "group": "ENHYPEN",
+      "groupAliases": [
+        "엔하이픈"
+      ],
+      "from": "2020",
+      "to": "2026-03-10",
+      "basis": "announced",
+      "publisher": "BELIFT LAB · Weverse",
+      "source": "https://weverse.io/enhypen/notice/34159",
+      "state": "former",
+      "exclude_from_active_roster": true
+    },
+    {
+      "id": "idle-soojin",
+      "stage": "SOOJIN",
+      "native": "수진",
+      "aliases": [
+        "Seo Soojin",
+        "徐穗珍",
+        "서수진"
+      ],
+      "group": "i-dle",
+      "groupAliases": [
+        "(G)I-DLE",
+        "(여자)아이들",
+        "여자아이들",
+        "GIDLE",
+        "아이들"
+      ],
+      "from": "2018",
+      "to": "2021-08-14",
+      "basis": "effective",
+      "publisher": "Cube Entertainment · Yonhap",
+      "source": "https://en.yna.co.kr/view/AEN20210814002400315",
+      "state": "former",
+      "exclude_from_active_roster": true
+    },
+    {
+      "id": "bol4-woo-ji-yoon",
+      "stage": "WOO JI YOON",
+      "native": "우지윤",
+      "aliases": [
+        "Woo Jiyoon",
+        "禹智润",
+        "禹智潤",
+        "ODD CHILD",
+        "낯선아이"
+      ],
+      "group": "BOL4",
+      "groupAliases": [
+        "볼빨간사춘기",
+        "볼빨간 사춘기",
+        "Bolbbalgan4",
+        "Bolbbalgan Sachungi",
+        "脸红的思春期",
+        "臉紅的思春期"
+      ],
+      "from": "2016",
+      "to": "2020-04-02",
+      "basis": "announced",
+      "publisher": "Shofar Music · Asia Economy",
+      "source": "https://view.asiae.co.kr/en/article/2020040213361854613",
+      "state": "former",
+      "exclude_from_active_roster": true
+    },
+    {
+      "id": "bigbang-top",
+      "stage": "T.O.P",
+      "native": "탑",
+      "aliases": [
+        "TOP",
+        "CHOI SEUNG HYUN",
+        "Choi Seung-hyun",
+        "최승현",
+        "崔胜铉",
+        "崔勝鉉"
+      ],
+      "group": "BIGBANG",
+      "groupAliases": [
+        "빅뱅",
+        "BIG BANG"
+      ],
+      "from": "2006",
+      "to": "2023-05-31",
+      "basis": "confirmed",
+      "publisher": "Korea JoongAng Daily · artist statement",
+      "source": "https://www.koreajoongangdaily.com/entertainment/top-announces-departure-from-big-bang/11057084",
+      "state": "former",
+      "exclude_from_active_roster": true
+    },
+    {
+      "id": "bigbang-seungri",
+      "stage": "SEUNGRI",
+      "native": "승리",
+      "aliases": [
+        "Lee Seunghyun",
+        "이승현",
+        "李昇炫",
+        "胜利",
+        "勝利"
+      ],
+      "group": "BIGBANG",
+      "groupAliases": [
+        "빅뱅",
+        "BIG BANG"
+      ],
+      "from": "2006",
+      "to": "2019-03-13",
+      "basis": "confirmed",
+      "publisher": "YG Entertainment · SBS",
+      "source": "https://news.sbs.co.kr/news/endPage.do?news_id=N1005174712",
+      "state": "former",
+      "exclude_from_active_roster": true
+    },
+    {
+      "id": "jannabi-yoo-young-hyun",
+      "stage": "YOO YOUNG-HYUN",
+      "native": "유영현",
+      "aliases": [
+        "Yoo Younghyun"
+      ],
+      "group": "JANNABI",
+      "groupAliases": [
+        "잔나비"
+      ],
+      "from": "",
+      "to": "2019-05-24",
+      "basis": "announced",
+      "publisher": "Peponi Music · SBS",
+      "source": "https://news.sbs.co.kr/news/endPage.do?news_id=N1005281284",
+      "state": "former",
+      "exclude_from_active_roster": true
+    },
+    {
+      "id": "jannabi-yoon-kyeol",
+      "stage": "YOON KYEOL",
+      "native": "윤결",
+      "aliases": [
+        "Yoon Kyul"
+      ],
+      "group": "JANNABI",
+      "groupAliases": [
+        "잔나비"
+      ],
+      "from": "",
+      "to": "2021-11-24",
+      "basis": "confirmed",
+      "publisher": "Peponi Music · SBS",
+      "source": "https://ent.sbs.co.kr/news/article.do?article_id=E10010240598",
+      "state": "former",
+      "exclude_from_active_roster": true
+    },
+    {
+      "id": "10cm-yoon-cheol-jong",
+      "stage": "YOON CHEOL-JONG",
+      "native": "윤철종",
+      "aliases": [
+        "Yoon Cheol Jong"
+      ],
+      "group": "10CM",
+      "groupAliases": [
+        "십센치",
+        "십센티미터"
+      ],
+      "from": "2010",
+      "to": "2017-07-04",
+      "basis": "announced",
+      "publisher": "Magic Strawberry Sound · Soompi",
+      "source": "https://www.soompi.com/article/1006863wpp/10cm-announces-yoon-cheol-jong-leaving-band-due-to-health-issues",
+      "state": "former",
+      "exclude_from_active_roster": true
+    }
+  ]
+}
