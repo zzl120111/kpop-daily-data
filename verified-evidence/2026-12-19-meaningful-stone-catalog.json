@@ -1,0 +1,151 @@
+{
+  "schema": "kpulse-catalog-evidence.v1",
+  "reviewed_on": "2026-12-19",
+  "artist_id": "meaningful-stone",
+  "scope": "Apple Music US artist index returned 20 lead releases plus three featured credits; all returned tracks verified; not worldwide completeness or unique song count",
+  "artist_source": "https://music.apple.com/us/artist/meaningful-stone/1444716469",
+  "corroboration": [
+    "https://music.bugs.co.kr/album/20351548",
+    "https://music.bugs.co.kr/album/20772623"
+  ],
+  "releases": [
+    {
+      "source": "https://music.apple.com/us/album/1462387028",
+      "role": "lead",
+      "tracks": 1,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/1495277497",
+      "role": "lead",
+      "tracks": 1,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/1529575663",
+      "role": "featured",
+      "tracks": 1,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/1533397185",
+      "role": "lead",
+      "tracks": 11,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/1536114825",
+      "role": "featured",
+      "tracks": 1,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/1546840538",
+      "role": "lead",
+      "tracks": 1,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/1584785312",
+      "role": "lead",
+      "tracks": 5,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/1601143812",
+      "role": "lead",
+      "tracks": 2,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/1638010973",
+      "role": "lead",
+      "tracks": 1,
+      "edition_family": "meaningful-stone:dream-camera"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1651596892",
+      "role": "lead",
+      "tracks": 1,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/1651597383",
+      "role": "lead",
+      "tracks": 1,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/1651597808",
+      "role": "lead",
+      "tracks": 1,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/1680855686",
+      "role": "lead",
+      "tracks": 1,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/1729305594",
+      "role": "featured",
+      "tracks": 1,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/1759476710",
+      "role": "lead",
+      "tracks": 1,
+      "edition_family": "meaningful-stone:supernova"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1776968333",
+      "role": "lead",
+      "tracks": 1,
+      "edition_family": "meaningful-stone:mikael"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1780482403",
+      "role": "lead",
+      "tracks": 12,
+      "edition_family": "meaningful-stone:angel-interview"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1856247513",
+      "role": "lead",
+      "tracks": 12,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/6785915677",
+      "role": "lead",
+      "tracks": 1,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/6793992519",
+      "role": "lead",
+      "tracks": 5,
+      "edition_family": null
+    },
+    {
+      "source": "https://music.apple.com/us/album/6849095598",
+      "role": "lead",
+      "tracks": 1,
+      "edition_family": "meaningful-stone:mikael"
+    },
+    {
+      "source": "https://music.apple.com/us/album/6849095680",
+      "role": "lead",
+      "tracks": 1,
+      "edition_family": "meaningful-stone:supernova"
+    },
+    {
+      "source": "https://music.apple.com/us/album/6849096234",
+      "role": "lead",
+      "tracks": 12,
+      "edition_family": "meaningful-stone:angel-interview"
+    }
+  ]
+}

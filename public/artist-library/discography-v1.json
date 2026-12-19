@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-19",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 46,
-  "track_count": 149,
+  "release_count": 69,
+  "track_count": 224,
   "records": [
     {
       "artist_id": "youra",
@@ -1829,6 +1829,995 @@
         "date": "2026-12-09",
         "scope": "separately_listed_japan_best_album_physical_not_this_streaming_edition"
       }
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "Fade Away (feat. Samui) - Single",
+      "release_date": "2019-05-07",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1462387028",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1462387028",
+      "rights_credit": "℗ 2019 빌리빈 뮤직, under license to POCLANOS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Fade Away (feat. Samui)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1462387029",
+          "url": "https://music.apple.com/us/song/1462387029"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "If I Grow Up - Single",
+      "release_date": "2020-01-19",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1495277497",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1495277497",
+      "rights_credit": "℗ 2020 Billybean Music, under license to POCLANOS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "If I Grow Up",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1495277498",
+          "url": "https://music.apple.com/us/song/1495277498"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "YEH",
+      "credit_scope": "featured",
+      "album_title": "Flwrs (feat. 김뜻돌) - Single",
+      "release_date": "2020-08-25",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1529575663",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1529575663",
+      "rights_credit": "℗ 2020 Luminant Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Flwrs (feat. 김뜻돌)",
+          "credit": "YEH",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1529575664",
+          "url": "https://music.apple.com/us/song/1529575664"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "A Call from My Dream",
+      "release_date": "2020-09-27",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1533397185",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1533397185",
+      "rights_credit": "℗ 2020 Meaningful Stone, under license to POCLANOS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "A Call from My Dream",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1533397186",
+          "url": "https://music.apple.com/us/song/1533397186"
+        },
+        {
+          "title": "Nameless",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1533397187",
+          "url": "https://music.apple.com/us/song/1533397187"
+        },
+        {
+          "title": "Small death (feat. Jungwoo)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1533397188",
+          "url": "https://music.apple.com/us/song/1533397188"
+        },
+        {
+          "title": "Butterfly dust",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1533397189",
+          "url": "https://music.apple.com/us/song/1533397189"
+        },
+        {
+          "title": "Ah,",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1533397190",
+          "url": "https://music.apple.com/us/song/1533397190"
+        },
+        {
+          "title": "Treasure hunt",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1533397191",
+          "url": "https://music.apple.com/us/song/1533397191"
+        },
+        {
+          "title": "Footsteps",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "1533397192",
+          "url": "https://music.apple.com/us/song/1533397192"
+        },
+        {
+          "title": "Beep-Boop, Beep-Boop",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 8,
+          "provider_id": "1533397193",
+          "url": "https://music.apple.com/us/song/1533397193"
+        },
+        {
+          "title": "As if",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 9,
+          "provider_id": "1533397194",
+          "url": "https://music.apple.com/us/song/1533397194"
+        },
+        {
+          "title": "Shower duty",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 10,
+          "provider_id": "1533397195",
+          "url": "https://music.apple.com/us/song/1533397195"
+        },
+        {
+          "title": "Beep-Boop, Beep-Boop (2018)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 11,
+          "provider_id": "1533397196",
+          "url": "https://music.apple.com/us/song/1533397196"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "YEH",
+      "credit_scope": "featured",
+      "album_title": "참치캔 (feat. 김뜻돌) - Single",
+      "release_date": "2020-10-16",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1536114825",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1536114825",
+      "rights_credit": "℗ 2020 Luminant Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "참치캔 (feat. 김뜻돌)",
+          "credit": "YEH",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1536114827",
+          "url": "https://music.apple.com/us/song/1536114827"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "Rock Paper Scissors - Single",
+      "release_date": "2018-11-27",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1546840538",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1546840538",
+      "rights_credit": "℗ 2018 Meaningful Stone, under license to POCLANOS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Rock Paper Scissors",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1546840539",
+          "url": "https://music.apple.com/us/song/1546840539"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "COBALT - EP",
+      "release_date": "2021-09-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1584785312",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1584785312",
+      "rights_credit": "℗ 2021 Meaningful Stone, under license to POCLANOS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "COBALT",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1584785313",
+          "url": "https://music.apple.com/us/song/1584785313"
+        },
+        {
+          "title": "Most",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1584785314",
+          "url": "https://music.apple.com/us/song/1584785314"
+        },
+        {
+          "title": "Dancing in the rain",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1584785315",
+          "url": "https://music.apple.com/us/song/1584785315"
+        },
+        {
+          "title": "Mangwon street",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1584785736",
+          "url": "https://music.apple.com/us/song/1584785736"
+        },
+        {
+          "title": "Fly",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1584785737",
+          "url": "https://music.apple.com/us/song/1584785737"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "Shadow Beauty (Original Soundtrack) - Single",
+      "release_date": "2021-12-19",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1601143812",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1601143812",
+      "rights_credit": "℗ 2021 NGENE FILM,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "soundtrack",
+      "tracks": [
+        {
+          "title": "Shadow Beauty",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1601143813",
+          "url": "https://music.apple.com/us/song/1601143813"
+        },
+        {
+          "title": "Shadow Beauty (Acoustic Version)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1601143815",
+          "url": "https://music.apple.com/us/song/1601143815"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "꿈속의 카메라 - Single",
+      "release_date": "2017-07-21",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1638010973",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1638010973",
+      "rights_credit": "℗ 2017 미러볼 뮤직",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "version_family": "meaningful-stone:dream-camera",
+      "version_family_note": "title/date cross-reference; rights/master equivalence not assumed",
+      "related_release": {
+        "provider": "bugs",
+        "provider_release_id": "20109156",
+        "relation": "same_release_title_and_date_different_provider"
+      },
+      "tracks": [
+        {
+          "title": "꿈속의 카메라",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1638010978",
+          "url": "https://music.apple.com/us/song/1638010978"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "Kiddo - Single",
+      "release_date": "2022-10-29",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1651596892",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1651596892",
+      "rights_credit": "℗ 2022 Meaningful Stone, under license to POCLANOS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Kiddo",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1651596893",
+          "url": "https://music.apple.com/us/song/1651596893"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "Trash - Single",
+      "release_date": "2022-10-29",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1651597383",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1651597383",
+      "rights_credit": "℗ 2022 Meaningful Stone, under license to POCLANOS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Trash",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1651597384",
+          "url": "https://music.apple.com/us/song/1651597384"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "Psychomania - Single",
+      "release_date": "2022-10-29",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1651597808",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1651597808",
+      "rights_credit": "℗ 2022 Meaningful Stone, under license to POCLANOS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Psychomania",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1651597809",
+          "url": "https://music.apple.com/us/song/1651597809"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "The fifth spring - Single",
+      "release_date": "2023-04-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1680855686",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1680855686",
+      "rights_credit": "℗ 2023 Meaningful Stone, under license to POCLANOS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "The fifth spring",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1680855687",
+          "url": "https://music.apple.com/us/song/1680855687"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Hans.",
+      "credit_scope": "featured",
+      "album_title": "Grandmother Is Waiting For Me (feat. Meaningful Stone) - Single",
+      "release_date": "2024-02-28",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1729305594",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1729305594",
+      "rights_credit": "℗ 2024 Hans.",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Grandmother Is Waiting For Me (feat. Meaningful Stone)",
+          "credit": "Hans.",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1729305599",
+          "url": "https://music.apple.com/us/song/1729305599"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "Supernova - Single",
+      "release_date": "2024-07-31",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1759476710",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1759476710",
+      "rights_credit": "℗ 2024 EMA Recordings, under license to YG PLUS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "version_family": "meaningful-stone:supernova",
+      "version_family_note": "title/date cross-reference; rights/master equivalence not assumed",
+      "tracks": [
+        {
+          "title": "Supernova",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1759476711",
+          "url": "https://music.apple.com/us/song/1759476711"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "Mikael - Single",
+      "release_date": "2024-11-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1776968333",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1776968333",
+      "rights_credit": "℗ 2024 EMA Recordings, under license to YG PLUS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "version_family": "meaningful-stone:mikael",
+      "version_family_note": "title/date cross-reference; rights/master equivalence not assumed",
+      "tracks": [
+        {
+          "title": "Mikael",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1776968334",
+          "url": "https://music.apple.com/us/song/1776968334"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "Angel interview",
+      "release_date": "2024-11-28",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1780482403",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1780482403",
+      "rights_credit": "℗ 2024 EMA Recordings, under license to YG PLUS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "version_family": "meaningful-stone:angel-interview",
+      "version_family_note": "title/date cross-reference; rights/master equivalence not assumed",
+      "tracks": [
+        {
+          "title": "Supernova",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1780482404",
+          "url": "https://music.apple.com/us/song/1780482404"
+        },
+        {
+          "title": "10AM",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1780482406",
+          "url": "https://music.apple.com/us/song/1780482406"
+        },
+        {
+          "title": "Mikael",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1780482407",
+          "url": "https://music.apple.com/us/song/1780482407"
+        },
+        {
+          "title": "Oak tree",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1780482408",
+          "url": "https://music.apple.com/us/song/1780482408"
+        },
+        {
+          "title": "Westin Josun Hotel",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1780482710",
+          "url": "https://music.apple.com/us/song/1780482710"
+        },
+        {
+          "title": "I open the window instead of the closed door",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1780482711",
+          "url": "https://music.apple.com/us/song/1780482711"
+        },
+        {
+          "title": "Red car",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "1780482712",
+          "url": "https://music.apple.com/us/song/1780482712"
+        },
+        {
+          "title": "A missed call from my dream",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 8,
+          "provider_id": "1780482713",
+          "url": "https://music.apple.com/us/song/1780482713"
+        },
+        {
+          "title": "When our hearts beat at the same pace",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 9,
+          "provider_id": "1780482714",
+          "url": "https://music.apple.com/us/song/1780482714"
+        },
+        {
+          "title": "Yogananda",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 10,
+          "provider_id": "1780482715",
+          "url": "https://music.apple.com/us/song/1780482715"
+        },
+        {
+          "title": "Esc (feat. Swervy)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 11,
+          "provider_id": "1780482717",
+          "url": "https://music.apple.com/us/song/1780482717"
+        },
+        {
+          "title": "_()_",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 12,
+          "provider_id": "1780482718",
+          "url": "https://music.apple.com/us/song/1780482718"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "Angel drop Live",
+      "release_date": "2025-11-28",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1856247513",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1856247513",
+      "rights_credit": "℗ 2025 ddegul- ddegul, under license to POCLANOS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "live_album",
+      "tracks": [
+        {
+          "title": "Intro + Red car (Live)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1856247515",
+          "url": "https://music.apple.com/us/song/1856247515"
+        },
+        {
+          "title": "Mikael (Live)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1856247518",
+          "url": "https://music.apple.com/us/song/1856247518"
+        },
+        {
+          "title": "A Call from my Dream (Live)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1856247519",
+          "url": "https://music.apple.com/us/song/1856247519"
+        },
+        {
+          "title": "Supernova (Live)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1856247832",
+          "url": "https://music.apple.com/us/song/1856247832"
+        },
+        {
+          "title": "Oak tree (Live)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1856247833",
+          "url": "https://music.apple.com/us/song/1856247833"
+        },
+        {
+          "title": "Westin Josun Hotel (Live)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1856247835",
+          "url": "https://music.apple.com/us/song/1856247835"
+        },
+        {
+          "title": "Yogananda (Live)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "1856247836",
+          "url": "https://music.apple.com/us/song/1856247836"
+        },
+        {
+          "title": "beep-boop-beep-boop (Live)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 8,
+          "provider_id": "1856247837",
+          "url": "https://music.apple.com/us/song/1856247837"
+        },
+        {
+          "title": "Esc _()_ (feat. Swervy) [Live]",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 9,
+          "provider_id": "1856247838",
+          "url": "https://music.apple.com/us/song/1856247838"
+        },
+        {
+          "title": "Dancing in the rain (Live)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 10,
+          "provider_id": "1856247841",
+          "url": "https://music.apple.com/us/song/1856247841"
+        },
+        {
+          "title": "COBALT (Live)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 11,
+          "provider_id": "1856247843",
+          "url": "https://music.apple.com/us/song/1856247843"
+        },
+        {
+          "title": "Shower duty (Live)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 12,
+          "provider_id": "1856247844",
+          "url": "https://music.apple.com/us/song/1856247844"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "1+1 = 0 (feat. Jay Som) - Single",
+      "release_date": "2026-07-09",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6785915677",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6785915677",
+      "rights_credit": "℗ 2026 RAFTERS, under license to MOAH",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "1+1 = 0 (feat. Jay Som)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6785915678",
+          "url": "https://music.apple.com/us/song/6785915678"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "To: Hana - EP",
+      "release_date": "2026-08-06",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6793992519",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6793992519",
+      "rights_credit": "℗ 2026 RAFTERS, under license to MOAH",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "HANA",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6793992520",
+          "url": "https://music.apple.com/us/song/6793992520"
+        },
+        {
+          "title": "1+1 = 0 (feat. Jay Som)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6793992521",
+          "url": "https://music.apple.com/us/song/6793992521"
+        },
+        {
+          "title": "Summer, Summer, Summer",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "6793992522",
+          "url": "https://music.apple.com/us/song/6793992522"
+        },
+        {
+          "title": "Happiness is an angel with a serious face",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "6793992523",
+          "url": "https://music.apple.com/us/song/6793992523"
+        },
+        {
+          "title": "Seoul Station",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "6793992524",
+          "url": "https://music.apple.com/us/song/6793992524"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "Mikael - Single",
+      "release_date": "2024-11-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6849095598",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6849095598",
+      "rights_credit": "℗ 2024 ddegul ddegul, under license to MOAH",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "version_family": "meaningful-stone:mikael",
+      "version_family_note": "title/date cross-reference; rights/master equivalence not assumed",
+      "tracks": [
+        {
+          "title": "Mikael",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6849095599",
+          "url": "https://music.apple.com/us/song/6849095599"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "Supernova - Single",
+      "release_date": "2024-07-31",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6849095680",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6849095680",
+      "rights_credit": "℗ 2024 ddegul ddegul, under license to MOAH",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "version_family": "meaningful-stone:supernova",
+      "version_family_note": "title/date cross-reference; rights/master equivalence not assumed",
+      "tracks": [
+        {
+          "title": "Supernova",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6849095681",
+          "url": "https://music.apple.com/us/song/6849095681"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "Meaningful Stone",
+      "credit_scope": "lead",
+      "album_title": "Angel interview",
+      "release_date": "2024-11-28",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6849096234",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6849096234",
+      "rights_credit": "℗ 2024 ddegul ddegul, under license to MOAH",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "version_family": "meaningful-stone:angel-interview",
+      "version_family_note": "title/date cross-reference; rights/master equivalence not assumed",
+      "tracks": [
+        {
+          "title": "Supernova",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6849096235",
+          "url": "https://music.apple.com/us/song/6849096235"
+        },
+        {
+          "title": "10AM",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6849096236",
+          "url": "https://music.apple.com/us/song/6849096236"
+        },
+        {
+          "title": "Mikael",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "6849096237",
+          "url": "https://music.apple.com/us/song/6849096237"
+        },
+        {
+          "title": "Oak tree",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "6849096238",
+          "url": "https://music.apple.com/us/song/6849096238"
+        },
+        {
+          "title": "Westin Josun Hotel",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "6849096239",
+          "url": "https://music.apple.com/us/song/6849096239"
+        },
+        {
+          "title": "I open the window instead of the closed door",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "6849096240",
+          "url": "https://music.apple.com/us/song/6849096240"
+        },
+        {
+          "title": "Red car",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "6849096241",
+          "url": "https://music.apple.com/us/song/6849096241"
+        },
+        {
+          "title": "A missed call from my dream",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 8,
+          "provider_id": "6849096242",
+          "url": "https://music.apple.com/us/song/6849096242"
+        },
+        {
+          "title": "When our hearts beat at the same pace",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 9,
+          "provider_id": "6849096243",
+          "url": "https://music.apple.com/us/song/6849096243"
+        },
+        {
+          "title": "Yogananda",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 10,
+          "provider_id": "6849096244",
+          "url": "https://music.apple.com/us/song/6849096244"
+        },
+        {
+          "title": "Esc (feat. Swervy)",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 11,
+          "provider_id": "6849096245",
+          "url": "https://music.apple.com/us/song/6849096245"
+        },
+        {
+          "title": "_()_",
+          "credit": "Meaningful Stone",
+          "disc": 1,
+          "number": 12,
+          "provider_id": "6849096246",
+          "url": "https://music.apple.com/us/song/6849096246"
+        }
+      ]
     }
   ],
   "artist_catalog_checks": [
@@ -1893,6 +2882,44 @@
       "exclusions": [
         "guest-only appearances",
         "unlisted, unavailable, or territorial releases",
+        "music videos"
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "provider": "apple_music",
+      "storefront": "US",
+      "provider_artist_id": "1444716469",
+      "catalog_source": "https://music.apple.com/us/artist/meaningful-stone/1444716469",
+      "checked_on": "2026-12-19",
+      "coverage": "all_lead_artist_albums_returned_in_this_storefront",
+      "release_ids": [
+        "1462387028",
+        "1495277497",
+        "1533397185",
+        "1546840538",
+        "1584785312",
+        "1601143812",
+        "1638010973",
+        "1651596892",
+        "1651597383",
+        "1651597808",
+        "1680855686",
+        "1759476710",
+        "1776968333",
+        "1780482403",
+        "1856247513",
+        "6785915677",
+        "6793992519",
+        "6849095598",
+        "6849095680",
+        "6849096234"
+      ],
+      "release_versions": 20,
+      "track_versions": 72,
+      "exclusions": [
+        "credits not returned in this storefront lookup",
+        "other territories",
         "music videos"
       ]
     }
