@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-19",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 247,
-  "track_count": 597,
+  "release_count": 249,
+  "track_count": 617,
   "records": [
     {
       "artist_id": "youra",
@@ -8680,6 +8680,212 @@
           "number": 1,
           "provider_id": "1764910297",
           "url": "https://music.apple.com/us/song/1764910297"
+        }
+      ]
+    },
+    {
+      "artist_id": "2ne1",
+      "artist_credit": "2NE1",
+      "credit_scope": "lead",
+      "album_title": "Crush",
+      "release_date": "2014-02-27",
+      "release_date_scope": "apple_catalog_and_local_release_sources_agree",
+      "provider": "apple_music",
+      "provider_release_id": "1317764593",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1317764593",
+      "rights_credit": "℗ 2014 YG Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://www.melon.com/album/detail.htm?albumId=2236445",
+        "https://www.ygfamily.com/en/news/notice/2193"
+      ],
+      "tracks": [
+        {
+          "title": "Crush",
+          "credit": "2NE1",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1317765127",
+          "url": "https://music.apple.com/us/song/1317765127"
+        },
+        {
+          "title": "Come Back Home",
+          "credit": "2NE1",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1317765128",
+          "url": "https://music.apple.com/us/song/1317765128"
+        },
+        {
+          "title": "Gotta Be You",
+          "credit": "2NE1",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1317765129",
+          "url": "https://music.apple.com/us/song/1317765129"
+        },
+        {
+          "title": "If I Were You",
+          "credit": "2NE1",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1317765130",
+          "url": "https://music.apple.com/us/song/1317765130"
+        },
+        {
+          "title": "Good To You",
+          "credit": "2NE1",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1317765251",
+          "url": "https://music.apple.com/us/song/1317765251"
+        },
+        {
+          "title": "MTBD (CL Solo Version)",
+          "credit": "2NE1",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1317765252",
+          "url": "https://music.apple.com/us/song/1317765252",
+          "performance_credit": "CL",
+          "performance_credit_scope": "solo_performance_with_group_platform_credit_preserved",
+          "performance_credit_source": "https://www.melon.com/album/detail.htm?albumId=2236445"
+        },
+        {
+          "title": "Happy",
+          "credit": "2NE1",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "1317765253",
+          "url": "https://music.apple.com/us/song/1317765253"
+        },
+        {
+          "title": "Scream",
+          "credit": "2NE1",
+          "disc": 1,
+          "number": 8,
+          "provider_id": "1317765254",
+          "url": "https://music.apple.com/us/song/1317765254"
+        },
+        {
+          "title": "Baby I Miss You",
+          "credit": "2NE1",
+          "disc": 1,
+          "number": 9,
+          "provider_id": "1317765255",
+          "url": "https://music.apple.com/us/song/1317765255"
+        },
+        {
+          "title": "Come Back Home (Unplugged Version)",
+          "credit": "2NE1",
+          "disc": 1,
+          "number": 10,
+          "provider_id": "1317765256",
+          "url": "https://music.apple.com/us/song/1317765256",
+          "version_of_track_number": 2,
+          "version_type": "unplugged"
+        }
+      ]
+    },
+    {
+      "artist_id": "apink",
+      "artist_credit": "Apink",
+      "credit_scope": "lead",
+      "album_title": "Pink Memory",
+      "release_date": "2015-07-16",
+      "release_date_scope": "apple_catalog_and_local_release_sources_agree",
+      "provider": "apple_music",
+      "provider_release_id": "1019999290",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1019999290",
+      "rights_credit": "℗ 에이큐브 엔터테인먼트,under license to Kakao M Corp.",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://apink-japan.com/musics/11971"
+      ],
+      "tracks": [
+        {
+          "title": "Remember",
+          "credit": "Apink",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1019999298",
+          "url": "https://music.apple.com/us/song/1019999298"
+        },
+        {
+          "title": "Perfume",
+          "credit": "Apink",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1019999299",
+          "url": "https://music.apple.com/us/song/1019999299"
+        },
+        {
+          "title": "Attracted to U",
+          "credit": "Apink",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1019999300",
+          "url": "https://music.apple.com/us/song/1019999300"
+        },
+        {
+          "title": "Dejavu",
+          "credit": "Apink",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1019999301",
+          "url": "https://music.apple.com/us/song/1019999301"
+        },
+        {
+          "title": "Petal",
+          "credit": "Apink",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1019999303",
+          "url": "https://music.apple.com/us/song/1019999303"
+        },
+        {
+          "title": "What a Boy Wants",
+          "credit": "Apink",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1019999304",
+          "url": "https://music.apple.com/us/song/1019999304"
+        },
+        {
+          "title": "I Do",
+          "credit": "Apink",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "1019999305",
+          "url": "https://music.apple.com/us/song/1019999305"
+        },
+        {
+          "title": "A Wonderful Love",
+          "credit": "Apink",
+          "disc": 1,
+          "number": 8,
+          "provider_id": "1019999306",
+          "url": "https://music.apple.com/us/song/1019999306"
+        },
+        {
+          "title": "Remember (Instrumental)",
+          "credit": "Apink",
+          "disc": 1,
+          "number": 9,
+          "provider_id": "1019999307",
+          "url": "https://music.apple.com/us/song/1019999307",
+          "version_of_track_number": 1,
+          "version_type": "instrumental"
+        },
+        {
+          "title": "Promise U",
+          "credit": "Apink",
+          "disc": 1,
+          "number": 10,
+          "provider_id": "1019999308",
+          "url": "https://music.apple.com/us/song/1019999308"
         }
       ]
     }
