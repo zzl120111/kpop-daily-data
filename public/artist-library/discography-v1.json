@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-19",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 100,
-  "track_count": 292,
+  "release_count": 129,
+  "track_count": 361,
   "records": [
     {
       "artist_id": "youra",
@@ -3867,6 +3867,1045 @@
           "url": "https://music.apple.com/us/song/6788589888"
         }
       ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Clouds - Single",
+      "release_date": "2020-11-10",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1538719587",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1538719587",
+      "rights_credit": "℗ 2020 DOOROODOOROO ARTIST COMPANY, under license to MO records",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Clouds",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1538719588",
+          "url": "https://music.apple.com/us/song/1538719588"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Kalt (feat. Joonie) - Single",
+      "release_date": "2018-10-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1565432681",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1565432681",
+      "rights_credit": "℗ 2018 Kitsuné Musique Singles",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "version_family": "o3ohn:kalt",
+      "version_family_note": "same named single, separately dated storefront listings; master equivalence not assumed",
+      "tracks": [
+        {
+          "title": "Kalt (feat. Joonie)",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1565432684",
+          "url": "https://music.apple.com/us/song/1565432684"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "co - EP",
+      "release_date": "2021-05-25",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1567540416",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1567540416",
+      "rights_credit": "℗ 2021 DOOROODOOROO ARTIST COMPANY, under license to MO records",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Snooze",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1567540418",
+          "url": "https://music.apple.com/us/song/1567540418"
+        },
+        {
+          "title": "Dream",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1567540420",
+          "url": "https://music.apple.com/us/song/1567540420"
+        },
+        {
+          "title": "Night",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1567540421",
+          "url": "https://music.apple.com/us/song/1567540421"
+        },
+        {
+          "title": "Alright",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1567540422",
+          "url": "https://music.apple.com/us/song/1567540422"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Even days(2021) [From \"BLUE BIRTHDAY\"] [Original Television Soundtrack] - Single",
+      "release_date": "2021-08-17",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1580911150",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1580911150",
+      "rights_credit": "℗ 2021 PLAYLIST",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "soundtrack",
+      "tracks": [
+        {
+          "title": "Even days(2021)",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1580911154",
+          "url": "https://music.apple.com/us/song/1580911154"
+        },
+        {
+          "title": "Even days(2021) [Instrumental]",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1580911160",
+          "url": "https://music.apple.com/us/song/1580911160"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "HAN JIWON & Peejay",
+      "credit_scope": "featured",
+      "album_title": "Basecamp (feat. Qim Isle & O3ohn) - Single",
+      "release_date": "2021-09-04",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1584399066",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1584399066",
+      "rights_credit": "℗ 2021 HIPHOPPLAYA x stabyGO, under license to YG PLUS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Basecamp (feat. Qim Isle & O3ohn)",
+          "credit": "HAN JIWON & Peejay",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1584399067",
+          "url": "https://music.apple.com/us/song/1584399067"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Tallgrass - Single",
+      "release_date": "2022-04-29",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1621468543",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1621468543",
+      "rights_credit": "℗ 2022 O3ohn, under license to POCLANOS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Tallgrass",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1621468546",
+          "url": "https://music.apple.com/us/song/1621468546"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Link: Eat, Love, Kill (Original Television Soundtrack), Pt. 1 - Single",
+      "release_date": "2022-06-14",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1629397546",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1629397546",
+      "rights_credit": "℗ 2022 모스트콘텐츠, 어비스컴퍼니",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "soundtrack",
+      "tracks": [
+        {
+          "title": "Your River In Me",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1629397547",
+          "url": "https://music.apple.com/us/song/1629397547"
+        },
+        {
+          "title": "Your River In Me (Inst.)",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1629397548",
+          "url": "https://music.apple.com/us/song/1629397548",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "In Time (Seasons of Blossom) [Original Soundtrack] - Single",
+      "release_date": "2022-09-28",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1646615021",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1646615021",
+      "rights_credit": "℗ 2022 PLAYLIST",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "soundtrack",
+      "tracks": [
+        {
+          "title": "In Time",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1646615508",
+          "url": "https://music.apple.com/us/song/1646615508"
+        },
+        {
+          "title": "In Time (Instrumental)",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1646615525",
+          "url": "https://music.apple.com/us/song/1646615525",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn & Ha Jin",
+      "credit_scope": "joint_release",
+      "album_title": "The Guest, Pt. 1 (Original Television Soundtrack) - EP",
+      "release_date": "2018-10-04",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1674147079",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1674147079",
+      "rights_credit": "℗ 2018 STONE MUSIC, POP MUSIC",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "soundtrack",
+      "tracks": [
+        {
+          "title": "Somewhere",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1674147082",
+          "url": "https://music.apple.com/us/song/1674147082"
+        },
+        {
+          "title": "Somewhere (Memory Version)",
+          "credit": "Ha Jin",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1674147090",
+          "url": "https://music.apple.com/us/song/1674147090"
+        },
+        {
+          "title": "Somewhere (Instrumental)",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1674147091",
+          "url": "https://music.apple.com/us/song/1674147091",
+          "recording_variant": "instrumental"
+        },
+        {
+          "title": "Somewhere (Memory Version) [Instrumental]",
+          "credit": "Ha Jin",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1674147094",
+          "url": "https://music.apple.com/us/song/1674147094"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Shine Your Star (From \"Mr. Sunshine\", Pt. 9) [Original Television Soundtrack] - Single",
+      "release_date": "2018-08-19",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1689149804",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1689149804",
+      "rights_credit": "℗ 2018 STONE MUSIC, hwa&dam pictures",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "soundtrack",
+      "tracks": [
+        {
+          "title": "Shine Your Star (From \"Mr. Sunshine\", Pt. 9) [Original Television Soundtrack]",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1689149805",
+          "url": "https://music.apple.com/us/song/1689149805"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Search: WWW, Pt. 1 (Original Television Soundtrack) - Single",
+      "release_date": "2019-06-07",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1690759464",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1690759464",
+      "rights_credit": "℗ 2019 STONE MUSIC",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "soundtrack",
+      "tracks": [
+        {
+          "title": "Milky Way Between Us",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1690759466",
+          "url": "https://music.apple.com/us/song/1690759466"
+        },
+        {
+          "title": "Milky Way Between Us (Instrumental)",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1690759467",
+          "url": "https://music.apple.com/us/song/1690759467",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Jirisan (Original Television Soundtrack) Pt. 6 - Single",
+      "release_date": "2021-11-20",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1698509581",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1698509581",
+      "rights_credit": "℗ 2021 에이스토리, 모스트콘텐츠, under license to Dreamus",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "soundtrack",
+      "tracks": [
+        {
+          "title": "Stay",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1698509582",
+          "url": "https://music.apple.com/us/song/1698509582"
+        },
+        {
+          "title": "Stay (Instrumental)",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1698509583",
+          "url": "https://music.apple.com/us/song/1698509583",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Extraordinary Attorney Woo (Original Television Soundtrack) Pt. 3 - Single",
+      "release_date": "2022-07-18",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1698669384",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1698669384",
+      "rights_credit": "℗ 2022 (주)에이스토리, under license to Dreamus",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "soundtrack",
+      "tracks": [
+        {
+          "title": "Better Than Birthday",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1698669385",
+          "url": "https://music.apple.com/us/song/1698669385"
+        },
+        {
+          "title": "Better Than Birthday (Instrumental)",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1698669386",
+          "url": "https://music.apple.com/us/song/1698669386",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Wind, from where are you blowing (from \"[THE SEASONS Vol.Ⅱ. 3] ReːWake x O3ohn\") - Single",
+      "release_date": "2023-09-23",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1708856326",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1708856326",
+      "rights_credit": "℗ 2023 KBS (Korean Broadcasting System),under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Wind, from where are you blowing (from \"[THE SEASONS Vol.Ⅱ. 3] ReːWake x O3ohn\")",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1708856327",
+          "url": "https://music.apple.com/us/song/1708856327"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Help / New Love - Single",
+      "release_date": "2023-10-28",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1713266797",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1713266797",
+      "rights_credit": "℗ 2023 O3ohn,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Help",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1713266798",
+          "url": "https://music.apple.com/us/song/1713266798"
+        },
+        {
+          "title": "New Love",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1713266799",
+          "url": "https://music.apple.com/us/song/1713266799"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Bicycle Kids - Single",
+      "release_date": "2023-11-26",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1717026728",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1717026728",
+      "rights_credit": "℗ 2023 O3ohn,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Bicycle Kids1",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1717026732",
+          "url": "https://music.apple.com/us/song/1717026732"
+        },
+        {
+          "title": "Bicycle Kids2",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1717026947",
+          "url": "https://music.apple.com/us/song/1717026947"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Bye - Single",
+      "release_date": "2023-12-30",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1722047560",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1722047560",
+      "rights_credit": "℗ 2023 O3ohn,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Bye",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1722047561",
+          "url": "https://music.apple.com/us/song/1722047561"
+        },
+        {
+          "title": "Don't Cry",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1722047562",
+          "url": "https://music.apple.com/us/song/1722047562"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Weather : 오늘 당신의 날씨는 어떤가요?, Pt.2 - Moondance (Inspired by '달빛') - Single",
+      "release_date": "2018-08-22",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1731762159",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1731762159",
+      "rights_credit": "℗ 2018 스페이스오디티",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Weather : 오늘 당신의 날씨는 어떤가요?, Pt.2 - Moondance (Inspired by '달빛')",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1731762160",
+          "url": "https://music.apple.com/us/song/1731762160"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "APRO",
+      "credit_scope": "featured",
+      "album_title": "HoMe (feat. O3ohn) - Single",
+      "release_date": "2022-02-18",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1770472106",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1770472106",
+      "rights_credit": "℗ 2022 WAVY",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "HoMe (feat. O3ohn)",
+          "credit": "APRO",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1770472108",
+          "url": "https://music.apple.com/us/song/1770472108"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Loner - Single",
+      "release_date": "2019-03-19",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1809382891",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1809382891",
+      "rights_credit": "℗ 2019 O3ohn, under license to MOAH",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Loner",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1809382893",
+          "url": "https://music.apple.com/us/song/1809382893"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Kalt (feat. JOONIE) - Single",
+      "release_date": "2017-02-09",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1809383042",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1809383042",
+      "rights_credit": "℗ 2017 O3ohn, under license to MOAH",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "version_family": "o3ohn:kalt",
+      "version_family_note": "same named single, separately dated storefront listings; master equivalence not assumed",
+      "tracks": [
+        {
+          "title": "Kalt (feat. JOONIE)",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1809383043",
+          "url": "https://music.apple.com/us/song/1809383043"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Jon2 - EP",
+      "release_date": "2018-02-20",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1809383120",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1809383120",
+      "rights_credit": "℗ 2018 O3ohn, under license to MOAH",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "R",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1809383121",
+          "url": "https://music.apple.com/us/song/1809383121"
+        },
+        {
+          "title": "Rolling",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1809383122",
+          "url": "https://music.apple.com/us/song/1809383122"
+        },
+        {
+          "title": "Seeyouin",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1809383123",
+          "url": "https://music.apple.com/us/song/1809383123"
+        },
+        {
+          "title": "Finale",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1809383124",
+          "url": "https://music.apple.com/us/song/1809383124"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Simple Songs - EP",
+      "release_date": "2019-04-26",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1809383556",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1809383556",
+      "rights_credit": "℗ 2019 O3ohn, under license to MOAH",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Good Guy",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1809383557",
+          "url": "https://music.apple.com/us/song/1809383557"
+        },
+        {
+          "title": "One Night",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1809383558",
+          "url": "https://music.apple.com/us/song/1809383558"
+        },
+        {
+          "title": "Annabel",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1809383559",
+          "url": "https://music.apple.com/us/song/1809383559"
+        },
+        {
+          "title": "Loner",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1809383560",
+          "url": "https://music.apple.com/us/song/1809383560"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "[O] - EP",
+      "release_date": "2016-10-06",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1809383598",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1809383598",
+      "rights_credit": "℗ 2016 O3ohn, under license to MOAH",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "related_release": {
+        "provider": "bugs",
+        "provider_release_id": "20059186",
+        "relation": "same_release_title_and_date_different_provider"
+      },
+      "tracks": [
+        {
+          "title": "Uh",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1809383599",
+          "url": "https://music.apple.com/us/song/1809383599"
+        },
+        {
+          "title": "Untitled01",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1809383750",
+          "url": "https://music.apple.com/us/song/1809383750"
+        },
+        {
+          "title": "Down",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1809383752",
+          "url": "https://music.apple.com/us/song/1809383752"
+        },
+        {
+          "title": "Her",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1809383753",
+          "url": "https://music.apple.com/us/song/1809383753"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Jon1 - EP",
+      "release_date": "2017-01-16",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1809383669",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1809383669",
+      "rights_credit": "℗ 2017 O3ohn, under license to MOAH",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Somehow",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1809383673",
+          "url": "https://music.apple.com/us/song/1809383673"
+        },
+        {
+          "title": "Oooh",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1809383675",
+          "url": "https://music.apple.com/us/song/1809383675"
+        },
+        {
+          "title": "Unze",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1809383676",
+          "url": "https://music.apple.com/us/song/1809383676"
+        },
+        {
+          "title": "Thoms Piano",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1809383677",
+          "url": "https://music.apple.com/us/song/1809383677"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn & Car, the garden",
+      "credit_scope": "joint_release",
+      "album_title": "TWO - EP",
+      "release_date": "2025-06-15",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1820330003",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1820330003",
+      "rights_credit": "℗ 2025 CAM,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "WEAR AWAY",
+          "credit": "O3ohn & Car, the garden",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1820330394",
+          "url": "https://music.apple.com/us/song/1820330394"
+        },
+        {
+          "title": "TWO",
+          "credit": "O3ohn & Car, the garden",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1820330395",
+          "url": "https://music.apple.com/us/song/1820330395"
+        },
+        {
+          "title": "BIG BIRD (feat. youra)",
+          "credit": "O3ohn & Car, the garden",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1820330396",
+          "url": "https://music.apple.com/us/song/1820330396"
+        },
+        {
+          "title": "PURE",
+          "credit": "O3ohn & Car, the garden",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1820330397",
+          "url": "https://music.apple.com/us/song/1820330397"
+        },
+        {
+          "title": "BETTER",
+          "credit": "O3ohn & Car, the garden",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1820330398",
+          "url": "https://music.apple.com/us/song/1820330398"
+        },
+        {
+          "title": "WORLD",
+          "credit": "O3ohn & Car, the garden",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1820330399",
+          "url": "https://music.apple.com/us/song/1820330399"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "40 Something / Those Unready Years - Single",
+      "release_date": "2025-12-04",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1857507735",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1857507735",
+      "rights_credit": "℗ 2025 CAM,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "40 Something",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1857507736",
+          "url": "https://music.apple.com/us/song/1857507736"
+        },
+        {
+          "title": "Those Unready Years",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1857507737",
+          "url": "https://music.apple.com/us/song/1857507737"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Songbird - Single",
+      "release_date": "2026-11-12",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6827963067",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6827963067",
+      "rights_credit": "℗ 2026 CAM, under license to MOAH",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Songbird",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6827963068",
+          "url": "https://music.apple.com/us/song/6827963068"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "credit_scope": "lead",
+      "album_title": "Qualia",
+      "release_date": "2026-11-26",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6831088939",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6831088939",
+      "rights_credit": "℗ 2026 CAM, under license to MOAH",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Tree",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6831088940",
+          "url": "https://music.apple.com/us/song/6831088940"
+        },
+        {
+          "title": "Songbird",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6831088941",
+          "url": "https://music.apple.com/us/song/6831088941"
+        },
+        {
+          "title": "Q",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "6831088942",
+          "url": "https://music.apple.com/us/song/6831088942"
+        },
+        {
+          "title": "Circle",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "6831088943",
+          "url": "https://music.apple.com/us/song/6831088943"
+        },
+        {
+          "title": "Nobody",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "6831088945",
+          "url": "https://music.apple.com/us/song/6831088945"
+        },
+        {
+          "title": "Curse On You",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "6831088946",
+          "url": "https://music.apple.com/us/song/6831088946"
+        },
+        {
+          "title": "Echoes",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "6831088947",
+          "url": "https://music.apple.com/us/song/6831088947"
+        },
+        {
+          "title": "How long?",
+          "credit": "O3ohn",
+          "disc": 1,
+          "number": 8,
+          "provider_id": "6831088949",
+          "url": "https://music.apple.com/us/song/6831088949"
+        }
+      ]
     }
   ],
   "artist_catalog_checks": [
@@ -4008,6 +5047,50 @@
       "track_versions": 50,
       "exclusions": [
         "credits not returned in this storefront lookup",
+        "other territories",
+        "music videos"
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "provider": "apple_music",
+      "storefront": "US",
+      "provider_artist_id": "1163087245",
+      "catalog_source": "https://music.apple.com/us/artist/o3ohn/1163087245",
+      "checked_on": "2026-12-19",
+      "coverage": "all_lead_artist_albums_returned_in_this_storefront",
+      "release_ids": [
+        "1538719587",
+        "1565432681",
+        "1567540416",
+        "1580911150",
+        "1621468543",
+        "1629397546",
+        "1646615021",
+        "1689149804",
+        "1690759464",
+        "1698509581",
+        "1698669384",
+        "1708856326",
+        "1713266797",
+        "1717026728",
+        "1722047560",
+        "1731762159",
+        "1809382891",
+        "1809383042",
+        "1809383120",
+        "1809383556",
+        "1809383598",
+        "1809383669",
+        "1857507735",
+        "6827963067",
+        "6831088939"
+      ],
+      "release_versions": 25,
+      "track_versions": 57,
+      "exclusions": [
+        "one joint release lacked a storefront tracklist",
+        "credits not returned in this storefront",
         "other territories",
         "music videos"
       ]

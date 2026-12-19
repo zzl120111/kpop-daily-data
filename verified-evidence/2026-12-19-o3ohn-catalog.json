@@ -1,0 +1,167 @@
+{
+  "schema": "kpulse-catalog-evidence.v1",
+  "reviewed_on": "2026-12-19",
+  "artist_id": "o3ohn",
+  "scope": "29 of 30 Apple Music US artist-index results: 25 lead, 2 joint, 2 featured. An unlisted tracklist and other storefronts are not covered.",
+  "artist_source": "https://music.apple.com/us/artist/o3ohn/1163087245",
+  "identity_source": "https://poclanos.com/artist/%EC%98%A4%EC%A1%B4o3ohn/",
+  "known_gap": {
+    "title": "Posture and Attitude",
+    "provider_id": "1633916805",
+    "status": "Apple collection declares 2; no audio track records returned; keep out of verified track totals",
+    "official_track_title_reference": "https://www.youtube.com/watch?v=C-3KU33jBBs"
+  },
+  "original_release_corroboration": {
+    "title": "Kalt",
+    "date": "2017-02-09",
+    "source": "https://music.bugs.co.kr/album/20081018",
+    "note": "The 2018 storefront date applies to its own listing, not first issue."
+  },
+  "releases": [
+    {
+      "source": "https://music.apple.com/us/album/1538719587",
+      "credit_scope": "lead",
+      "tracks": 1
+    },
+    {
+      "source": "https://music.apple.com/us/album/1565432681",
+      "credit_scope": "lead",
+      "tracks": 1
+    },
+    {
+      "source": "https://music.apple.com/us/album/1567540416",
+      "credit_scope": "lead",
+      "tracks": 4
+    },
+    {
+      "source": "https://music.apple.com/us/album/1580911150",
+      "credit_scope": "lead",
+      "tracks": 2
+    },
+    {
+      "source": "https://music.apple.com/us/album/1584399066",
+      "credit_scope": "featured",
+      "tracks": 1
+    },
+    {
+      "source": "https://music.apple.com/us/album/1621468543",
+      "credit_scope": "lead",
+      "tracks": 1
+    },
+    {
+      "source": "https://music.apple.com/us/album/1629397546",
+      "credit_scope": "lead",
+      "tracks": 2
+    },
+    {
+      "source": "https://music.apple.com/us/album/1646615021",
+      "credit_scope": "lead",
+      "tracks": 2
+    },
+    {
+      "source": "https://music.apple.com/us/album/1674147079",
+      "credit_scope": "joint_release",
+      "tracks": 4
+    },
+    {
+      "source": "https://music.apple.com/us/album/1689149804",
+      "credit_scope": "lead",
+      "tracks": 1
+    },
+    {
+      "source": "https://music.apple.com/us/album/1690759464",
+      "credit_scope": "lead",
+      "tracks": 2
+    },
+    {
+      "source": "https://music.apple.com/us/album/1698509581",
+      "credit_scope": "lead",
+      "tracks": 2
+    },
+    {
+      "source": "https://music.apple.com/us/album/1698669384",
+      "credit_scope": "lead",
+      "tracks": 2
+    },
+    {
+      "source": "https://music.apple.com/us/album/1708856326",
+      "credit_scope": "lead",
+      "tracks": 1
+    },
+    {
+      "source": "https://music.apple.com/us/album/1713266797",
+      "credit_scope": "lead",
+      "tracks": 2
+    },
+    {
+      "source": "https://music.apple.com/us/album/1717026728",
+      "credit_scope": "lead",
+      "tracks": 2
+    },
+    {
+      "source": "https://music.apple.com/us/album/1722047560",
+      "credit_scope": "lead",
+      "tracks": 2
+    },
+    {
+      "source": "https://music.apple.com/us/album/1731762159",
+      "credit_scope": "lead",
+      "tracks": 1
+    },
+    {
+      "source": "https://music.apple.com/us/album/1770472106",
+      "credit_scope": "featured",
+      "tracks": 1
+    },
+    {
+      "source": "https://music.apple.com/us/album/1809382891",
+      "credit_scope": "lead",
+      "tracks": 1
+    },
+    {
+      "source": "https://music.apple.com/us/album/1809383042",
+      "credit_scope": "lead",
+      "tracks": 1
+    },
+    {
+      "source": "https://music.apple.com/us/album/1809383120",
+      "credit_scope": "lead",
+      "tracks": 4
+    },
+    {
+      "source": "https://music.apple.com/us/album/1809383556",
+      "credit_scope": "lead",
+      "tracks": 4
+    },
+    {
+      "source": "https://music.apple.com/us/album/1809383598",
+      "credit_scope": "lead",
+      "tracks": 4
+    },
+    {
+      "source": "https://music.apple.com/us/album/1809383669",
+      "credit_scope": "lead",
+      "tracks": 4
+    },
+    {
+      "source": "https://music.apple.com/us/album/1820330003",
+      "credit_scope": "joint_release",
+      "tracks": 6
+    },
+    {
+      "source": "https://music.apple.com/us/album/1857507735",
+      "credit_scope": "lead",
+      "tracks": 2
+    },
+    {
+      "source": "https://music.apple.com/us/album/6827963067",
+      "credit_scope": "lead",
+      "tracks": 1
+    },
+    {
+      "source": "https://music.apple.com/us/album/6831088939",
+      "credit_scope": "lead",
+      "tracks": 8
+    }
+  ]
+}
