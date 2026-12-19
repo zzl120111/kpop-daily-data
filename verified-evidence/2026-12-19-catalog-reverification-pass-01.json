@@ -1,0 +1,86 @@
+{
+  "schema": "kpulse-data-reverification.v1",
+  "reviewed_date": "2026-12-19",
+  "base": "3d0ae9dd79255b0c7f2b5640eb73f8c06fb91e3d",
+  "policy": {
+    "source_weight": "Wikipedia and accountable first-party sources both admissible; compare claim, cited evidence, independence, chronology and metric definition separately",
+    "conflicts": "preserve both dated sources, review before overwrite",
+    "claims_scope": "known source-checked facts only"
+  },
+  "pre_change_structural_scan": {
+    "counts": {
+      "base_profiles": 507,
+      "base_encyclopedia": 84,
+      "base_bios": 479,
+      "effective_profiles": 568,
+      "effective_encyclopedia": 144,
+      "effective_bios": 479,
+      "published_member_records": 131,
+      "member_groups": 22,
+      "member_source_count": 131,
+      "member_corrections": 45,
+      "curated_overlays": 71,
+      "identical_encyclopedia_alias_rows_removed": 4,
+      "collision_buckets": 9,
+      "unlinked_bios": 1,
+      "unlinked_encyclopedia": 10
+    },
+    "pending": {
+      "encyclopedia_link_not_found": 426,
+      "no_curated_fact_source": 497,
+      "bio_link_not_found": 77,
+      "debut_missing": 354,
+      "style_missing": 422,
+      "company_missing": 365,
+      "roster_missing": 41
+    },
+    "note": "Every effective profile, encyclopedia record, bio, and published member record was traversed using the production merge. Existing catalog assertions were not independently reverified; missing links and normalized collisions are queues, not conclusive duplicates.",
+    "recording_rows": 48
+  },
+  "fact_checked_records": [
+    {
+      "artist_id": "kiiikiii",
+      "claim": "《I DO ME》MV 于 2025-02-16 先公开，单曲于 02-24 上线；2025-03-24 的正式出道作品为迷你专辑《UNCUT GEM》，先行曲也收录其中。",
+      "wiki": "https://en.wikipedia.org/wiki/KiiiKiii",
+      "other_sources": [
+        "https://www.starship-ent.com/musician/kiiikiii",
+        "https://prtimes.jp/main/html/rd/p/000001226.000055377.html",
+        "https://prtimes.jp/main/html/rd/p/000001263.000055377.html"
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "claim": "2022-02-22 以单曲专辑《AD MARE》出道，主打为《O.O》。出道阵容七人；JINNI 于 2022 年离队，现行官方阵容六人。",
+      "wiki": "https://en.wikipedia.org/wiki/Nmixx",
+      "other_sources": [
+        "https://nmixx.jype.com/profile",
+        "https://www.melon.com/album/detail.htm?albumId=10876078",
+        "https://en.yna.co.kr/view/AEN20221209001800315"
+      ]
+    },
+    {
+      "artist_id": "illit",
+      "claim": "2024-03-25 以《SUPER REAL ME》出道，正式出道阵容五人。Youngseo 在出道前已离开预备阵容，不计入正式出道阵容。",
+      "wiki": "https://en.wikipedia.org/wiki/Illit",
+      "other_sources": [
+        "https://beliftlab.com/artist/profile/ILLIT?lang=en",
+        "https://weverse.io/illit/notice/17153"
+      ]
+    },
+    {
+      "artist_id": "day6",
+      "claim": "2015-09-07 以《The Day》六人出道；Junhyeok、Jae 的历史团员身份和现役四人名单分列。",
+      "wiki": "https://en.wikipedia.org/wiki/Day6",
+      "other_sources": [
+        "https://day6.jype.com/discography/t509gr5j",
+        "https://day6.jype.com/profile",
+        "https://world.kbs.co.kr/service/contents_view.htm?board_seq=385755&lang=e&menu_cate=artist"
+      ]
+    }
+  ],
+  "not_yet_complete": [
+    "Remaining artist, roster, agency and chronology assertions need record-by-record cross-checks.",
+    "A2O legacy composite rows need a credit-vs-artist review, not a blind merge.",
+    "Discographies beyond the currently named provider indexes remain incomplete."
+  ]
+}

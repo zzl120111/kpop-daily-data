@@ -1,9 +1,9 @@
 {
   "schema": "k-pulse-public-artist-library-release.v1",
-  "version": "7.2.7",
+  "version": "7.2.8",
   "released_on": "2026-12-19",
   "source_version": 7,
-  "data_commit": "cec60e8512bb287f28b93e7884c62d45a984a777",
+  "data_commit": "3d0ae9dd79255b0c7f2b5640eb73f8c06fb91e3d",
   "members": {
     "path": "public/artist-library/member-profiles.json",
     "count": 131,
@@ -12,8 +12,8 @@
   },
   "tracks": 843,
   "note": "本版本为公开艺人资料库及已核实成员档案，不等同于日报快照版本。",
-  "verified_profiles": 71,
-  "verified_works": 71,
+  "verified_profiles": 72,
+  "verified_works": 73,
   "discography": {
     "path": "public/artist-library/discography-v1.json",
     "releases": 18,

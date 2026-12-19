@@ -352,9 +352,12 @@
       "sources": [
         "https://www.starship-ent.com/musician/kiiikiii",
         "https://www.starship-ent.com/board/mv/632",
-        "https://www.starship-ent.com/board/notice/802"
+        "https://www.starship-ent.com/board/notice/802",
+        "https://en.wikipedia.org/wiki/KiiiKiii",
+        "https://prtimes.jp/main/html/rd/p/000001226.000055377.html",
+        "https://prtimes.jp/main/html/rd/p/000001263.000055377.html"
       ],
-      "note": "2 月 16 日是 I DO ME 宣傳 MV；3 月 24 日才是出道專輯發行。",
+      "note": "《I DO ME》MV 于 2025-02-16 先公开，单曲于 02-24 上线；2025-03-24 的正式出道作品为迷你专辑《UNCUT GEM》，先行曲也收录其中。",
       "profile_key": "kiiikiii",
       "bk_key": "키키",
       "existing": {
@@ -513,9 +516,12 @@
       "generation": 4,
       "sources": [
         "https://nmixx.jype.com/discography/514qe3en",
-        "https://nmixx.jype.com/profile"
+        "https://nmixx.jype.com/profile",
+        "https://en.wikipedia.org/wiki/Nmixx",
+        "https://www.melon.com/album/detail.htm?albumId=10876078",
+        "https://en.yna.co.kr/view/AEN20221209001800315"
       ],
-      "note": "維持原出道日，補公司原始作品及現行官方資料來源。",
+      "note": "2022-02-22 以单曲专辑《AD MARE》出道，主打为《O.O》。出道阵容七人；JINNI 于 2022 年离队，现行官方阵容六人。",
       "profile_key": "nmixx",
       "bk_key": "NMIXX",
       "existing": {
@@ -526,10 +532,23 @@
           "nmixx"
         ]
       },
-      "official_roster": [],
-      "roster_source": null,
-      "roster_label": null,
-      "verified_works": []
+      "official_roster": [
+        "HAEWON",
+        "LILY",
+        "SULLYOON",
+        "BAE",
+        "JIWOO",
+        "KYUJIN"
+      ],
+      "roster_source": "https://nmixx.jype.com/profile",
+      "roster_label": "公开现役阵容（艺人官网）",
+      "verified_works": [
+        {
+          "date": "2022-02-22",
+          "title": "AD MARE",
+          "source": "https://www.melon.com/album/detail.htm?albumId=10876078"
+        }
+      ]
     },
     {
       "id": "illit",
@@ -546,9 +565,11 @@
       "generation": 5,
       "sources": [
         "https://beliftlab.com/artist/profile/ILLIT?lang=en",
-        "https://beliftlab.com/artist/discography/ILLIT/8"
+        "https://beliftlab.com/artist/discography/ILLIT/8",
+        "https://en.wikipedia.org/wiki/Illit",
+        "https://weverse.io/illit/notice/17153"
       ],
-      "note": "BELIFT 官方出道日和作品一致。",
+      "note": "2024-03-25 以《SUPER REAL ME》出道，正式出道阵容五人。Youngseo 在出道前已离开预备阵容，不计入正式出道阵容。",
       "profile_key": "illit",
       "bk_key": "아일릿(ILLIT)",
       "existing": {
@@ -559,9 +580,15 @@
           "illit"
         ]
       },
-      "official_roster": [],
-      "roster_source": null,
-      "roster_label": null,
+      "official_roster": [
+        "YUNAH",
+        "MINJU",
+        "MOKA",
+        "WONHEE",
+        "IROHA"
+      ],
+      "roster_source": "https://beliftlab.com/artist/profile/ILLIT?lang=en",
+      "roster_label": "公开现役阵容（艺人官网）",
       "verified_works": []
     },
     {
@@ -2616,6 +2643,52 @@
         "legacy_member_id": "权恩妃@iz*one",
         "relationship": "same_person"
       }
+    },
+    {
+      "id": "day6",
+      "display_name": "DAY6",
+      "aliases": [
+        "데이식스"
+      ],
+      "type": "乐队",
+      "company_credit": "JYP Entertainment",
+      "date": "2015-09-07",
+      "date_precision": "day",
+      "verified_work": "The Day",
+      "gen_scope": "kpop_group",
+      "generation": 3,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Day6",
+        "https://day6.jype.com/discography/t509gr5j",
+        "https://day6.jype.com/profile",
+        "https://world.kbs.co.kr/service/contents_view.htm?board_seq=385755&lang=e&menu_cate=artist"
+      ],
+      "note": "2015-09-07 以《The Day》六人出道；Junhyeok、Jae 的历史团员身份和现役四人名单分列。",
+      "profile_key": "day6",
+      "bk_key": "DAY6",
+      "existing": {
+        "bk": [
+          "DAY6"
+        ],
+        "prof": [
+          "day6"
+        ]
+      },
+      "official_roster": [
+        "SUNGJIN",
+        "Young K",
+        "WONPIL",
+        "DOWOON"
+      ],
+      "roster_source": "https://day6.jype.com/profile",
+      "roster_label": "公开现役阵容（艺人官网）",
+      "verified_works": [
+        {
+          "date": "2015-09-07",
+          "title": "The Day",
+          "source": "https://day6.jype.com/discography/t509gr5j"
+        }
+      ]
     }
   ],
   "duplicate_profiles": [
