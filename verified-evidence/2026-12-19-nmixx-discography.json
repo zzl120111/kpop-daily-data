@@ -1,0 +1,66 @@
+{
+  "schema": "kpulse-catalog-evidence.v1",
+  "reviewed_on": "2026-12-19",
+  "scope": "eight verified Melon release pages and all listed audio tracks; not a complete artist catalog",
+  "artist_id": "nmixx",
+  "artist_indexes": [
+    "https://nmixx.jype.com/discography",
+    "https://music.apple.com/us/artist/nmixx/1600411676"
+  ],
+  "releases": [
+    {
+      "id": "11277698",
+      "title": "A Midsummer NMIXX’s Dream",
+      "source": "https://www.melon.com/album/detail.htm?albumId=11277698",
+      "tracks": 4
+    },
+    {
+      "id": "11377680",
+      "title": "Fe3O4: BREAK",
+      "source": "https://www.melon.com/album/detail.htm?albumId=11377680",
+      "tracks": 7
+    },
+    {
+      "id": "11568571",
+      "title": "Fe3O4: STICK OUT",
+      "source": "https://www.melon.com/album/detail.htm?albumId=11568571",
+      "tracks": 6
+    },
+    {
+      "id": "11726557",
+      "title": "Fe3O4: FORWARD",
+      "source": "https://www.melon.com/album/detail.htm?albumId=11726557",
+      "tracks": 6
+    },
+    {
+      "id": "12149391",
+      "title": "Blue Valentine",
+      "source": "https://www.melon.com/album/detail.htm?albumId=12149391",
+      "tracks": 12
+    },
+    {
+      "id": "13357541",
+      "title": "Heavy Serenade",
+      "source": "https://www.melon.com/album/detail.htm?albumId=13357541",
+      "tracks": 6
+    },
+    {
+      "id": "14801628",
+      "title": "Strange Muse",
+      "source": "https://www.melon.com/album/detail.htm?albumId=14801628",
+      "tracks": 6
+    },
+    {
+      "id": "15241677",
+      "title": "Winter Special Album",
+      "source": "https://www.melon.com/album/detail.htm?albumId=15241677",
+      "tracks": 6
+    }
+  ],
+  "remaining_scope": [
+    "standalone pre-releases and digital singles",
+    "OST and collaborative credits",
+    "Japanese editions",
+    "stores with other master or regional editions"
+  ]
+}

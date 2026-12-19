@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-19",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 22,
-  "track_count": 63,
+  "release_count": 30,
+  "track_count": 116,
   "records": [
     {
       "artist_id": "youra",
@@ -782,6 +782,501 @@
           "credit": "NMIXX",
           "provider_id": "36266619",
           "url": "https://www.melon.com/song/detail.htm?songId=36266619"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "album_title": "A Midsummer NMIXX’s Dream",
+      "release_date": "2023-07-11",
+      "provider": "melon",
+      "provider_release_id": "11277698",
+      "source": "https://www.melon.com/album/detail.htm?albumId=11277698",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "track_number_scope": "provider_list_order",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "Party O'Clock",
+          "credit": "NMIXX",
+          "provider_id": "36582899",
+          "url": "https://www.melon.com/song/detail.htm?songId=36582899"
+        },
+        {
+          "number": 2,
+          "title": "Roller Coaster",
+          "credit": "NMIXX",
+          "provider_id": "36582898",
+          "url": "https://www.melon.com/song/detail.htm?songId=36582898"
+        },
+        {
+          "number": 3,
+          "title": "Party O'Clock (Inst.)",
+          "credit": "NMIXX",
+          "provider_id": "36582900",
+          "url": "https://www.melon.com/song/detail.htm?songId=36582900",
+          "recording_variant": "instrumental"
+        },
+        {
+          "number": 4,
+          "title": "Roller Coaster (Inst.)",
+          "credit": "NMIXX",
+          "provider_id": "36582901",
+          "url": "https://www.melon.com/song/detail.htm?songId=36582901",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "album_title": "Fe3O4: BREAK",
+      "release_date": "2024-01-15",
+      "provider": "melon",
+      "provider_release_id": "11377680",
+      "source": "https://www.melon.com/album/detail.htm?albumId=11377680",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "track_number_scope": "provider_list_order",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "DASH",
+          "credit": "NMIXX",
+          "provider_id": "37120976",
+          "url": "https://www.melon.com/song/detail.htm?songId=37120976"
+        },
+        {
+          "number": 2,
+          "title": "Soñar (Breaker)",
+          "credit": "NMIXX",
+          "provider_id": "37028929",
+          "url": "https://www.melon.com/song/detail.htm?songId=37028929"
+        },
+        {
+          "number": 3,
+          "title": "Run For Roses",
+          "credit": "NMIXX",
+          "provider_id": "37120977",
+          "url": "https://www.melon.com/song/detail.htm?songId=37120977"
+        },
+        {
+          "number": 4,
+          "title": "BOOM",
+          "credit": "NMIXX",
+          "provider_id": "37120978",
+          "url": "https://www.melon.com/song/detail.htm?songId=37120978"
+        },
+        {
+          "number": 5,
+          "title": "Passionfruit",
+          "credit": "NMIXX",
+          "provider_id": "37120979",
+          "url": "https://www.melon.com/song/detail.htm?songId=37120979"
+        },
+        {
+          "number": 6,
+          "title": "XOXO",
+          "credit": "NMIXX",
+          "provider_id": "37120980",
+          "url": "https://www.melon.com/song/detail.htm?songId=37120980"
+        },
+        {
+          "number": 7,
+          "title": "Break The Wall",
+          "credit": "NMIXX",
+          "provider_id": "37120981",
+          "url": "https://www.melon.com/song/detail.htm?songId=37120981"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "album_title": "Fe3O4: STICK OUT",
+      "release_date": "2024-08-19",
+      "provider": "melon",
+      "provider_release_id": "11568571",
+      "source": "https://www.melon.com/album/detail.htm?albumId=11568571",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "track_number_scope": "provider_list_order",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "별별별 (See that?)",
+          "credit": "NMIXX",
+          "provider_id": "37900204",
+          "url": "https://www.melon.com/song/detail.htm?songId=37900204"
+        },
+        {
+          "number": 2,
+          "title": "SICKUHH (Feat. Kid Milli)",
+          "credit": "NMIXX",
+          "provider_id": "37900205",
+          "url": "https://www.melon.com/song/detail.htm?songId=37900205"
+        },
+        {
+          "number": 3,
+          "title": "Red light sign, but we go",
+          "credit": "NMIXX",
+          "provider_id": "37900206",
+          "url": "https://www.melon.com/song/detail.htm?songId=37900206"
+        },
+        {
+          "number": 4,
+          "title": "BEAT BEAT",
+          "credit": "NMIXX",
+          "provider_id": "37900207",
+          "url": "https://www.melon.com/song/detail.htm?songId=37900207"
+        },
+        {
+          "number": 5,
+          "title": "Moving On",
+          "credit": "NMIXX",
+          "provider_id": "37900208",
+          "url": "https://www.melon.com/song/detail.htm?songId=37900208"
+        },
+        {
+          "number": 6,
+          "title": "Love Is Lonely",
+          "credit": "NMIXX",
+          "provider_id": "37900209",
+          "url": "https://www.melon.com/song/detail.htm?songId=37900209"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "album_title": "Fe3O4: FORWARD",
+      "release_date": "2025-03-17",
+      "provider": "melon",
+      "provider_release_id": "11726557",
+      "source": "https://www.melon.com/album/detail.htm?albumId=11726557",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "track_number_scope": "provider_list_order",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "High Horse",
+          "credit": "NMIXX",
+          "provider_id": "38609054",
+          "url": "https://www.melon.com/song/detail.htm?songId=38609054"
+        },
+        {
+          "number": 2,
+          "title": "KNOW ABOUT ME",
+          "credit": "NMIXX",
+          "provider_id": "38667195",
+          "url": "https://www.melon.com/song/detail.htm?songId=38667195"
+        },
+        {
+          "number": 3,
+          "title": "Slingshot (<★)",
+          "credit": "NMIXX",
+          "provider_id": "38667196",
+          "url": "https://www.melon.com/song/detail.htm?songId=38667196"
+        },
+        {
+          "number": 4,
+          "title": "Golden Recipe",
+          "credit": "NMIXX",
+          "provider_id": "38667197",
+          "url": "https://www.melon.com/song/detail.htm?songId=38667197"
+        },
+        {
+          "number": 5,
+          "title": "Papillon",
+          "credit": "NMIXX",
+          "provider_id": "38667198",
+          "url": "https://www.melon.com/song/detail.htm?songId=38667198"
+        },
+        {
+          "number": 6,
+          "title": "Ocean",
+          "credit": "NMIXX",
+          "provider_id": "38667200",
+          "url": "https://www.melon.com/song/detail.htm?songId=38667200"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "album_title": "Blue Valentine",
+      "release_date": "2025-10-13",
+      "provider": "melon",
+      "provider_release_id": "12149391",
+      "source": "https://www.melon.com/album/detail.htm?albumId=12149391",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "track_number_scope": "provider_list_order",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "Blue Valentine",
+          "credit": "NMIXX",
+          "provider_id": "600243411",
+          "url": "https://www.melon.com/song/detail.htm?songId=600243411"
+        },
+        {
+          "number": 2,
+          "title": "SPINNIN′ ON IT",
+          "credit": "NMIXX",
+          "provider_id": "600243412",
+          "url": "https://www.melon.com/song/detail.htm?songId=600243412"
+        },
+        {
+          "number": 3,
+          "title": "Phoenix",
+          "credit": "NMIXX",
+          "provider_id": "600243413",
+          "url": "https://www.melon.com/song/detail.htm?songId=600243413"
+        },
+        {
+          "number": 4,
+          "title": "Reality Hurts",
+          "credit": "NMIXX",
+          "provider_id": "600243414",
+          "url": "https://www.melon.com/song/detail.htm?songId=600243414"
+        },
+        {
+          "number": 5,
+          "title": "RICO",
+          "credit": "NMIXX",
+          "provider_id": "600243415",
+          "url": "https://www.melon.com/song/detail.htm?songId=600243415"
+        },
+        {
+          "number": 6,
+          "title": "Game Face",
+          "credit": "NMIXX",
+          "provider_id": "600243416",
+          "url": "https://www.melon.com/song/detail.htm?songId=600243416"
+        },
+        {
+          "number": 7,
+          "title": "PODIUM",
+          "credit": "NMIXX",
+          "provider_id": "600243417",
+          "url": "https://www.melon.com/song/detail.htm?songId=600243417"
+        },
+        {
+          "number": 8,
+          "title": "Crush On You",
+          "credit": "NMIXX",
+          "provider_id": "600243418",
+          "url": "https://www.melon.com/song/detail.htm?songId=600243418"
+        },
+        {
+          "number": 9,
+          "title": "ADORE U",
+          "credit": "NMIXX",
+          "provider_id": "600243419",
+          "url": "https://www.melon.com/song/detail.htm?songId=600243419"
+        },
+        {
+          "number": 10,
+          "title": "Shape of Love",
+          "credit": "NMIXX",
+          "provider_id": "600243420",
+          "url": "https://www.melon.com/song/detail.htm?songId=600243420"
+        },
+        {
+          "number": 11,
+          "title": "O.O Part 1 (Baila)",
+          "credit": "NMIXX",
+          "provider_id": "600243421",
+          "url": "https://www.melon.com/song/detail.htm?songId=600243421"
+        },
+        {
+          "number": 12,
+          "title": "O.O Part 2 (Superhero)",
+          "credit": "NMIXX",
+          "provider_id": "600243422",
+          "url": "https://www.melon.com/song/detail.htm?songId=600243422"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "album_title": "Heavy Serenade",
+      "release_date": "2026-05-11",
+      "provider": "melon",
+      "provider_release_id": "13357541",
+      "source": "https://www.melon.com/album/detail.htm?albumId=13357541",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "track_number_scope": "provider_list_order",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "Crescendo",
+          "credit": "NMIXX",
+          "provider_id": "601879406",
+          "url": "https://www.melon.com/song/detail.htm?songId=601879406"
+        },
+        {
+          "number": 2,
+          "title": "Heavy Serenade",
+          "credit": "NMIXX",
+          "provider_id": "601879407",
+          "url": "https://www.melon.com/song/detail.htm?songId=601879407"
+        },
+        {
+          "number": 3,
+          "title": "IDESERVEIT",
+          "credit": "NMIXX",
+          "provider_id": "601879408",
+          "url": "https://www.melon.com/song/detail.htm?songId=601879408"
+        },
+        {
+          "number": 4,
+          "title": "Different Girl",
+          "credit": "NMIXX",
+          "provider_id": "601879409",
+          "url": "https://www.melon.com/song/detail.htm?songId=601879409"
+        },
+        {
+          "number": 5,
+          "title": "Superior",
+          "credit": "NMIXX",
+          "provider_id": "601879410",
+          "url": "https://www.melon.com/song/detail.htm?songId=601879410"
+        },
+        {
+          "number": 6,
+          "title": "LOUD",
+          "credit": "NMIXX",
+          "provider_id": "601879411",
+          "url": "https://www.melon.com/song/detail.htm?songId=601879411"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "album_title": "Strange Muse",
+      "release_date": "2026-10-19",
+      "provider": "melon",
+      "provider_release_id": "14801628",
+      "source": "https://www.melon.com/album/detail.htm?albumId=14801628",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "track_number_scope": "provider_list_order",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "긴 소원 (Birthday Wish)",
+          "credit": "NMIXX",
+          "provider_id": "603442244",
+          "url": "https://www.melon.com/song/detail.htm?songId=603442244"
+        },
+        {
+          "number": 2,
+          "title": "Kerosene",
+          "credit": "NMIXX",
+          "provider_id": "603442245",
+          "url": "https://www.melon.com/song/detail.htm?songId=603442245"
+        },
+        {
+          "number": 3,
+          "title": "RudE TaLK",
+          "credit": "NMIXX",
+          "provider_id": "603442246",
+          "url": "https://www.melon.com/song/detail.htm?songId=603442246"
+        },
+        {
+          "number": 4,
+          "title": "너는 달 (Sing to the Moon) (LILY, HAEWON)",
+          "credit": "NMIXX",
+          "provider_id": "603442247",
+          "url": "https://www.melon.com/song/detail.htm?songId=603442247",
+          "additional_performers": [
+            "LILY",
+            "HAEWON"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Hot ’n Unbothered (SULLYOON, BAE)",
+          "credit": "NMIXX",
+          "provider_id": "603442248",
+          "url": "https://www.melon.com/song/detail.htm?songId=603442248",
+          "additional_performers": [
+            "SULLYOON",
+            "BAE"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "휙 (WHIP) (JIWOO, KYUJIN)",
+          "credit": "NMIXX",
+          "provider_id": "603442249",
+          "url": "https://www.melon.com/song/detail.htm?songId=603442249",
+          "additional_performers": [
+            "JIWOO",
+            "KYUJIN"
+          ]
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "album_title": "Winter Special Album",
+      "release_date": "2026-12-07",
+      "provider": "melon",
+      "provider_release_id": "15241677",
+      "source": "https://www.melon.com/album/detail.htm?albumId=15241677",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "track_number_scope": "provider_list_order",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "O.O (Reboot Ver.)",
+          "credit": "NMIXX",
+          "provider_id": "604190590",
+          "url": "https://www.melon.com/song/detail.htm?songId=604190590",
+          "recording_variant": "reboot"
+        },
+        {
+          "number": 2,
+          "title": "占 (TANK) (Reboot Ver.)",
+          "credit": "NMIXX",
+          "provider_id": "604190591",
+          "url": "https://www.melon.com/song/detail.htm?songId=604190591",
+          "recording_variant": "reboot"
+        },
+        {
+          "number": 3,
+          "title": "DICE (Reboot Ver.)",
+          "credit": "NMIXX",
+          "provider_id": "604190592",
+          "url": "https://www.melon.com/song/detail.htm?songId=604190592",
+          "recording_variant": "reboot"
+        },
+        {
+          "number": 4,
+          "title": "COOL (Your rainbow) (Reboot Ver.)",
+          "credit": "NMIXX",
+          "provider_id": "604190593",
+          "url": "https://www.melon.com/song/detail.htm?songId=604190593",
+          "recording_variant": "reboot"
+        },
+        {
+          "number": 5,
+          "title": "Funky Glitter Christmas (Reboot Ver.)",
+          "credit": "NMIXX",
+          "provider_id": "604190594",
+          "url": "https://www.melon.com/song/detail.htm?songId=604190594",
+          "recording_variant": "reboot"
+        },
+        {
+          "number": 6,
+          "title": "Funky Glitter Christmas (Band Ver.)",
+          "credit": "NMIXX",
+          "provider_id": "604190595",
+          "url": "https://www.melon.com/song/detail.htm?songId=604190595",
+          "recording_variant": "band"
         }
       ]
     }
