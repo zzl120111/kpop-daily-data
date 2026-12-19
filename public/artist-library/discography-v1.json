@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-19",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 161,
-  "track_count": 431,
+  "release_count": 176,
+  "track_count": 484,
   "records": [
     {
       "artist_id": "youra",
@@ -5978,6 +5978,670 @@
           "url": "https://music.apple.com/us/song/6804537674"
         }
       ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "Yves",
+      "credit_scope": "lead",
+      "album_title": "LOOP - EP",
+      "release_date": "2024-05-29",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1748507366",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1748507366",
+      "rights_credit": "2024 ℗ 2024 PAIX PER MIL",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "DIORAMA",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1748507367",
+          "url": "https://music.apple.com/us/song/1748507367"
+        },
+        {
+          "title": "LOOP (feat. Lil Cherry)",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1748507368",
+          "url": "https://music.apple.com/us/song/1748507368"
+        },
+        {
+          "title": "Afterglow",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1748507369",
+          "url": "https://music.apple.com/us/song/1748507369"
+        },
+        {
+          "title": "Goldfish",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1748507370",
+          "url": "https://music.apple.com/us/song/1748507370"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "Yves",
+      "credit_scope": "lead",
+      "album_title": "I Did - EP",
+      "release_date": "2024-11-14",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1778272205",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1778272205",
+      "rights_credit": "℗ 2024 PAIX PER MIL",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Viola",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1778272209",
+          "url": "https://music.apple.com/us/song/1778272209"
+        },
+        {
+          "title": "Hashtag",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1778272211",
+          "url": "https://music.apple.com/us/song/1778272211"
+        },
+        {
+          "title": "Gone Girl",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1778272212",
+          "url": "https://music.apple.com/us/song/1778272212"
+        },
+        {
+          "title": "Tik Tok",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1778272215",
+          "url": "https://music.apple.com/us/song/1778272215"
+        },
+        {
+          "title": "DIM",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1778272217",
+          "url": "https://music.apple.com/us/song/1778272217"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "Yves",
+      "credit_scope": "lead",
+      "album_title": "NAIL - EP",
+      "release_date": "2026-04-17",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1889820949",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1889820949",
+      "rights_credit": "℗ 2026 PAIX PER MIL",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "It",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1889821147",
+          "url": "https://music.apple.com/us/song/1889821147"
+        },
+        {
+          "title": "HALO",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1889821148",
+          "url": "https://music.apple.com/us/song/1889821148"
+        },
+        {
+          "title": "NAIL (feat. Lolo Zouaï)",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1889821149",
+          "url": "https://music.apple.com/us/song/1889821149"
+        },
+        {
+          "title": "Break it (feat. Lexie Liu)",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1889821152",
+          "url": "https://music.apple.com/us/song/1889821152"
+        },
+        {
+          "title": "birth",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1889821155",
+          "url": "https://music.apple.com/us/song/1889821155"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "Yves",
+      "credit_scope": "lead",
+      "album_title": "Soft Error - EP",
+      "release_date": "2025-08-07",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1827426894",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1827426894",
+      "rights_credit": "℗ 2025 PAIX PER MIL",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "White cat",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1827426896",
+          "url": "https://music.apple.com/us/song/1827426896"
+        },
+        {
+          "title": "Soap (feat. PinkPantheress)",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1827426899",
+          "url": "https://music.apple.com/us/song/1827426899"
+        },
+        {
+          "title": "Aibo (feat. Bratty)",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1827426902",
+          "url": "https://music.apple.com/us/song/1827426902"
+        },
+        {
+          "title": "Do you feel it like i touch",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1827426904",
+          "url": "https://music.apple.com/us/song/1827426904"
+        },
+        {
+          "title": "Study",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1827426908",
+          "url": "https://music.apple.com/us/song/1827426908"
+        },
+        {
+          "title": "mom",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1827426914",
+          "url": "https://music.apple.com/us/song/1827426914"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "Yves",
+      "credit_scope": "lead",
+      "album_title": "Cute & Anxiety - EP",
+      "release_date": "2026-11-20",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6822634780",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6822634780",
+      "rights_credit": "℗ 2026 PAIX PER MIL",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Too Much (feat.  AKRIILA)",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6822634784",
+          "url": "https://music.apple.com/us/song/6822634784"
+        },
+        {
+          "title": "Polaroid",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6822634785",
+          "url": "https://music.apple.com/us/song/6822634785"
+        },
+        {
+          "title": "Hysteric",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "6822634787",
+          "url": "https://music.apple.com/us/song/6822634787"
+        },
+        {
+          "title": "Bat",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "6822634791",
+          "url": "https://music.apple.com/us/song/6822634791"
+        },
+        {
+          "title": "Adam",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "6822634794",
+          "url": "https://music.apple.com/us/song/6822634794"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "Yves",
+      "credit_scope": "lead",
+      "album_title": "I Did: Bloom (Deluxe)",
+      "release_date": "2025-01-17",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1789315053",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1789315053",
+      "rights_credit": "℗ 2025 PAIX PER MIL",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Viola",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1789315279",
+          "url": "https://music.apple.com/us/song/1789315279"
+        },
+        {
+          "title": "Hashtag",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1789315285",
+          "url": "https://music.apple.com/us/song/1789315285"
+        },
+        {
+          "title": "Gone Girl",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1789315286",
+          "url": "https://music.apple.com/us/song/1789315286"
+        },
+        {
+          "title": "Tik Tok",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1789315290",
+          "url": "https://music.apple.com/us/song/1789315290"
+        },
+        {
+          "title": "DIM",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1789315294",
+          "url": "https://music.apple.com/us/song/1789315294"
+        },
+        {
+          "title": "BIRD",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1789315305",
+          "url": "https://music.apple.com/us/song/1789315305"
+        },
+        {
+          "title": "See you in hell",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "1789315519",
+          "url": "https://music.apple.com/us/song/1789315519"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "Yves",
+      "credit_scope": "lead",
+      "album_title": "Tik Tok - Single",
+      "release_date": "2024-08-30",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1764038250",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1764038250",
+      "rights_credit": "℗ 2024 PAIX PER MIL",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Tik Tok",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1764038316",
+          "url": "https://music.apple.com/us/song/1764038316"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "Yves",
+      "credit_scope": "lead",
+      "album_title": "Soft Error : X",
+      "release_date": "2025-10-15",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1843833267",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1843833267",
+      "rights_credit": "℗ 2025 PAIX PER MIL",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Ex Machina",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1843833521",
+          "url": "https://music.apple.com/us/song/1843833521"
+        },
+        {
+          "title": "White cat",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1843833524",
+          "url": "https://music.apple.com/us/song/1843833524"
+        },
+        {
+          "title": "Soap (feat. PinkPantheress)",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1843833561",
+          "url": "https://music.apple.com/us/song/1843833561"
+        },
+        {
+          "title": "Aibo (feat. Bratty)",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1843833562",
+          "url": "https://music.apple.com/us/song/1843833562"
+        },
+        {
+          "title": "Do you feel it like i touch",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1843833569",
+          "url": "https://music.apple.com/us/song/1843833569"
+        },
+        {
+          "title": "Study",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1843833572",
+          "url": "https://music.apple.com/us/song/1843833572"
+        },
+        {
+          "title": "mom",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "1843833574",
+          "url": "https://music.apple.com/us/song/1843833574"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "Yves",
+      "credit_scope": "lead",
+      "album_title": "Hysteric / Adam - Single",
+      "release_date": "2026-10-27",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6822622257",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6822622257",
+      "rights_credit": "℗ 2026 PAIX PER MIL",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Hysteric",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6822622604",
+          "url": "https://music.apple.com/us/song/6822622604"
+        },
+        {
+          "title": "Adam",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6822622607",
+          "url": "https://music.apple.com/us/song/6822622607"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "Lexie Liu, Yves, BAYLI & Isabella Lovestory",
+      "credit_scope": "joint_release",
+      "album_title": "POP GIRLS CLUB - Single",
+      "release_date": "2026-07-22",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6769395744",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6769395744",
+      "rights_credit": "℗ 2026 NIXIE MUSIC, under exclusive license to PLATOON LTD",
+      "coverage": "verified_artist_credited_tracks_within_release",
+      "tracks": [
+        {
+          "title": "POP GIRL (with Yves)",
+          "credit": "Lexie Liu & Yves",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6769395745",
+          "url": "https://music.apple.com/us/song/6769395745"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "Yves",
+      "credit_scope": "lead",
+      "album_title": "DIM ∞ - EP",
+      "release_date": "2025-04-01",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1805150896",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1805150896",
+      "rights_credit": "℗ 2025 PAIX PER MIL",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "DIM",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1805151096",
+          "url": "https://music.apple.com/us/song/1805151096"
+        },
+        {
+          "title": "DIM (Nostalgic Edit)",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1805151108",
+          "url": "https://music.apple.com/us/song/1805151108"
+        },
+        {
+          "title": "DIM (Slowed)",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1805151234",
+          "url": "https://music.apple.com/us/song/1805151234"
+        },
+        {
+          "title": "DIM (Sped Up)",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1805151238",
+          "url": "https://music.apple.com/us/song/1805151238"
+        },
+        {
+          "title": "DIM (Fade)",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1805151244",
+          "url": "https://music.apple.com/us/song/1805151244"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "Yves",
+      "credit_scope": "lead",
+      "album_title": "Missing Crown Prince (Original Television Soundtrack) Pt. 3 - Breath - Single",
+      "release_date": "2024-05-18",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1746668850",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1746668850",
+      "rights_credit": "℗ 2024 MUSIC&NEW",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Breath",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1746668859",
+          "url": "https://music.apple.com/us/song/1746668859"
+        },
+        {
+          "title": "Breath (Instrumental)",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1746669145",
+          "url": "https://music.apple.com/us/song/1746669145"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "Yves",
+      "credit_scope": "lead",
+      "album_title": "White cat - Single",
+      "release_date": "2025-07-24",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1826115985",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1826115985",
+      "rights_credit": "℗ 2025 PAIX PER MIL",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "White cat",
+          "credit": "Yves",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1826115986",
+          "url": "https://music.apple.com/us/song/1826115986"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "blah",
+      "credit_scope": "featured",
+      "album_title": "Falling for You (feat. Yves) - Single",
+      "release_date": "2025-12-19",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1861369648",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1861369648",
+      "rights_credit": "℗ 2025 PAIX PER MIL",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Falling for You (feat. Yves)",
+          "credit": "blah",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1861369651",
+          "url": "https://music.apple.com/us/song/1861369651"
+        }
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "artist_credit": "PinkPantheress",
+      "credit_scope": "featured",
+      "album_title": "Fancy Some More?",
+      "release_date": "2025-10-10",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1843595790",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1843595790",
+      "rights_credit": null,
+      "coverage": "verified_artist_credited_tracks_within_release",
+      "tracks": [
+        {
+          "title": "Stars (with Yves)",
+          "credit": "PinkPantheress",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1843595803",
+          "url": "https://music.apple.com/us/song/1843595803"
+        }
+      ]
     }
   ],
   "artist_catalog_checks": [
@@ -6210,6 +6874,36 @@
         "other storefronts",
         "music videos",
         "group releases"
+      ]
+    },
+    {
+      "artist_id": "yves",
+      "provider": "apple_music",
+      "storefront": "US",
+      "provider_artist_id": "1587146428",
+      "catalog_source": "https://music.apple.com/us/artist/yves/1587146428",
+      "checked_on": "2026-12-19",
+      "coverage": "all_lead_artist_albums_returned_in_this_storefront",
+      "release_ids": [
+        "1748507366",
+        "1778272205",
+        "1889820949",
+        "1827426894",
+        "6822634780",
+        "1789315053",
+        "1764038250",
+        "1843833267",
+        "6822622257",
+        "1805150896",
+        "1746668850",
+        "1826115985"
+      ],
+      "release_versions": 12,
+      "track_versions": 50,
+      "exclusions": [
+        "unlisted credits or other storefronts",
+        "LOONA and subunit catalogue",
+        "music videos and physical-only editions"
       ]
     }
   ]

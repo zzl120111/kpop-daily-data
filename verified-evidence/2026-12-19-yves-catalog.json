@@ -1,0 +1,157 @@
+{
+  "schema": "kpulse-artist-discography-verification.v1",
+  "checked_on": "2026-12-19",
+  "artist": {
+    "id": "yves",
+    "display_name": "Yves",
+    "aliases": [
+      "이브"
+    ],
+    "type": "个人歌手",
+    "company_credit": "PAIX PER MIL",
+    "date": "2024-05-29",
+    "date_precision": "release",
+    "verified_work": "LOOP",
+    "gen_scope": "individual_artist",
+    "generation": null,
+    "sources": [
+      "https://www.paixpermil.com/kr/management/yves/",
+      "https://www.paixpermil.com/en/releases",
+      "https://music.apple.com/us/artist/yves/1587146428",
+      "https://music.apple.com/us/album/loop-ep/1748507366",
+      "https://music.apple.com/us/album/yves-single/1317708847",
+      "https://axis.wmg.com/h/sellsheets/ADA_82324_83024.pdf#page=7"
+    ],
+    "note": "日期指 PAIX PER MIL 个人首张 EP 的数字发行，不覆盖 2017 年 LOONA 企划同名先行单曲；不与 Yves V 等相似署名合并。",
+    "profile_key": "yves",
+    "bk_key": "Yves",
+    "existing": {
+      "bk": [],
+      "prof": []
+    },
+    "official_roster": [],
+    "verified_works": [
+      {
+        "date": "2024-05-29",
+        "title": "LOOP",
+        "source": "https://music.apple.com/us/album/loop-ep/1748507366"
+      }
+    ]
+  },
+  "artist_index": "https://itunes.apple.com/lookup?id=1587146428&entity=album&limit=200&country=us",
+  "storefront": "US",
+  "checks": [
+    {
+      "release_id": "1748507366",
+      "provider_listed_tracks": 4,
+      "yves_credited_tracks": 4,
+      "scope": "lead",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "1778272205",
+      "provider_listed_tracks": 5,
+      "yves_credited_tracks": 5,
+      "scope": "lead",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "1889820949",
+      "provider_listed_tracks": 5,
+      "yves_credited_tracks": 5,
+      "scope": "lead",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "1827426894",
+      "provider_listed_tracks": 6,
+      "yves_credited_tracks": 6,
+      "scope": "lead",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "6822634780",
+      "provider_listed_tracks": 5,
+      "yves_credited_tracks": 5,
+      "scope": "lead",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "1789315053",
+      "provider_listed_tracks": 7,
+      "yves_credited_tracks": 7,
+      "scope": "lead",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "1764038250",
+      "provider_listed_tracks": 1,
+      "yves_credited_tracks": 1,
+      "scope": "lead",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "1843833267",
+      "provider_listed_tracks": 7,
+      "yves_credited_tracks": 7,
+      "scope": "lead",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "6822622257",
+      "provider_listed_tracks": 2,
+      "yves_credited_tracks": 2,
+      "scope": "lead",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "6769395744",
+      "provider_listed_tracks": 2,
+      "yves_credited_tracks": 1,
+      "scope": "joint_release",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "1805150896",
+      "provider_listed_tracks": 5,
+      "yves_credited_tracks": 5,
+      "scope": "lead",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "1746668850",
+      "provider_listed_tracks": 2,
+      "yves_credited_tracks": 2,
+      "scope": "lead",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "1826115985",
+      "provider_listed_tracks": 1,
+      "yves_credited_tracks": 1,
+      "scope": "lead",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "1861369648",
+      "provider_listed_tracks": 1,
+      "yves_credited_tracks": 1,
+      "scope": "featured",
+      "found_via": "artist_index"
+    },
+    {
+      "release_id": "1843595790",
+      "provider_listed_tracks": 12,
+      "yves_credited_tracks": 1,
+      "scope": "featured",
+      "found_via": "separate_track_lookup"
+    }
+  ],
+  "added_editions": 15,
+  "added_track_appearances": 53,
+  "notes": [
+    "Apple US listings are edition/track appearances, not unique compositions. The Soft Error and Soft Error : X editions share tracks and remain separate.",
+    "POP GIRLS CLUB and Fancy Some More? only include the recordings with Yves credits, not the whole albums.",
+    "The 2017 Yves single sits under LOONA's provider credit; not included or reassigned in this batch."
+  ]
+}

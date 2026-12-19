@@ -2689,6 +2689,43 @@
           "source": "https://day6.jype.com/discography/t509gr5j"
         }
       ]
+    },
+    {
+      "id": "yves",
+      "display_name": "Yves",
+      "aliases": [
+        "이브"
+      ],
+      "type": "个人歌手",
+      "company_credit": "PAIX PER MIL",
+      "date": "2024-05-29",
+      "date_precision": "release",
+      "verified_work": "LOOP",
+      "gen_scope": "individual_artist",
+      "generation": null,
+      "sources": [
+        "https://www.paixpermil.com/kr/management/yves/",
+        "https://www.paixpermil.com/en/releases",
+        "https://music.apple.com/us/artist/yves/1587146428",
+        "https://music.apple.com/us/album/loop-ep/1748507366",
+        "https://music.apple.com/us/album/yves-single/1317708847",
+        "https://axis.wmg.com/h/sellsheets/ADA_82324_83024.pdf#page=7"
+      ],
+      "note": "日期指 PAIX PER MIL 个人首张 EP 的数字发行，不覆盖 2017 年 LOONA 企划同名先行单曲；不与 Yves V 等相似署名合并。",
+      "profile_key": "yves",
+      "bk_key": "Yves",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "verified_works": [
+        {
+          "date": "2024-05-29",
+          "title": "LOOP",
+          "source": "https://music.apple.com/us/album/loop-ep/1748507366"
+        }
+      ]
     }
   ],
   "duplicate_profiles": [
