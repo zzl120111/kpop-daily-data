@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-19",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 19,
-  "track_count": 49,
+  "release_count": 22,
+  "track_count": 63,
   "records": [
     {
       "artist_id": "youra",
@@ -641,6 +641,147 @@
           "credit": "A2O, A2O LITE",
           "provider_id": "603382333",
           "url": "https://www.melon.com/song/detail.htm?songId=603382333"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "album_title": "AD MARE",
+      "release_date": "2022-02-22",
+      "provider": "melon",
+      "provider_release_id": "10876078",
+      "source": "https://www.melon.com/album/detail.htm?albumId=10876078",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "track_number_scope": "provider_list_order",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "占 (TANK)",
+          "credit": "NMIXX",
+          "provider_id": "34677111",
+          "url": "https://www.melon.com/song/detail.htm?songId=34677111"
+        },
+        {
+          "number": 2,
+          "title": "O.O",
+          "credit": "NMIXX",
+          "provider_id": "34677112",
+          "url": "https://www.melon.com/song/detail.htm?songId=34677112"
+        },
+        {
+          "number": 3,
+          "title": "占 (TANK) (Inst.)",
+          "credit": "NMIXX",
+          "provider_id": "34677113",
+          "url": "https://www.melon.com/song/detail.htm?songId=34677113",
+          "recording_variant": "instrumental"
+        },
+        {
+          "number": 4,
+          "title": "O.O (Inst.)",
+          "credit": "NMIXX",
+          "provider_id": "34677114",
+          "url": "https://www.melon.com/song/detail.htm?songId=34677114",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "album_title": "ENTWURF",
+      "release_date": "2022-09-19",
+      "provider": "melon",
+      "provider_release_id": "11057553",
+      "source": "https://www.melon.com/album/detail.htm?albumId=11057553",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "track_number_scope": "provider_list_order",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "DICE",
+          "credit": "NMIXX",
+          "provider_id": "35643842",
+          "url": "https://www.melon.com/song/detail.htm?songId=35643842"
+        },
+        {
+          "number": 2,
+          "title": "COOL (Your rainbow)",
+          "credit": "NMIXX",
+          "provider_id": "35643843",
+          "url": "https://www.melon.com/song/detail.htm?songId=35643843"
+        },
+        {
+          "number": 3,
+          "title": "DICE (Inst.)",
+          "credit": "NMIXX",
+          "provider_id": "35643844",
+          "url": "https://www.melon.com/song/detail.htm?songId=35643844",
+          "recording_variant": "instrumental"
+        },
+        {
+          "number": 4,
+          "title": "COOL (Your rainbow) (Inst.)",
+          "credit": "NMIXX",
+          "provider_id": "35643845",
+          "url": "https://www.melon.com/song/detail.htm?songId=35643845",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "nmixx",
+      "artist_credit": "NMIXX",
+      "album_title": "expérgo",
+      "release_date": "2023-03-20",
+      "provider": "melon",
+      "provider_release_id": "11201031",
+      "source": "https://www.melon.com/album/detail.htm?albumId=11201031",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "track_number_scope": "provider_list_order",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "Young, Dumb, Stupid",
+          "credit": "NMIXX",
+          "provider_id": "36266614",
+          "url": "https://www.melon.com/song/detail.htm?songId=36266614"
+        },
+        {
+          "number": 2,
+          "title": "Love Me Like This",
+          "credit": "NMIXX",
+          "provider_id": "36266615",
+          "url": "https://www.melon.com/song/detail.htm?songId=36266615"
+        },
+        {
+          "number": 3,
+          "title": "PAXXWORD",
+          "credit": "NMIXX",
+          "provider_id": "36266616",
+          "url": "https://www.melon.com/song/detail.htm?songId=36266616"
+        },
+        {
+          "number": 4,
+          "title": "Just Did It",
+          "credit": "NMIXX",
+          "provider_id": "36266617",
+          "url": "https://www.melon.com/song/detail.htm?songId=36266617"
+        },
+        {
+          "number": 5,
+          "title": "My Gosh",
+          "credit": "NMIXX",
+          "provider_id": "36266618",
+          "url": "https://www.melon.com/song/detail.htm?songId=36266618"
+        },
+        {
+          "number": 6,
+          "title": "HOME",
+          "credit": "NMIXX",
+          "provider_id": "36266619",
+          "url": "https://www.melon.com/song/detail.htm?songId=36266619"
         }
       ]
     }
