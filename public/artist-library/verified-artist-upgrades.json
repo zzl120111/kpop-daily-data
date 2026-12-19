@@ -2008,6 +2008,57 @@
           "source": "https://music.apple.com/us/album/sequence-01-curiosity-ep/1895917256"
         }
       ]
+    },
+    {
+      "id": "hype-princess",
+      "display_name": "H//PE Princess",
+      "aliases": [
+        "하입프린세스",
+        "ハイププリンセス"
+      ],
+      "type": "女团",
+      "company_credit": "Chapter-I",
+      "date": "2026-05-27",
+      "date_precision": "day",
+      "verified_work": "17.7",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://uxn-front.cjenm.com/en/news/hiphop-group-hpe-princess-signs-with-warner-music-group/",
+        "https://www.hiipeprincess.jp/pages/profile",
+        "https://wmg.jp/hiipe-princess/discography/33005",
+        "https://wmg.jp/hiipe-princess/news/108251"
+      ],
+      "note": "日韩联合选秀团体，曲风以嘻哈为主。Chapter-I 与 Amoeba Culture 负责韩国管理；Warner Music Group 负责日本活动与亚洲拓展。代际采用本库规则，不是官方代际。",
+      "profile_key": "hype-princess",
+      "bk_key": "H//PE Princess",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [
+        "COCO",
+        "YSY",
+        "YUJU",
+        "DOI",
+        "RINO",
+        "NIKO",
+        "SUJIN"
+      ],
+      "roster_source": "https://www.hiipeprincess.jp/pages/profile",
+      "roster_label": "公开阵容（团体官网）",
+      "verified_works": [
+        {
+          "date": "2026-05-27",
+          "title": "17.7",
+          "source": "https://wmg.jp/hiipe-princess/discography/33005"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "ARCH//PE 365 (Selected Edition)",
+          "source": "https://music.apple.com/us/album/arch-pe-365-selected-edition-ep/6846971651"
+        }
+      ]
     }
   ],
   "duplicate_profiles": [

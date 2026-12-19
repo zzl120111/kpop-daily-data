@@ -1,0 +1,155 @@
+{
+  "schema": "kpulse-artist-addition-evidence.v1",
+  "group": {
+    "id": "hype-princess",
+    "display_name": "H//PE Princess",
+    "aliases": [
+      "하입프린세스",
+      "ハイププリンセス"
+    ],
+    "type": "女团",
+    "company_credit": "Chapter-I",
+    "date": "2026-05-27",
+    "date_precision": "day",
+    "verified_work": "17.7",
+    "gen_scope": "kpop_group",
+    "generation": 5,
+    "sources": [
+      "https://uxn-front.cjenm.com/en/news/hiphop-group-hpe-princess-signs-with-warner-music-group/",
+      "https://www.hiipeprincess.jp/pages/profile",
+      "https://wmg.jp/hiipe-princess/discography/33005",
+      "https://wmg.jp/hiipe-princess/news/108251"
+    ],
+    "note": "日韩联合选秀团体，曲风以嘻哈为主。Chapter-I 与 Amoeba Culture 负责韩国管理；Warner Music Group 负责日本活动与亚洲拓展。代际采用本库规则，不是官方代际。",
+    "profile_key": "hype-princess",
+    "bk_key": "H//PE Princess",
+    "existing": {
+      "bk": [],
+      "prof": []
+    },
+    "official_roster": [
+      "COCO",
+      "YSY",
+      "YUJU",
+      "DOI",
+      "RINO",
+      "NIKO",
+      "SUJIN"
+    ],
+    "roster_source": "https://www.hiipeprincess.jp/pages/profile",
+    "roster_label": "公开阵容（团体官网）",
+    "verified_works": [
+      {
+        "date": "2026-05-27",
+        "title": "17.7",
+        "source": "https://wmg.jp/hiipe-princess/discography/33005"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "ARCH//PE 365 (Selected Edition)",
+        "source": "https://music.apple.com/us/album/arch-pe-365-selected-edition-ep/6846971651"
+      }
+    ]
+  },
+  "members": [
+    {
+      "id": "hype-princess-coco",
+      "group_id": "hype-princess",
+      "group": "H//PE Princess",
+      "stage": "COCO",
+      "native": null,
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "CJ ENM",
+      "source": "https://uxn-front.cjenm.com/en/news/hiphop-group-hpe-princess-signs-with-warner-music-group/",
+      "aliases": [
+        "ココ"
+      ]
+    },
+    {
+      "id": "hype-princess-ysy",
+      "group_id": "hype-princess",
+      "group": "H//PE Princess",
+      "stage": "YSY",
+      "native": null,
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "CJ ENM",
+      "source": "https://uxn-front.cjenm.com/en/news/hiphop-group-hpe-princess-signs-with-warner-music-group/",
+      "aliases": []
+    },
+    {
+      "id": "hype-princess-yuju",
+      "group_id": "hype-princess",
+      "group": "H//PE Princess",
+      "stage": "YUJU",
+      "native": null,
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "CJ ENM",
+      "source": "https://uxn-front.cjenm.com/en/news/hiphop-group-hpe-princess-signs-with-warner-music-group/",
+      "aliases": [
+        "ユジュ"
+      ]
+    },
+    {
+      "id": "hype-princess-doi",
+      "group_id": "hype-princess",
+      "group": "H//PE Princess",
+      "stage": "DOI",
+      "native": null,
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "CJ ENM",
+      "source": "https://uxn-front.cjenm.com/en/news/hiphop-group-hpe-princess-signs-with-warner-music-group/",
+      "aliases": [
+        "ドイ"
+      ]
+    },
+    {
+      "id": "hype-princess-rino",
+      "group_id": "hype-princess",
+      "group": "H//PE Princess",
+      "stage": "RINO",
+      "native": null,
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "CJ ENM",
+      "source": "https://uxn-front.cjenm.com/en/news/hiphop-group-hpe-princess-signs-with-warner-music-group/",
+      "aliases": [
+        "リノ"
+      ]
+    },
+    {
+      "id": "hype-princess-niko",
+      "group_id": "hype-princess",
+      "group": "H//PE Princess",
+      "stage": "NIKO",
+      "native": null,
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "CJ ENM",
+      "source": "https://uxn-front.cjenm.com/en/news/hiphop-group-hpe-princess-signs-with-warner-music-group/",
+      "aliases": [
+        "ニコ"
+      ]
+    },
+    {
+      "id": "hype-princess-sujin",
+      "group_id": "hype-princess",
+      "group": "H//PE Princess",
+      "stage": "SUJIN",
+      "native": null,
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "CJ ENM",
+      "source": "https://uxn-front.cjenm.com/en/news/hiphop-group-hpe-princess-signs-with-warner-music-group/",
+      "aliases": [
+        "スジン"
+      ]
+    }
+  ],
+  "formation_date": "2025-12-18",
+  "formation_source": "https://wmg.jp/hiipe-princess/news/108251",
+  "note": "成员生日及队内担当未在本批核验，留空。成员 ID 绑定团体；YUJU、SUJIN 不与同名艺人自动合并。"
+}
