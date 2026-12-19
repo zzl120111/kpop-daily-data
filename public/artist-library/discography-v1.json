@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-19",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 12,
-  "track_count": 40,
+  "release_count": 18,
+  "track_count": 48,
   "records": [
     {
       "artist_id": "youra",
@@ -462,6 +462,218 @@
           "provider_id": "6848002951",
           "url": "https://music.apple.com/us/song/6848002951"
         }
+      ]
+    },
+    {
+      "artist_id": "wayf-boys",
+      "artist_credit": "WAYF BOYS",
+      "album_title": "SWAG - Single",
+      "release_date": "2026-08-28",
+      "provider": "apple_music",
+      "provider_release_id": "6803003658",
+      "source": "https://music.apple.com/us/album/6803003658",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "SWAG",
+          "credit": "WAYF BOYS",
+          "provider_id": "6803003662",
+          "url": "https://music.apple.com/us/song/6803003662",
+          "explicitness": "explicit"
+        }
+      ],
+      "version_family": "wayf-boys-swag"
+    },
+    {
+      "artist_id": "wayf-boys",
+      "artist_credit": "WAYF BOYS",
+      "album_title": "A4M - Single",
+      "release_date": "2026-10-02",
+      "provider": "apple_music",
+      "provider_release_id": "6815024390",
+      "source": "https://music.apple.com/us/album/6815024390",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "A4M",
+          "credit": "WAYF BOYS",
+          "provider_id": "6815024391",
+          "url": "https://music.apple.com/us/song/6815024391",
+          "explicitness": "notExplicit"
+        }
+      ]
+    },
+    {
+      "artist_id": "wayf-boys",
+      "artist_credit": "WAYF BOYS",
+      "album_title": "Crater in My Heart - Single",
+      "release_date": "2026-12-18",
+      "provider": "apple_music",
+      "provider_release_id": "6845730380",
+      "source": "https://music.apple.com/us/album/6845730380",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Crater in My Heart",
+          "credit": "WAYF BOYS",
+          "provider_id": "6845730400",
+          "url": "https://music.apple.com/us/song/6845730400",
+          "explicitness": "notExplicit"
+        }
+      ]
+    },
+    {
+      "artist_id": "wayf-boys",
+      "artist_credit": "WAYF BOYS",
+      "album_title": "SWAG - Single",
+      "release_date": "2026-08-28",
+      "provider": "apple_music",
+      "provider_release_id": "6803003738",
+      "source": "https://music.apple.com/us/album/6803003738",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "SWAG",
+          "credit": "WAYF BOYS",
+          "provider_id": "6803003741",
+          "url": "https://music.apple.com/us/song/6803003741",
+          "explicitness": "cleaned"
+        }
+      ],
+      "version_family": "wayf-boys-swag"
+    },
+    {
+      "artist_id": "s2it",
+      "artist_credit": "S2IT",
+      "album_title": "Blue Crush - Single",
+      "release_date": "2026-09-07",
+      "provider": "apple_music",
+      "provider_release_id": "6807687990",
+      "source": "https://music.apple.com/us/album/6807687990",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Blue Crush",
+          "credit": "S2IT",
+          "provider_id": "6807687991",
+          "url": "https://music.apple.com/us/song/6807687991",
+          "explicitness": "notExplicit"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "Blue Crush (Instrumental)",
+          "credit": "S2IT",
+          "provider_id": "6807687993",
+          "url": "https://music.apple.com/us/song/6807687993",
+          "explicitness": "notExplicit"
+        }
+      ]
+    },
+    {
+      "artist_id": "s2it",
+      "artist_credit": "S2IT",
+      "album_title": "Blue Summer - Single",
+      "release_date": "2026-08-13",
+      "provider": "apple_music",
+      "provider_release_id": "6799851251",
+      "source": "https://music.apple.com/us/album/6799851251",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Blue Summer",
+          "credit": "S2IT",
+          "provider_id": "6799851252",
+          "url": "https://music.apple.com/us/song/6799851252",
+          "explicitness": "notExplicit"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "Blue Summer (Instrumental)",
+          "credit": "S2IT",
+          "provider_id": "6799851253",
+          "url": "https://music.apple.com/us/song/6799851253",
+          "explicitness": "notExplicit"
+        }
+      ]
+    }
+  ],
+  "artist_catalog_checks": [
+    {
+      "artist_id": "begritz",
+      "provider": "apple_music",
+      "storefront": "US",
+      "provider_artist_id": "6838991216",
+      "catalog_source": "https://music.apple.com/us/artist/6838991216",
+      "checked_on": "2026-12-19",
+      "coverage": "all_lead_artist_albums_returned_in_this_storefront",
+      "release_ids": [
+        "6839000128",
+        "6848002950"
+      ],
+      "release_versions": 2,
+      "track_versions": 2,
+      "exclusions": [
+        "guest-only appearances",
+        "unlisted, unavailable, or territorial releases",
+        "music videos"
+      ]
+    },
+    {
+      "artist_id": "wayf-boys",
+      "provider": "apple_music",
+      "storefront": "US",
+      "provider_artist_id": "6795804706",
+      "catalog_source": "https://music.apple.com/us/artist/6795804706",
+      "checked_on": "2026-12-19",
+      "coverage": "all_lead_artist_albums_returned_in_this_storefront",
+      "release_ids": [
+        "6795804703",
+        "6803003658",
+        "6815024390",
+        "6845730380",
+        "6803003738"
+      ],
+      "release_versions": 5,
+      "track_versions": 5,
+      "exclusions": [
+        "guest-only appearances",
+        "unlisted, unavailable, or territorial releases",
+        "music videos"
+      ]
+    },
+    {
+      "artist_id": "s2it",
+      "provider": "apple_music",
+      "storefront": "US",
+      "provider_artist_id": "1884226373",
+      "catalog_source": "https://music.apple.com/us/artist/1884226373",
+      "checked_on": "2026-12-19",
+      "coverage": "all_lead_artist_albums_returned_in_this_storefront",
+      "release_ids": [
+        "1884234709",
+        "6807687990",
+        "6799851251"
+      ],
+      "release_versions": 3,
+      "track_versions": 6,
+      "exclusions": [
+        "guest-only appearances",
+        "unlisted, unavailable, or territorial releases",
+        "music videos"
       ]
     }
   ]
