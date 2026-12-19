@@ -1,0 +1,468 @@
+{
+  "schema": "kpulse-sourced-discography.v1",
+  "updated": "2026-12-19",
+  "scope": "verified_releases_only_not_full_artist_discographies",
+  "release_count": 12,
+  "track_count": 40,
+  "records": [
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "album_title": "my",
+      "release_date": "2018-10-01",
+      "provider": "apple_music",
+      "provider_release_id": "1673896721",
+      "source": "https://music.apple.com/us/album/1673896721",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "my",
+          "credit": "youra",
+          "provider_id": "1673896724",
+          "url": "https://music.apple.com/us/song/1673896724"
+        }
+      ]
+    },
+    {
+      "artist_id": "o3ohn",
+      "artist_credit": "O3ohn",
+      "album_title": "[O]",
+      "release_date": "2016-10-06",
+      "provider": "bugs",
+      "provider_release_id": "20059186",
+      "source": "https://music.bugs.co.kr/album/20059186",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "어",
+          "credit": "O3ohn",
+          "provider_id": "30409028",
+          "url": "https://music.bugs.co.kr/track/30409028"
+        },
+        {
+          "number": 2,
+          "title": "untitled01",
+          "credit": "O3ohn",
+          "provider_id": "30409029",
+          "url": "https://music.bugs.co.kr/track/30409029"
+        },
+        {
+          "number": 3,
+          "title": "Down",
+          "credit": "O3ohn",
+          "provider_id": "30409030",
+          "url": "https://music.bugs.co.kr/track/30409030"
+        },
+        {
+          "number": 4,
+          "title": "her",
+          "credit": "O3ohn",
+          "provider_id": "30409031",
+          "url": "https://music.bugs.co.kr/track/30409031"
+        }
+      ]
+    },
+    {
+      "artist_id": "meaningful-stone",
+      "artist_credit": "meaningful stone",
+      "album_title": "꿈속의 카메라",
+      "release_date": "2017-07-21",
+      "provider": "bugs",
+      "provider_release_id": "20109156",
+      "source": "https://music.bugs.co.kr/album/20109156",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "꿈속의 카메라",
+          "credit": "meaningful stone",
+          "provider_id": "30724343",
+          "url": "https://music.bugs.co.kr/track/30724343"
+        }
+      ]
+    },
+    {
+      "artist_id": "sole",
+      "artist_credit": "SOLE",
+      "album_title": "RIDE",
+      "release_date": "2017-11-03",
+      "provider": "apple_music",
+      "provider_release_id": "1305124991",
+      "source": "https://music.apple.com/us/album/1305124991",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "RIDE (feat. THAMA)",
+          "credit": "SOLE",
+          "provider_id": "1305125009",
+          "url": "https://music.apple.com/us/song/1305125009"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "RIDE (Instrumental)",
+          "credit": "SOLE",
+          "provider_id": "1305125014",
+          "url": "https://music.apple.com/us/song/1305125014"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "album_title": "Howl",
+      "release_date": "2023-10-18",
+      "provider": "apple_music",
+      "provider_release_id": "1711369794",
+      "source": "https://music.apple.com/us/album/1711369794",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Howl",
+          "credit": "CHUU",
+          "provider_id": "1711369795",
+          "url": "https://music.apple.com/us/song/1711369795"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "Underwater",
+          "credit": "CHUU",
+          "provider_id": "1711369798",
+          "url": "https://music.apple.com/us/song/1711369798"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "My Palace",
+          "credit": "CHUU",
+          "provider_id": "1711369801",
+          "url": "https://music.apple.com/us/song/1711369801"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "Aliens",
+          "credit": "CHUU",
+          "provider_id": "1711369803",
+          "url": "https://music.apple.com/us/song/1711369803"
+        },
+        {
+          "number": 5,
+          "disc": 1,
+          "title": "Hitchhiker",
+          "credit": "CHUU",
+          "provider_id": "1711369804",
+          "url": "https://music.apple.com/us/song/1711369804"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "album_title": "Love & Hate",
+      "release_date": "2013-11-26",
+      "provider": "apple_music",
+      "provider_release_id": "766141955",
+      "source": "https://music.apple.com/us/album/766141955",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Lonely",
+          "credit": "HYOLYN",
+          "provider_id": "766141966",
+          "url": "https://music.apple.com/us/song/766141966"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "One Way Love",
+          "credit": "HYOLYN",
+          "provider_id": "766141967",
+          "url": "https://music.apple.com/us/song/766141967"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "Don't Love Me",
+          "credit": "HYOLYN",
+          "provider_id": "766141968",
+          "url": "https://music.apple.com/us/song/766141968"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "Stalker (feat. Mad Clown)",
+          "credit": "HYOLYN",
+          "provider_id": "766141969",
+          "url": "https://music.apple.com/us/song/766141969"
+        },
+        {
+          "number": 5,
+          "disc": 1,
+          "title": "Massage (feat. .Dok2)",
+          "credit": "HYOLYN",
+          "provider_id": "766141972",
+          "url": "https://music.apple.com/us/song/766141972"
+        },
+        {
+          "number": 6,
+          "disc": 1,
+          "title": "Closer",
+          "credit": "HYOLYN",
+          "provider_id": "766141973",
+          "url": "https://music.apple.com/us/song/766141973"
+        },
+        {
+          "number": 7,
+          "disc": 1,
+          "title": "Red Lipstick (feat. Zico)",
+          "credit": "HYOLYN",
+          "provider_id": "766141974",
+          "url": "https://music.apple.com/us/song/766141974"
+        },
+        {
+          "number": 8,
+          "disc": 1,
+          "title": "Falling",
+          "credit": "HYOLYN",
+          "provider_id": "766141981",
+          "url": "https://music.apple.com/us/song/766141981"
+        },
+        {
+          "number": 9,
+          "disc": 1,
+          "title": "O.m.g (feat. Lil Boi)",
+          "credit": "HYOLYN",
+          "provider_id": "766141982",
+          "url": "https://music.apple.com/us/song/766141982"
+        },
+        {
+          "number": 10,
+          "disc": 1,
+          "title": "Tonight",
+          "credit": "HYOLYN",
+          "provider_id": "766141983",
+          "url": "https://music.apple.com/us/song/766141983"
+        }
+      ]
+    },
+    {
+      "artist_id": "kim-jae-hwan",
+      "artist_credit": "KIM JAE HWAN",
+      "album_title": "Another",
+      "release_date": "2019-05-20",
+      "provider": "apple_music",
+      "provider_release_id": "1609182939",
+      "source": "https://music.apple.com/us/album/1609182939",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Love You Still",
+          "credit": "KIM JAE HWAN",
+          "provider_id": "1609182940",
+          "url": "https://music.apple.com/us/song/1609182940"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "My Star",
+          "credit": "KIM JAE HWAN",
+          "provider_id": "1609182941",
+          "url": "https://music.apple.com/us/song/1609182941"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "Begin Again",
+          "credit": "KIM JAE HWAN",
+          "provider_id": "1609182944",
+          "url": "https://music.apple.com/us/song/1609182944"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "Blow Me",
+          "credit": "KIM JAE HWAN",
+          "provider_id": "1609182945",
+          "url": "https://music.apple.com/us/song/1609182945"
+        },
+        {
+          "number": 5,
+          "disc": 1,
+          "title": "Designer",
+          "credit": "KIM JAE HWAN",
+          "provider_id": "1609182947",
+          "url": "https://music.apple.com/us/song/1609182947"
+        },
+        {
+          "number": 6,
+          "disc": 1,
+          "title": "LaLa (Melodrama)",
+          "credit": "KIM JAE HWAN",
+          "provider_id": "1609182950",
+          "url": "https://music.apple.com/us/song/1609182950"
+        }
+      ]
+    },
+    {
+      "artist_id": "kwon-eunbi",
+      "artist_credit": "KWON EUNBI",
+      "album_title": "OPEN",
+      "release_date": "2021-08-24",
+      "provider": "apple_music",
+      "provider_release_id": "1581903468",
+      "source": "https://music.apple.com/us/album/1581903468",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "OPEN",
+          "credit": "KWON EUNBI",
+          "provider_id": "1581903469",
+          "url": "https://music.apple.com/us/song/1581903469"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "Door",
+          "credit": "KWON EUNBI",
+          "provider_id": "1581903470",
+          "url": "https://music.apple.com/us/song/1581903470"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "Amigo (feat. Lee Su Jeong)",
+          "credit": "KWON EUNBI",
+          "provider_id": "1581903471",
+          "url": "https://music.apple.com/us/song/1581903471"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "Blue Eyes",
+          "credit": "KWON EUNBI",
+          "provider_id": "1581903472",
+          "url": "https://music.apple.com/us/song/1581903472"
+        },
+        {
+          "number": 5,
+          "disc": 1,
+          "title": "Rain",
+          "credit": "KWON EUNBI",
+          "provider_id": "1581903473",
+          "url": "https://music.apple.com/us/song/1581903473"
+        },
+        {
+          "number": 6,
+          "disc": 1,
+          "title": "Eternity",
+          "credit": "KWON EUNBI",
+          "provider_id": "1581903474",
+          "url": "https://music.apple.com/us/song/1581903474"
+        }
+      ]
+    },
+    {
+      "artist_id": "wayf-boys",
+      "artist_credit": "WAYF BOYS",
+      "album_title": "WAYF BOYS DO",
+      "release_date": "2026-08-07",
+      "provider": "apple_music",
+      "provider_release_id": "6795804703",
+      "source": "https://music.apple.com/us/album/6795804703",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "WAYF BOYS DO",
+          "credit": "WAYF BOYS",
+          "provider_id": "6795804709",
+          "url": "https://music.apple.com/us/song/6795804709"
+        }
+      ]
+    },
+    {
+      "artist_id": "s2it",
+      "artist_credit": "S2IT",
+      "album_title": "What I Want",
+      "release_date": "2026-03-14",
+      "provider": "apple_music",
+      "provider_release_id": "1884234709",
+      "source": "https://music.apple.com/us/album/1884234709",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "What I Want",
+          "credit": "S2IT",
+          "provider_id": "1884234710",
+          "url": "https://music.apple.com/us/song/1884234710"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "What I Want (Instrumental)",
+          "credit": "S2IT",
+          "provider_id": "1884234711",
+          "url": "https://music.apple.com/us/song/1884234711"
+        }
+      ]
+    },
+    {
+      "artist_id": "begritz",
+      "artist_credit": "BEGRITZ",
+      "album_title": "Back Do",
+      "release_date": "2026-11-27",
+      "provider": "apple_music",
+      "provider_release_id": "6839000128",
+      "source": "https://music.apple.com/us/album/6839000128",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Back Do",
+          "credit": "BEGRITZ",
+          "provider_id": "6839000132",
+          "url": "https://music.apple.com/us/song/6839000132"
+        }
+      ]
+    },
+    {
+      "artist_id": "begritz",
+      "artist_credit": "BEGRITZ",
+      "album_title": "Snow in Summer",
+      "release_date": "2026-12-18",
+      "provider": "apple_music",
+      "provider_release_id": "6848002950",
+      "source": "https://music.apple.com/us/album/6848002950",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Snow in Summer",
+          "credit": "BEGRITZ",
+          "provider_id": "6848002951",
+          "url": "https://music.apple.com/us/song/6848002951"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "schema": "kpulse-source-evidence-batch.v1",
+  "artists": [
+    {
+      "id": "youra",
+      "display_name": "youra",
+      "aliases": [
+        "유라"
+      ],
+      "type": "个人歌手",
+      "company_credit": null,
+      "date": "2018-10-01",
+      "date_precision": "day",
+      "verified_work": "my",
+      "gen_scope": "individual_artist",
+      "generation": null,
+      "sources": [
+        "https://music.apple.com/us/album/1673896721",
+        "https://www.melon.com/artist/detail.htm?artistId=2191161"
+      ],
+      "note": "不与 Girl’s Day 的 Yura 合并。",
+      "profile_key": "youra",
+      "bk_key": "youra",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "verified_works": [
+        {
+          "date": "2018-10-01",
+          "title": "my",
+          "source": "https://music.apple.com/us/album/1673896721"
+        }
+      ]
+    },
+    {
+      "id": "o3ohn",
+      "display_name": "O3ohn",
+      "aliases": [
+        "오존"
+      ],
+      "type": "个人歌手",
+      "company_credit": null,
+      "date": "2016-10-06",
+      "date_precision": "day",
+      "verified_work": "[O]",
+      "gen_scope": "individual_artist",
+      "generation": null,
+      "sources": [
+        "https://music.bugs.co.kr/album/20059186",
+        "https://www.melon.com/artist/detail.htm?artistId=1202576"
+      ],
+      "note": "独立歌手；Bugs 的首张 EP 与 Melon 简介相符。",
+      "profile_key": "o3ohn",
+      "bk_key": "O3ohn",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "verified_works": [
+        {
+          "date": "2016-10-06",
+          "title": "[O]",
+          "source": "https://music.bugs.co.kr/album/20059186"
+        }
+      ]
+    },
+    {
+      "id": "meaningful-stone",
+      "display_name": "meaningful stone",
+      "aliases": [
+        "김뜻돌"
+      ],
+      "type": "个人歌手",
+      "company_credit": null,
+      "date": "2017-07-21",
+      "date_precision": "day",
+      "verified_work": "꿈속의 카메라",
+      "gen_scope": "individual_artist",
+      "generation": null,
+      "sources": [
+        "https://music.bugs.co.kr/album/20109156",
+        "https://www.melon.com/musicstory/informView.htm?mstorySeq=17261"
+      ],
+      "note": "独立创作歌手，以发行平台的首支单曲日期为准。",
+      "profile_key": "meaningful stone",
+      "bk_key": "meaningful stone",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "verified_works": [
+        {
+          "date": "2017-07-21",
+          "title": "꿈속의 카메라",
+          "source": "https://music.bugs.co.kr/album/20109156"
+        }
+      ]
+    },
+    {
+      "id": "sole",
+      "display_name": "SOLE",
+      "aliases": [
+        "쏠"
+      ],
+      "type": "个人歌手",
+      "company_credit": null,
+      "date": "2017-11-03",
+      "date_precision": "day",
+      "verified_work": "RIDE",
+      "gen_scope": "individual_artist",
+      "generation": null,
+      "sources": [
+        "https://music.apple.com/us/album/1305124991",
+        "https://music.bugs.co.kr/album/681336"
+      ],
+      "note": "伴奏版单列录音；THAMA 的合作署名保留。",
+      "profile_key": "sole",
+      "bk_key": "SOLE",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "verified_works": [
+        {
+          "date": "2017-11-03",
+          "title": "RIDE",
+          "source": "https://music.apple.com/us/album/1305124991"
+        }
+      ]
+    },
+    {
+      "id": "chuu",
+      "display_name": "CHUU",
+      "aliases": [
+        "츄"
+      ],
+      "type": "个人歌手",
+      "company_credit": null,
+      "date": "2023-10-18",
+      "date_precision": "release",
+      "verified_work": "Howl",
+      "gen_scope": "individual_artist",
+      "generation": null,
+      "sources": [
+        "https://music.apple.com/us/album/1711369794"
+      ],
+      "note": "本条为独立个人 EP 的发行记录，不以它覆盖以往 LOONA 企划个人署名。",
+      "profile_key": "chuu",
+      "bk_key": "CHUU",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "verified_works": [
+        {
+          "date": "2023-10-18",
+          "title": "Howl",
+          "source": "https://music.apple.com/us/album/1711369794"
+        }
+      ]
+    },
+    {
+      "id": "hyolyn",
+      "display_name": "HYOLYN",
+      "aliases": [
+        "효린"
+      ],
+      "type": "个人歌手",
+      "company_credit": null,
+      "date": "2013-11-26",
+      "date_precision": "release",
+      "verified_work": "Love & Hate",
+      "gen_scope": "individual_artist",
+      "generation": null,
+      "sources": [
+        "https://music.apple.com/us/album/766141955",
+        "https://www.melon.com/album/detail.htm?albumId=2217251"
+      ],
+      "note": "核对的是个人专辑发行；与 SISTAR／SISTAR19 的共同署名分开。",
+      "profile_key": "hyolyn",
+      "bk_key": "HYOLYN",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "verified_works": [
+        {
+          "date": "2013-11-26",
+          "title": "Love & Hate",
+          "source": "https://music.apple.com/us/album/766141955"
+        }
+      ]
+    },
+    {
+      "id": "kim-jae-hwan",
+      "display_name": "KIM JAE HWAN",
+      "aliases": [
+        "김재환"
+      ],
+      "type": "个人歌手",
+      "company_credit": null,
+      "date": "2019-05-20",
+      "date_precision": "day",
+      "verified_work": "Another",
+      "gen_scope": "individual_artist",
+      "generation": null,
+      "sources": [
+        "https://music.apple.com/us/album/1609182939",
+        "https://www.melon.com/artist/detail.htm?artistId=945663"
+      ],
+      "note": "曾为 Wanna One 成员；组合发行与个人首作分开。",
+      "profile_key": "kim jae hwan",
+      "bk_key": "KIM JAE HWAN",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "verified_works": [
+        {
+          "date": "2019-05-20",
+          "title": "Another",
+          "source": "https://music.apple.com/us/album/1609182939"
+        }
+      ]
+    },
+    {
+      "id": "kwon-eunbi",
+      "display_name": "KWON EUNBI",
+      "aliases": [
+        "권은비",
+        "权恩妃"
+      ],
+      "type": "个人歌手",
+      "company_credit": null,
+      "date": "2021-08-24",
+      "date_precision": "day",
+      "verified_work": "OPEN",
+      "gen_scope": "individual_artist",
+      "generation": null,
+      "sources": [
+        "https://music.apple.com/us/album/1581903468",
+        "https://www.woolliment.com/album/open"
+      ],
+      "note": "连接原 IZ*ONE 成员身份，不把已存在的人重复计为新增人物。",
+      "profile_key": "kwon eunbi",
+      "bk_key": "KWON EUNBI",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [],
+      "verified_works": [
+        {
+          "date": "2021-08-24",
+          "title": "OPEN",
+          "source": "https://music.apple.com/us/album/1581903468"
+        }
+      ],
+      "person_reference": {
+        "legacy_member_id": "权恩妃@iz*one",
+        "relationship": "same_person"
+      }
+    }
+  ],
+  "tracks_path": "public/artist-library/discography-v1.json",
+  "scope": "八份个人资料；其中一份连接已有组合成员身份。本批作品只覆盖列明的发行。"
+}
