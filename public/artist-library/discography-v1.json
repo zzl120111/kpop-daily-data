@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-19",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 18,
-  "track_count": 48,
+  "release_count": 19,
+  "track_count": 49,
   "records": [
     {
       "artist_id": "youra",
@@ -607,6 +607,40 @@
           "provider_id": "6799851253",
           "url": "https://music.apple.com/us/song/6799851253",
           "explicitness": "notExplicit"
+        }
+      ]
+    },
+    {
+      "artist_id": "a2o lite",
+      "artist_credit": "A2O, A2O LITE",
+      "credit_parties": [
+        {
+          "artist_id": "a2o",
+          "display_name": "A2O",
+          "kind": "project_credit",
+          "source": "https://www.melon.com/artist/detail.htm?artistId=4531271"
+        },
+        {
+          "artist_id": "a2o lite",
+          "display_name": "A2O LITE",
+          "kind": "performing_group",
+          "source": "https://www.melon.com/artist/detail.htm?artistId=5217450"
+        }
+      ],
+      "album_title": "NEON",
+      "release_date": "2026-10-13",
+      "provider": "melon",
+      "provider_release_id": "14644795",
+      "source": "https://www.melon.com/album/detail.htm?albumId=14644795",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "NEON",
+          "credit": "A2O, A2O LITE",
+          "provider_id": "603382333",
+          "url": "https://www.melon.com/song/detail.htm?songId=603382333"
         }
       ]
     }

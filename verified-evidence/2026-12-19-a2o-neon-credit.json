@@ -1,0 +1,39 @@
+{
+  "schema": "kpulse-catalog-evidence.v1",
+  "reviewed_on": "2026-12-19",
+  "release": "7.2.9",
+  "records": [
+    {
+      "title": "NEON",
+      "source": "https://www.melon.com/album/detail.htm?albumId=14644795",
+      "track_source": "https://www.melon.com/song/detail.htm?songId=603382333",
+      "findings": [
+        {
+          "source": "https://www.melon.com/artist/detail.htm?artistId=4531271",
+          "fact": "A2O is a project and umbrella artist credit, not an alias for A2O LITE."
+        },
+        {
+          "source": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "fact": "A2O LITE is the nine-member performing group; NEON is its debut single."
+        },
+        {
+          "source": "https://www.melon.com/album/detail.htm?albumId=14644795",
+          "fact": "The October 13, 2026 release contains one track and carries both artist credits."
+        }
+      ],
+      "review_pending": [
+        {
+          "legacy_path": "public/artist-library/prof.json",
+          "key": "a2o lite",
+          "claim": "Next-day Melon TOP100 number one",
+          "status": "exact_period_unverified",
+          "note": "Melon magazine supports entry at 77 on release evening; its artist timeline mentions a weekly number one. Neither verifies a next-day TOP100 number one.",
+          "sources": [
+            "https://www.melon.com/musicstory/inform.htm?mstorySeq=17328",
+            "https://www.melon.com/artist/timeline.htm?artistId=5217450"
+          ]
+        }
+      ]
+    }
+  ]
+}
