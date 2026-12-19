@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 255,
-  "track_count": 672,
+  "release_count": 256,
+  "track_count": 686,
   "records": [
     {
       "artist_id": "youra",
@@ -9454,6 +9454,138 @@
           "number": 10,
           "provider_id": "854892556",
           "url": "https://music.apple.com/us/song/854892556"
+        }
+      ]
+    },
+    {
+      "artist_id": "f(x)",
+      "artist_credit": "f(x)",
+      "credit_scope": "lead",
+      "album_title": "Hot Summer",
+      "release_date": "2011-06-14",
+      "release_date_scope": "apple_us_digital_album_date",
+      "provider": "apple_music",
+      "provider_release_id": "854892762",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/hot-summer/854892762",
+      "rights_credit": "℗ 2011 SM Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://music.amazon.com/albums/B096Y5M7FR",
+        "https://en.smtownandstore.com/product/fx-the-1st-album-repackage-hot-summer/2551/"
+      ],
+      "tracks": [
+        {
+          "title": "Hot Summer",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "854892830",
+          "url": "https://music.apple.com/us/song/854892830"
+        },
+        {
+          "title": "Pinocchio (Danger)",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "854892831",
+          "url": "https://music.apple.com/us/song/854892831"
+        },
+        {
+          "title": "Sweet Witches",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "854892832",
+          "url": "https://music.apple.com/us/song/854892832"
+        },
+        {
+          "title": "…Is It OK?",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "854892833",
+          "url": "https://music.apple.com/us/song/854892833"
+        },
+        {
+          "title": "Dangerous",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "854892835",
+          "url": "https://music.apple.com/us/song/854892835"
+        },
+        {
+          "title": "Beautiful Goodbye",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "854892836",
+          "url": "https://music.apple.com/us/song/854892836"
+        },
+        {
+          "title": "Gangsta Boy",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "854892837",
+          "url": "https://music.apple.com/us/song/854892837"
+        },
+        {
+          "title": "Love",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 8,
+          "provider_id": "854892838",
+          "url": "https://music.apple.com/us/song/854892838"
+        },
+        {
+          "title": "Stand Up!",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 9,
+          "provider_id": "854892840",
+          "url": "https://music.apple.com/us/song/854892840"
+        },
+        {
+          "title": "My Style",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 10,
+          "provider_id": "854892841",
+          "url": "https://music.apple.com/us/song/854892841"
+        },
+        {
+          "title": "So Into U",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 11,
+          "provider_id": "854892842",
+          "url": "https://music.apple.com/us/song/854892842"
+        },
+        {
+          "title": "Lollipop (feat. SHINee)",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 12,
+          "provider_id": "854892844",
+          "url": "https://music.apple.com/us/song/854892844"
+        },
+        {
+          "title": "LA chA TA",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 13,
+          "provider_id": "854892845",
+          "url": "https://music.apple.com/us/song/854892845"
+        },
+        {
+          "title": "Chu~♡",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 14,
+          "provider_id": "854892876",
+          "url": "https://music.apple.com/us/song/854892876"
         }
       ]
     }
