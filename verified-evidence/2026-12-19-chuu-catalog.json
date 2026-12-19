@@ -1,0 +1,257 @@
+{
+  "schema": "kpulse-artist-discography-verification.v1",
+  "checked_on": "2026-12-19",
+  "artist_id": "chuu",
+  "provider": "apple_music",
+  "storefront": "US",
+  "provider_artist_id": "324458584",
+  "artist_index": "https://itunes.apple.com/lookup?id=324458584&entity=album&limit=200&country=us",
+  "scope": "Apple U.S. artist index on the checked date; not global discography",
+  "checks": [
+    {
+      "release_id": "1711369794",
+      "api_advertised_items": 6,
+      "verified_audio_tracks": 5,
+      "chuu_credited_tracks": 5,
+      "scope": "lead",
+      "independent_tracklist": "https://atrp.co.kr/Howl"
+    },
+    {
+      "release_id": "1753217474",
+      "api_advertised_items": 7,
+      "verified_audio_tracks": 6,
+      "chuu_credited_tracks": 6,
+      "scope": "lead",
+      "independent_tracklist": "https://atrp.co.kr/StrawberryRush"
+    },
+    {
+      "release_id": "1808333343",
+      "api_advertised_items": 6,
+      "verified_audio_tracks": 5,
+      "chuu_credited_tracks": 5,
+      "scope": "lead",
+      "independent_tracklist": "https://atrp.co.kr/Onlycryintherain"
+    },
+    {
+      "release_id": "1865375801",
+      "api_advertised_items": 10,
+      "verified_audio_tracks": 9,
+      "chuu_credited_tracks": 9,
+      "scope": "lead",
+      "independent_tracklist": "https://atrp.co.kr/XOmycyberlove"
+    },
+    {
+      "release_id": "1643448915",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1729705840",
+      "api_advertised_items": 1,
+      "verified_audio_tracks": 1,
+      "chuu_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1525485158",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "6841398491",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1585647242",
+      "api_advertised_items": 1,
+      "verified_audio_tracks": 1,
+      "chuu_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1778419616",
+      "api_advertised_items": 1,
+      "verified_audio_tracks": 1,
+      "chuu_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1729705496",
+      "api_advertised_items": 1,
+      "verified_audio_tracks": 1,
+      "chuu_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1723267643",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1553026647",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "6785786085",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1719937801",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1698665934",
+      "api_advertised_items": 1,
+      "verified_audio_tracks": 1,
+      "chuu_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1650175396",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1649675339",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1571872331",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1698681282",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1781846213",
+      "api_advertised_items": 1,
+      "verified_audio_tracks": 1,
+      "chuu_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1717352051",
+      "api_advertised_items": 1,
+      "verified_audio_tracks": 1,
+      "chuu_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1832412405",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1827860853",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1804764266",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "6765733605",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1822693025",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "6829704283",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1822693279",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "6818476314",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1848038134",
+      "api_advertised_items": 4,
+      "verified_audio_tracks": 4,
+      "chuu_credited_tracks": 2,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "6765604207",
+      "api_advertised_items": 1,
+      "verified_audio_tracks": 1,
+      "chuu_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "6804537672",
+      "api_advertised_items": 2,
+      "verified_audio_tracks": 2,
+      "chuu_credited_tracks": 2,
+      "scope": "lead"
+    }
+  ],
+  "added_editions": 32,
+  "added_track_appearances": 70,
+  "already_present": [
+    "1711369794"
+  ],
+  "notes": [
+    "Four ATRP releases reconcile the Apple lookup advertised item totals against the audio count explicitly published by ATRP and Apple Music album pages; no missing audio assumed.",
+    "On Animation Maru is a puppy, the two recordings credited solely to HANRORO are not assigned to CHUU.",
+    "International storefronts, compilation credits outside this index, and group catalogues were not checked in this batch."
+  ]
+}

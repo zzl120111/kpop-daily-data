@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-19",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 129,
-  "track_count": 361,
+  "release_count": 161,
+  "track_count": 431,
   "records": [
     {
       "artist_id": "youra",
@@ -4906,6 +4906,1078 @@
           "url": "https://music.apple.com/us/song/6831088949"
         }
       ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Strawberry Rush - EP",
+      "release_date": "2024-06-25",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1753217474",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1753217474",
+      "rights_credit": "℗ 2024 ATRP",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Strawberry Rush",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1753217475",
+          "url": "https://music.apple.com/us/song/1753217475"
+        },
+        {
+          "title": "Honeybee",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1753217476",
+          "url": "https://music.apple.com/us/song/1753217476"
+        },
+        {
+          "title": "Daydreamer",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1753217478",
+          "url": "https://music.apple.com/us/song/1753217478"
+        },
+        {
+          "title": "Lucid Dream",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1753217629",
+          "url": "https://music.apple.com/us/song/1753217629"
+        },
+        {
+          "title": "Chocolate",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1753217630",
+          "url": "https://music.apple.com/us/song/1753217630"
+        },
+        {
+          "title": "Chocolate (English Version)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1753217631",
+          "url": "https://music.apple.com/us/song/1753217631"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Only cry in the rain - EP",
+      "release_date": "2025-04-21",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1808333343",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1808333343",
+      "rights_credit": "℗ 2025 ATRP under licence to Genie Music Corporation",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Only cry in the rain",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1808333344",
+          "url": "https://music.apple.com/us/song/1808333344"
+        },
+        {
+          "title": "Back in town",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1808333345",
+          "url": "https://music.apple.com/us/song/1808333345"
+        },
+        {
+          "title": "Kiss a kitty",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1808333346",
+          "url": "https://music.apple.com/us/song/1808333346"
+        },
+        {
+          "title": "Je t’aime",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1808333347",
+          "url": "https://music.apple.com/us/song/1808333347"
+        },
+        {
+          "title": "No more",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1808333348",
+          "url": "https://music.apple.com/us/song/1808333348"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "XO, My Cyberlove",
+      "release_date": "2026-01-07",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1865375801",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1865375801",
+      "rights_credit": "℗ 2026 ATRP under licence to Genie Music Corporation",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "XO, My Cyberlove",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1865375802",
+          "url": "https://music.apple.com/us/song/1865375802"
+        },
+        {
+          "title": "Canary",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1865375803",
+          "url": "https://music.apple.com/us/song/1865375803"
+        },
+        {
+          "title": "Cocktail Dress",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1865375805",
+          "url": "https://music.apple.com/us/song/1865375805"
+        },
+        {
+          "title": "Limoncello",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1865375807",
+          "url": "https://music.apple.com/us/song/1865375807"
+        },
+        {
+          "title": "Teeny Tiny Heart",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1865375808",
+          "url": "https://music.apple.com/us/song/1865375808"
+        },
+        {
+          "title": "Love Potion",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1865375811",
+          "url": "https://music.apple.com/us/song/1865375811"
+        },
+        {
+          "title": "Heart Tea Bag",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "1865375812",
+          "url": "https://music.apple.com/us/song/1865375812"
+        },
+        {
+          "title": "Hide & Seek",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 8,
+          "provider_id": "1865375813",
+          "url": "https://music.apple.com/us/song/1865375813"
+        },
+        {
+          "title": "Loving You!",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 9,
+          "provider_id": "1865375814",
+          "url": "https://music.apple.com/us/song/1865375814"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "ONE AND A HALF - Single",
+      "release_date": "2022-09-04",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1643448915",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1643448915",
+      "rights_credit": "℗ 2022 Engine of Dream,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "ONE AND A HALF",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1643449036",
+          "url": "https://music.apple.com/us/song/1643449036"
+        },
+        {
+          "title": "ONE AND A HALF (Instrumental)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1643449037",
+          "url": "https://music.apple.com/us/song/1643449037"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Chocolate - Single",
+      "release_date": "2024-02-13",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1729705840",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1729705840",
+      "rights_credit": "℗ 2024 ATRP",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Chocolate",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1729705842",
+          "url": "https://music.apple.com/us/song/1729705842"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "INTO the RING (Original Television Soundtrack), Pt. 4 - Single",
+      "release_date": "2020-07-29",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1525485158",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1525485158",
+      "rights_credit": "℗ 2020 MUSIC&NEW",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Spring Flower",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1525485163",
+          "url": "https://music.apple.com/us/song/1525485163"
+        },
+        {
+          "title": "Spring Flower (Instrumental)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1525485167",
+          "url": "https://music.apple.com/us/song/1525485167"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Christmas Tree - Single",
+      "release_date": "2026-12-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6841398491",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6841398491",
+      "rights_credit": "℗ 2026 CHU Co., Ltd.,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Christmas Tree",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6841398492",
+          "url": "https://music.apple.com/us/song/6841398492"
+        },
+        {
+          "title": "Christmas Tree (Instrumental)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6841398499",
+          "url": "https://music.apple.com/us/song/6841398499"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU & Kim Yo Han",
+      "credit_scope": "joint_release",
+      "album_title": "World Is One 2021 (feat. Eric Bellinger) - Single",
+      "release_date": "2021-09-15",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1585647242",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1585647242",
+      "rights_credit": "℗ 2021 Sound Republica, Inc.",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "World Is One 2021 (feat. Eric Bellinger)",
+          "credit": "CHUU & Kim Yo Han",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1585647245",
+          "url": "https://music.apple.com/us/song/1585647245"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "PINK CLOUD - Single",
+      "release_date": "2024-11-09",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1778419616",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1778419616",
+      "rights_credit": "℗ 2024 MUSIC VINE, 153/Joombas Music,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "PINK CLOUD",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1778419617",
+          "url": "https://music.apple.com/us/song/1778419617"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Chocolate (English Version) - Single",
+      "release_date": "2024-02-14",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1729705496",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1729705496",
+      "rights_credit": "℗ 2024 ATRP",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Chocolate (English Version)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1729705498",
+          "url": "https://music.apple.com/us/song/1729705498"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Fox Rain (The Moon during the Day) - Single",
+      "release_date": "2024-01-03",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1723267643",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1723267643",
+      "rights_credit": "℗ 2024 TOON STUDIO",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Fox Rain (The Moon during the Day)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1723267644",
+          "url": "https://music.apple.com/us/song/1723267644"
+        },
+        {
+          "title": "Fox Rain (The Moon during the Day) [Instrumental]",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1723267646",
+          "url": "https://music.apple.com/us/song/1723267646"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU & LEE HYEOP",
+      "credit_scope": "joint_release",
+      "album_title": "Fling at Convenience Store (Original Television Soundtrack), Pt. 1 - Single",
+      "release_date": "2021-02-14",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1553026647",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1553026647",
+      "rights_credit": "℗ 2021 Dingo Music, Planetarium Records, under license to Dreamus",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Hello",
+          "credit": "CHUU & LEE HYEOP",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1553026648",
+          "url": "https://music.apple.com/us/song/1553026648"
+        },
+        {
+          "title": "Hello (Inst.)",
+          "credit": "CHUU & LEE HYEOP",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1553026649",
+          "url": "https://music.apple.com/us/song/1553026649"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "RULE (feat. Heize) - Single",
+      "release_date": "2026-07-02",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6785786085",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6785786085",
+      "rights_credit": "℗ 2026 Dreamus, ContentsX, under license to Dreamus",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "RULE (feat. Heize)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6785786087",
+          "url": "https://music.apple.com/us/song/6785786087"
+        },
+        {
+          "title": "RULE (feat. Heize) [Inst.]",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6785786088",
+          "url": "https://music.apple.com/us/song/6785786088"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "A Beautiful Farewell - I am Re:Born #1 - Single",
+      "release_date": "2023-12-10",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1719937801",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1719937801",
+      "rights_credit": "℗ 2023 GENIE MUSIC, Juice",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "A Beautiful Farewell",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1719937802",
+          "url": "https://music.apple.com/us/song/1719937802"
+        },
+        {
+          "title": "A Beautiful Farewell (Instrumental)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1719937803",
+          "url": "https://music.apple.com/us/song/1719937803"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "B.I & CHUU",
+      "credit_scope": "joint_release",
+      "album_title": "lullaby - Single",
+      "release_date": "2022-06-27",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1698665934",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1698665934",
+      "rights_credit": "℗ 2022 딩고뮤직, Plus Change, under license to Dreamus",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "lullaby",
+          "credit": "B.I & CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1698665935",
+          "url": "https://music.apple.com/us/song/1698665935"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Confession ('Ditto' Original Soundtrack) - Single",
+      "release_date": "2022-10-16",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1650175396",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1650175396",
+      "rights_credit": "℗ 2022 TOON STUDIO,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Confession (Ditto)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1650175397",
+          "url": "https://music.apple.com/us/song/1650175397"
+        },
+        {
+          "title": "Confession (Ditto) [Instrumental]",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1650175398",
+          "url": "https://music.apple.com/us/song/1650175398"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Life reset re-debut show - A star is reborn, (episode. 3) - Single",
+      "release_date": "2022-10-13",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1649675339",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1649675339",
+      "rights_credit": "℗ 2022 JTBC, Showplay,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Arari (Gaeul)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1649675340",
+          "url": "https://music.apple.com/us/song/1649675340"
+        },
+        {
+          "title": "Back in Time (Gaeul)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1649675341",
+          "url": "https://music.apple.com/us/song/1649675341"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Revolutionary Sisters (Original Television Soundtrack), Pt. 5 - Single",
+      "release_date": "2021-06-12",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1571872331",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1571872331",
+      "rights_credit": "℗ 2021 (주)블렌딩",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Loving U",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1571872334",
+          "url": "https://music.apple.com/us/song/1571872334"
+        },
+        {
+          "title": "Loving U (Instrumental)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1571872340",
+          "url": "https://music.apple.com/us/song/1571872340"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Daily JoJo (Webtoon Original Soundtrack) Pt. 1 - Single",
+      "release_date": "2022-10-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1698681282",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1698681282",
+      "rights_credit": "℗ 2022 문페이스, 토리뮤직, under license to Dreamus",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Brunch (Daily JoJo)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1698681284",
+          "url": "https://music.apple.com/us/song/1698681284"
+        },
+        {
+          "title": "Brunch (Daily JoJo) [Instrumental]",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1698681285",
+          "url": "https://music.apple.com/us/song/1698681285"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "george & CHUU",
+      "credit_scope": "joint_release",
+      "album_title": "Dear My Winter - Single",
+      "release_date": "2022-12-05",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1781846213",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1781846213",
+      "rights_credit": "℗ 2022 Plus Change",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Dear My Winter",
+          "credit": "george & CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1781846219",
+          "url": "https://music.apple.com/us/song/1781846219"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "I Like You (from \"[THE SEASONS VolⅡ. 10] <AKMU's Long day Long night> ReːWake x CHUU\") - Single",
+      "release_date": "2023-11-18",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1717352051",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1717352051",
+      "rights_credit": "℗ 2023 KBS (Korean Broadcasting System),under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "I Like You (from \"[THE SEASONS VolⅡ. 10] <AKMU's Long day Long night> ReːWake x CHUU\")",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1717352052",
+          "url": "https://music.apple.com/us/song/1717352052"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "My Girlfriend is the Man (Original Soundtrack) Part.5 - Single",
+      "release_date": "2025-08-14",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1832412405",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1832412405",
+      "rights_credit": "℗ 2025 MOST CONTENTS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Star",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1832412406",
+          "url": "https://music.apple.com/us/song/1832412406"
+        },
+        {
+          "title": "Star (Inst.)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1832412408",
+          "url": "https://music.apple.com/us/song/1832412408"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Loveholic (Original Soundtrack From \"Just For Meeting You\") - Single",
+      "release_date": "2025-07-21",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1827860853",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1827860853",
+      "rights_credit": "℗ 2025 TOON STUDIO,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Loveholic",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1827860854",
+          "url": "https://music.apple.com/us/song/1827860854"
+        },
+        {
+          "title": "Loveholic (Instrumental)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1827860855",
+          "url": "https://music.apple.com/us/song/1827860855"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "because I'm stupid? (feat. KIXO) - Single",
+      "release_date": "2025-03-27",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1804764266",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1804764266",
+      "rights_credit": "℗ 2025 TOON STUDIO,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "because I'm stupid? (feat. KIXO)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1804764270",
+          "url": "https://music.apple.com/us/song/1804764270"
+        },
+        {
+          "title": "because I'm stupid? (Instrumental) [feat. KIXO]",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1804764276",
+          "url": "https://music.apple.com/us/song/1804764276"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Second love (20th Anniversary of the Korean Wave, Pt. 1) - Single",
+      "release_date": "2024-07-22",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6765733605",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6765733605",
+      "rights_credit": "℗ 2024 오지큐 블렌딩",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Second love",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6765733608",
+          "url": "https://music.apple.com/us/song/6765733608"
+        },
+        {
+          "title": "Second love (Instrumental)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6765733623",
+          "url": "https://music.apple.com/us/song/6765733623"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "IN MY DREAM (Original Soundtrack from the Webtoon 'Reincarnator') - Single",
+      "release_date": "2024-09-19",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1822693025",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1822693025",
+      "rights_credit": "℗ 2024 TOON STUDIO under licence to Genie Music Corporation",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "IN MY DREAM",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1822693026",
+          "url": "https://music.apple.com/us/song/1822693026"
+        },
+        {
+          "title": "IN MY DREAM (Instrumental)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1822693147",
+          "url": "https://music.apple.com/us/song/1822693147"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "Lee Young Hyun, Lee Ye Joon, Yuju, CHUU, Shin Ye-Young & Lee Ye Ji",
+      "credit_scope": "joint_release",
+      "album_title": "Even though I hate you, I love you - Single",
+      "release_date": "2026-11-05",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6829704283",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6829704283",
+      "rights_credit": "℗ 2026 (주)도너츠컬처, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Even though I hate you, I love you",
+          "credit": "Lee Young Hyun, Lee Ye Joon, Yuju, CHUU, Shin Ye-Young & Lee Ye Ji",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6829704284",
+          "url": "https://music.apple.com/us/song/6829704284"
+        },
+        {
+          "title": "Even though I hate you, I love you (Inst.)",
+          "credit": "Lee Young Hyun, Lee Ye Joon, Yuju, CHUU, Shin Ye-Young & Lee Ye Ji",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6829704285",
+          "url": "https://music.apple.com/us/song/6829704285"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU & Kim Yo Han",
+      "credit_scope": "joint_release",
+      "album_title": "Let's Love - Single",
+      "release_date": "2023-02-23",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1822693279",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1822693279",
+      "rights_credit": "℗ 2023 PROJECT RESTLESS under licence to Genie Music Corporation",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Let′s Love",
+          "credit": "CHUU & Kim Yo Han",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1822693280",
+          "url": "https://music.apple.com/us/song/1822693280"
+        },
+        {
+          "title": "Let′s Love (Instrumental)",
+          "credit": "CHUU & Kim Yo Han",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1822693281",
+          "url": "https://music.apple.com/us/song/1822693281"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "I Love You - Single",
+      "release_date": "2026-10-07",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6818476314",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6818476314",
+      "rights_credit": "℗ 2026 (주)도너츠컬처, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "I Love You",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6818476315",
+          "url": "https://music.apple.com/us/song/6818476315"
+        },
+        {
+          "title": "I Love You (Inst.)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6818476316",
+          "url": "https://music.apple.com/us/song/6818476316"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU & HANRORO",
+      "credit_scope": "joint_release",
+      "album_title": "Animation Maru is a puppy (Original Soundtrack) - EP",
+      "release_date": "2025-11-01",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1848038134",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1848038134",
+      "rights_credit": "℗ 2025 Laftel, STUDIO SHELTER, under license to VOSTOK",
+      "coverage": "verified_artist_credited_tracks_within_release",
+      "tracks": [
+        {
+          "title": "Cutie Pie",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1848038135",
+          "url": "https://music.apple.com/us/song/1848038135"
+        },
+        {
+          "title": "Cutie Pie (Instrumental)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1848038288",
+          "url": "https://music.apple.com/us/song/1848038288"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Second love (20th Anniversary of the Korean Wave, Pt. 2) - Single",
+      "release_date": "2024-09-12",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6765604207",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6765604207",
+      "rights_credit": "℗ 2024 오지큐 블렌딩",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Second love (Acoustic Version)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6765604214",
+          "url": "https://music.apple.com/us/song/6765604214"
+        }
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "artist_credit": "CHUU",
+      "credit_scope": "lead",
+      "album_title": "Our Night is more beautiful than your Day - Single",
+      "release_date": "2023-08-02",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6804537672",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6804537672",
+      "rights_credit": "℗ 2023 Beyond Music,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Our Night is more beautiful than your Day",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6804537673",
+          "url": "https://music.apple.com/us/song/6804537673"
+        },
+        {
+          "title": "Our Night is more beautiful than your Day (Instrumental)",
+          "credit": "CHUU",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6804537674",
+          "url": "https://music.apple.com/us/song/6804537674"
+        }
+      ]
     }
   ],
   "artist_catalog_checks": [
@@ -5093,6 +6165,51 @@
         "credits not returned in this storefront",
         "other territories",
         "music videos"
+      ]
+    },
+    {
+      "artist_id": "chuu",
+      "provider": "apple_music",
+      "storefront": "US",
+      "provider_artist_id": "324458584",
+      "catalog_source": "https://music.apple.com/us/artist/chuu/324458584",
+      "checked_on": "2026-12-19",
+      "coverage": "all_lead_artist_albums_returned_in_this_storefront",
+      "release_ids": [
+        "1711369794",
+        "1753217474",
+        "1808333343",
+        "1865375801",
+        "1643448915",
+        "1729705840",
+        "1525485158",
+        "6841398491",
+        "1778419616",
+        "1729705496",
+        "1723267643",
+        "6785786085",
+        "1719937801",
+        "1650175396",
+        "1649675339",
+        "1571872331",
+        "1698681282",
+        "1717352051",
+        "1832412405",
+        "1827860853",
+        "1804764266",
+        "6765733605",
+        "1822693025",
+        "6818476314",
+        "6765604207",
+        "6804537672"
+      ],
+      "release_versions": 26,
+      "track_versions": 64,
+      "exclusions": [
+        "compilations and soundtrack credits not returned by this index",
+        "other storefronts",
+        "music videos",
+        "group releases"
       ]
     }
   ]
