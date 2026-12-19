@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-19",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 69,
-  "track_count": 224,
+  "release_count": 100,
+  "track_count": 292,
   "records": [
     {
       "artist_id": "youra",
@@ -2818,6 +2818,1055 @@
           "url": "https://music.apple.com/us/song/6849096246"
         }
       ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "015B & youra",
+      "credit_scope": "joint_release",
+      "album_title": "My Hair Is Green - Single",
+      "release_date": "2018-06-20",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1401173679",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1401173679",
+      "rights_credit": "℗ 2018 the015B under licence to Genie Music Corporation",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "My Hair Is Green",
+          "credit": "015B & youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1401174854",
+          "url": "https://music.apple.com/us/song/1401174854"
+        },
+        {
+          "title": "My Hair Is Green (Instrumental)",
+          "credit": "015B & youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1401174855",
+          "url": "https://music.apple.com/us/song/1401174855",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "JO YEONHO & youra",
+      "credit_scope": "joint_release",
+      "album_title": "The Fan 1Round (Original Television Soundtrack), Pt. 2 - Single",
+      "release_date": "2018-12-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1446261127",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1446261127",
+      "rights_credit": "℗ 2018 (유)더파이브문화산업전문회사(The Cultural Industrial Company, LLC),under license to Kakao M Corp.",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "soundtrack",
+      "tracks": [
+        {
+          "title": "I Love You",
+          "credit": "JO YEONHO",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1446261129",
+          "url": "https://music.apple.com/us/song/1446261129"
+        },
+        {
+          "title": "Carpet My Heart for You",
+          "credit": "youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1446261130",
+          "url": "https://music.apple.com/us/song/1446261130"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "015B & youra",
+      "credit_scope": "joint_release",
+      "album_title": "L - Single",
+      "release_date": "2019-07-16",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1472984570",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1472984570",
+      "rights_credit": "℗ 2019 the015B under licence to Genie Music Corporation",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "L",
+          "credit": "015B & youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1472984571",
+          "url": "https://music.apple.com/us/song/1472984571"
+        },
+        {
+          "title": "L (Instrumental)",
+          "credit": "015B & youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1472984572",
+          "url": "https://music.apple.com/us/song/1472984572",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "Happy - Single",
+      "release_date": "2020-05-26",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1515090606",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1515090606",
+      "rights_credit": "℗ 2020 MUN HWA IN, under license to Glitters",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Happy",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1515090607",
+          "url": "https://music.apple.com/us/song/1515090607"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "INTO the RING (Original Television Soundtrack), Pt. 2 - Single",
+      "release_date": "2020-07-15",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1523641515",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1523641515",
+      "rights_credit": "℗ 2020 MUSIC&NEW",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "soundtrack",
+      "tracks": [
+        {
+          "title": "New Direction",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1523641516",
+          "url": "https://music.apple.com/us/song/1523641516"
+        },
+        {
+          "title": "New Direction (Instrumental)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1523641518",
+          "url": "https://music.apple.com/us/song/1523641518",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "Lee Young Ji & WOOGIE",
+      "credit_scope": "featured",
+      "album_title": "HATE ME (feat. youra) - Single",
+      "release_date": "2021-08-15",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1581062674",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1581062674",
+      "rights_credit": "℗ 2021 HIPHOPPLAYA x stabyGO, under license to YG PLUS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "HATE ME (feat. youra)",
+          "credit": "Lee Young Ji & WOOGIE",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1581062675",
+          "url": "https://music.apple.com/us/song/1581062675"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "Hometown, Pt. 1 (Original Television Soundtrack) - Single",
+      "release_date": "2021-09-30",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1587847208",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1587847208",
+      "rights_credit": "℗ 2021 STONE MUSIC",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "soundtrack",
+      "tracks": [
+        {
+          "title": "Remember",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1587847212",
+          "url": "https://music.apple.com/us/song/1587847212"
+        },
+        {
+          "title": "Remember (Instrumental)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1587847218",
+          "url": "https://music.apple.com/us/song/1587847218",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "dot - Single",
+      "release_date": "2020-02-23",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1673879084",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1673879084",
+      "rights_credit": "℗ 2020 MUN HWA IN, under license to Glitters",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "More (feat. GIRIBOY)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1673879085",
+          "url": "https://music.apple.com/us/song/1673879085"
+        },
+        {
+          "title": "Night Running (feat. John Park)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1673879356",
+          "url": "https://music.apple.com/us/song/1673879356"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "B side - EP",
+      "release_date": "2019-03-05",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1673887826",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1673887826",
+      "rights_credit": "℗ 2019 MUN HWA IN, under license to Glitters",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Flicker (Feat. Car, the garden)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1673887828",
+          "url": "https://music.apple.com/us/song/1673887828"
+        },
+        {
+          "title": "Dance",
+          "credit": "youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1673887829",
+          "url": "https://music.apple.com/us/song/1673887829"
+        },
+        {
+          "title": "Laundry",
+          "credit": "youra",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1673887830",
+          "url": "https://music.apple.com/us/song/1673887830"
+        },
+        {
+          "title": "Kung",
+          "credit": "youra",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1673887831",
+          "url": "https://music.apple.com/us/song/1673887831"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "Swim (From \"THE FAN 3ROUND, Pt. 2\") - Single",
+      "release_date": "2019-01-05",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1673895278",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1673895278",
+      "rights_credit": "℗ 2019 MUN HWA IN, under license to Glitters",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Swim (From \"THE FAN 3ROUND, Pt. 2\")",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1673895281",
+          "url": "https://music.apple.com/us/song/1673895281"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "You (From \"THE FAN 4ROUND, Pt. 1\") - Single",
+      "release_date": "2019-01-12",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1673895325",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1673895325",
+      "rights_credit": "℗ 2019 MUN HWA IN, under license to Glitters",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "You (From \"THE FAN 4ROUND, Pt. 1\")",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1673895326",
+          "url": "https://music.apple.com/us/song/1673895326"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "Leellamarz & TOIL",
+      "credit_scope": "featured",
+      "album_title": "Human Addict (feat. youra) - Single",
+      "release_date": "2020-02-28",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1678273968",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1678273968",
+      "rights_credit": "℗ 2020 Ambition Musik",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Human Addict (feat. youra)",
+          "credit": "Leellamarz & TOIL",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1678273976",
+          "url": "https://music.apple.com/us/song/1678273976"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "(1)",
+      "release_date": "2023-07-07",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1695683074",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1695683074",
+      "rights_credit": "℗ 2023 youra",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "(Motif)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1695683077",
+          "url": "https://music.apple.com/us/song/1695683077"
+        },
+        {
+          "title": "(Throat)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1695683079",
+          "url": "https://music.apple.com/us/song/1695683079"
+        },
+        {
+          "title": "(Faded)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1695683081",
+          "url": "https://music.apple.com/us/song/1695683081"
+        },
+        {
+          "title": "(The Cherry Trees)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1695683082",
+          "url": "https://music.apple.com/us/song/1695683082"
+        },
+        {
+          "title": "(He or She)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1695683297",
+          "url": "https://music.apple.com/us/song/1695683297"
+        },
+        {
+          "title": "(Trapped in The Zoo!)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1695683299",
+          "url": "https://music.apple.com/us/song/1695683299"
+        },
+        {
+          "title": "(Tentacles)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "1695683300",
+          "url": "https://music.apple.com/us/song/1695683300"
+        },
+        {
+          "title": "(I Sing, I′ve No Shape, I′m Incomplete, and I Fly)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 8,
+          "provider_id": "1695683302",
+          "url": "https://music.apple.com/us/song/1695683302"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "Project MU:FIRM",
+      "credit_scope": "featured",
+      "album_title": "Lie (feat. youra) - Single",
+      "release_date": "2023-12-15",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1721276893",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1721276893",
+      "rights_credit": "℗ 2023 NONUNI ENTERTAINMENT under licence to Genie Music Corporation",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Lie (feat. youra)",
+          "credit": "Project MU:FIRM",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1721276894",
+          "url": "https://music.apple.com/us/song/1721276894"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "Worm In The Apple - Single",
+      "release_date": "2024-01-27",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1727070881",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1727070881",
+      "rights_credit": "℗ 2024 youra",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Worm In The Apple",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1727071042",
+          "url": "https://music.apple.com/us/song/1727071042"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "101(Home Home) - Single",
+      "release_date": "2024-02-17",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1731106405",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1731106405",
+      "rights_credit": "℗ 2024 youra",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "101(Home Home)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1731106407",
+          "url": "https://music.apple.com/us/song/1731106407"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra & Mandong",
+      "credit_scope": "joint_release",
+      "album_title": "The lion that became cheese - Single",
+      "release_date": "2024-06-09",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1750404584",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1750404584",
+      "rights_credit": "℗ 2024 youra",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Countlessly",
+          "credit": "youra & Mandong",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1750404587",
+          "url": "https://music.apple.com/us/song/1750404587"
+        },
+        {
+          "title": "Moshi feels",
+          "credit": "youra & Mandong",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1750404873",
+          "url": "https://music.apple.com/us/song/1750404873"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "RAL 9002 (feat. HEIZE) - Single",
+      "release_date": "2020-12-23",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1754267247",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1754267247",
+      "rights_credit": "℗ 2020 2020 MUN HWA IN under license to Glitters",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "RAL 9002 (feat. HEIZE)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1754267571",
+          "url": "https://music.apple.com/us/song/1754267571"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "Virus Mix - Single",
+      "release_date": "2020-07-28",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1754267389",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1754267389",
+      "rights_credit": "℗ 2020 2020 MUN HWA IN under license to Glitters",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "수영해 (Virus Edit)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1754267394",
+          "url": "https://music.apple.com/us/song/1754267394"
+        },
+        {
+          "title": "Homework!",
+          "credit": "youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1754267410",
+          "url": "https://music.apple.com/us/song/1754267410"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "Pacemaker - Single",
+      "release_date": "2021-07-12",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1754267501",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1754267501",
+      "rights_credit": "℗ 2021 2021 MUN HWA IN under license to Glitters",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Roller Coaster",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1754267506",
+          "url": "https://music.apple.com/us/song/1754267506"
+        },
+        {
+          "title": "Seoul Cyborg",
+          "credit": "youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1754267508",
+          "url": "https://music.apple.com/us/song/1754267508"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "Rawww - Single",
+      "release_date": "2021-11-20",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1754267507",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1754267507",
+      "rights_credit": "℗ 2021 2021 MUN HWA IN under license to Glitters",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Rawww",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1754267810",
+          "url": "https://music.apple.com/us/song/1754267810"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "GAUSSIAN - EP",
+      "release_date": "2021-02-02",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1754267581",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1754267581",
+      "rights_credit": "℗ 2021 2021 MUN HWA IN under license to Glitters",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "MIMI",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1754267585",
+          "url": "https://music.apple.com/us/song/1754267585"
+        },
+        {
+          "title": "PINK!",
+          "credit": "youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1754267586",
+          "url": "https://music.apple.com/us/song/1754267586"
+        },
+        {
+          "title": "ZEBRA",
+          "credit": "youra",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1754267590",
+          "url": "https://music.apple.com/us/song/1754267590"
+        },
+        {
+          "title": "AIRPLANE MODE",
+          "credit": "youra",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1754267728",
+          "url": "https://music.apple.com/us/song/1754267728"
+        },
+        {
+          "title": "BYE BYE",
+          "credit": "youra",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1754267730",
+          "url": "https://music.apple.com/us/song/1754267730"
+        },
+        {
+          "title": "RAL 9002 (feat. HEIZE)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1754267744",
+          "url": "https://music.apple.com/us/song/1754267744"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "Best regards - Single",
+      "release_date": "2022-03-07",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1754267781",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1754267781",
+      "rights_credit": "℗ 2022 2022 MUN HWA IN under license to Glitters",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Best regards",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1754267785",
+          "url": "https://music.apple.com/us/song/1754267785"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra & Mandong",
+      "credit_scope": "joint_release",
+      "album_title": "The Vibe is a Chance - EP",
+      "release_date": "2022-11-21",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1754268040",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1754268040",
+      "rights_credit": "℗ 2022 2022 MUN HWA IN under license to Glitters",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "The Fin",
+          "credit": "youra & Mandong",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1754268041",
+          "url": "https://music.apple.com/us/song/1754268041"
+        },
+        {
+          "title": "Vacancy Hugs Time",
+          "credit": "youra & Mandong",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1754268042",
+          "url": "https://music.apple.com/us/song/1754268042"
+        },
+        {
+          "title": "Sag",
+          "credit": "youra & Mandong",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1754268047",
+          "url": "https://music.apple.com/us/song/1754268047"
+        },
+        {
+          "title": "Sally, Go Wild!",
+          "credit": "youra & Mandong",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1754268307",
+          "url": "https://music.apple.com/us/song/1754268307"
+        },
+        {
+          "title": "If There's a Sail",
+          "credit": "youra & Mandong",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1754268380",
+          "url": "https://music.apple.com/us/song/1754268380"
+        },
+        {
+          "title": "Sorcery Soup",
+          "credit": "youra & Mandong",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1754268385",
+          "url": "https://music.apple.com/us/song/1754268385"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "Jungle Bike - Single",
+      "release_date": "2022-08-04",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1754268109",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1754268109",
+      "rights_credit": "℗ 2022 2022 MUN HWA IN under license to Glitters",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Jungle Bike",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1754268115",
+          "url": "https://music.apple.com/us/song/1754268115"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "APRO",
+      "credit_scope": "featured",
+      "album_title": "Fragile (feat. youra & pH-1) - Single",
+      "release_date": "2021-04-24",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1781856180",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1781856180",
+      "rights_credit": "℗ 2021 WAVY",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Fragile (feat. youra & pH-1)",
+          "credit": "APRO",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1781856191",
+          "url": "https://music.apple.com/us/song/1781856191"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "CHE",
+      "credit_scope": "featured",
+      "album_title": "About Us (Feat. youra) - Single",
+      "release_date": "2021-06-05",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1787531330",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1787531330",
+      "rights_credit": "℗ 2021 EGO Group Ltd.,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "About Us (Feat. youra)",
+          "credit": "CHE",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1787531331",
+          "url": "https://music.apple.com/us/song/1787531331"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "A side - EP",
+      "release_date": "2025-03-21",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1802835495",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1802835495",
+      "rights_credit": "℗ 2025 youra",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "15 Years Old",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1802835496",
+          "url": "https://music.apple.com/us/song/1802835496"
+        },
+        {
+          "title": "Poetry Book",
+          "credit": "youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1802835830",
+          "url": "https://music.apple.com/us/song/1802835830"
+        },
+        {
+          "title": "Schröding-ding Cat",
+          "credit": "youra",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1802835837",
+          "url": "https://music.apple.com/us/song/1802835837"
+        },
+        {
+          "title": "That Love Ballad",
+          "credit": "youra",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1802835840",
+          "url": "https://music.apple.com/us/song/1802835840"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "Law and The City, Pt. 4 (Original Soundtrack) - Single",
+      "release_date": "2025-08-03",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1830185885",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1830185885",
+      "rights_credit": "℗ 2025 STONE MUSIC, CJ ENM STUDIOS",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "release_role": "soundtrack",
+      "tracks": [
+        {
+          "title": "I want to know",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1830185887",
+          "url": "https://music.apple.com/us/song/1830185887"
+        },
+        {
+          "title": "I want to know (Instrumental)",
+          "credit": "youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1830185888",
+          "url": "https://music.apple.com/us/song/1830185888",
+          "recording_variant": "instrumental"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "1993 - Single",
+      "release_date": "2025-12-25",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1863583586",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1863583586",
+      "rights_credit": "℗ 2025 youra",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "1993",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1863583590",
+          "url": "https://music.apple.com/us/song/1863583590"
+        }
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "artist_credit": "youra",
+      "credit_scope": "lead",
+      "album_title": "Brush - EP",
+      "release_date": "2026-07-09",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6788589667",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6788589667",
+      "rights_credit": "℗ 2026 youra",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "HELP",
+          "credit": "youra",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6788589668",
+          "url": "https://music.apple.com/us/song/6788589668"
+        },
+        {
+          "title": "EMPTY SEAT",
+          "credit": "youra",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6788589677",
+          "url": "https://music.apple.com/us/song/6788589677"
+        },
+        {
+          "title": "BATHTUB",
+          "credit": "youra",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "6788589878",
+          "url": "https://music.apple.com/us/song/6788589878"
+        },
+        {
+          "title": "MELASMA",
+          "credit": "youra",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "6788589880",
+          "url": "https://music.apple.com/us/song/6788589880"
+        },
+        {
+          "title": "A GOOD NIGHT’S SLEEP FOR CATS: NOCTURNE, OP. 1 NO. 1",
+          "credit": "youra",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "6788589888",
+          "url": "https://music.apple.com/us/song/6788589888"
+        }
+      ]
     }
   ],
   "artist_catalog_checks": [
@@ -2917,6 +3966,46 @@
       ],
       "release_versions": 20,
       "track_versions": 72,
+      "exclusions": [
+        "credits not returned in this storefront lookup",
+        "other territories",
+        "music videos"
+      ]
+    },
+    {
+      "artist_id": "youra",
+      "provider": "apple_music",
+      "storefront": "US",
+      "provider_artist_id": "1401174849",
+      "catalog_source": "https://music.apple.com/us/artist/youra/1401174849",
+      "checked_on": "2026-12-19",
+      "coverage": "all_lead_artist_albums_returned_in_this_storefront",
+      "release_ids": [
+        "1515090606",
+        "1523641515",
+        "1587847208",
+        "1673879084",
+        "1673887826",
+        "1673895278",
+        "1673895325",
+        "1673896721",
+        "1695683074",
+        "1727070881",
+        "1731106405",
+        "1754267247",
+        "1754267389",
+        "1754267501",
+        "1754267507",
+        "1754267581",
+        "1754267781",
+        "1754268109",
+        "1802835495",
+        "1830185885",
+        "1863583586",
+        "6788589667"
+      ],
+      "release_versions": 22,
+      "track_versions": 50,
       "exclusions": [
         "credits not returned in this storefront lookup",
         "other territories",

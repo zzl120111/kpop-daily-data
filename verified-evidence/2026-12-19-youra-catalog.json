@@ -1,0 +1,203 @@
+{
+  "schema": "kpulse-catalog-evidence.v1",
+  "reviewed_on": "2026-12-19",
+  "artist_id": "youra",
+  "scope": "Apple Music US artist 1401174849: 22 exact lead, 5 joint, 5 featured. All returned tracklists checked; my was already cataloged. Does not establish worldwide completeness or unique compositions.",
+  "artist_source": "https://music.apple.com/us/artist/youra/1401174849",
+  "identity_source": "https://www.munhwain.kr/youra",
+  "joint_album_source": "https://music.bugs.co.kr/album/20528833",
+  "releases": [
+    {
+      "source": "https://music.apple.com/us/album/1401173679",
+      "credit_scope": "joint_release",
+      "tracks": 2,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1446261127",
+      "credit_scope": "joint_release",
+      "tracks": 2,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1472984570",
+      "credit_scope": "joint_release",
+      "tracks": 2,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1515090606",
+      "credit_scope": "lead",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1523641515",
+      "credit_scope": "lead",
+      "tracks": 2,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1581062674",
+      "credit_scope": "featured",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1587847208",
+      "credit_scope": "lead",
+      "tracks": 2,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1673879084",
+      "credit_scope": "lead",
+      "tracks": 2,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1673887826",
+      "credit_scope": "lead",
+      "tracks": 4,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1673895278",
+      "credit_scope": "lead",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1673895325",
+      "credit_scope": "lead",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1673896721",
+      "credit_scope": "lead",
+      "tracks": 1,
+      "status": "previously_cataloged"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1678273968",
+      "credit_scope": "featured",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1695683074",
+      "credit_scope": "lead",
+      "tracks": 8,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1721276893",
+      "credit_scope": "featured",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1727070881",
+      "credit_scope": "lead",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1731106405",
+      "credit_scope": "lead",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1750404584",
+      "credit_scope": "joint_release",
+      "tracks": 2,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1754267247",
+      "credit_scope": "lead",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1754267389",
+      "credit_scope": "lead",
+      "tracks": 2,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1754267501",
+      "credit_scope": "lead",
+      "tracks": 2,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1754267507",
+      "credit_scope": "lead",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1754267581",
+      "credit_scope": "lead",
+      "tracks": 6,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1754267781",
+      "credit_scope": "lead",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1754268040",
+      "credit_scope": "joint_release",
+      "tracks": 6,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1754268109",
+      "credit_scope": "lead",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1781856180",
+      "credit_scope": "featured",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1787531330",
+      "credit_scope": "featured",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1802835495",
+      "credit_scope": "lead",
+      "tracks": 4,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1830185885",
+      "credit_scope": "lead",
+      "tracks": 2,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/1863583586",
+      "credit_scope": "lead",
+      "tracks": 1,
+      "status": "added"
+    },
+    {
+      "source": "https://music.apple.com/us/album/6788589667",
+      "credit_scope": "lead",
+      "tracks": 5,
+      "status": "added"
+    }
+  ]
+}
