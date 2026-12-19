@@ -1,0 +1,536 @@
+{
+  "schema": "kpulse-artist-discography-verification.v1",
+  "checked_on": "2026-12-19",
+  "artist_id": "hyolyn",
+  "provider": "apple_music",
+  "storefront": "US",
+  "artist_index": "https://itunes.apple.com/lookup?id=766141963&entity=album&limit=200&country=us",
+  "index_release_count": 73,
+  "added_editions": 71,
+  "added_track_appearances": 113,
+  "existing_already_verified": [
+    "766141955"
+  ],
+  "checks": [
+    {
+      "release_id": "766141955",
+      "api_advertised_items": 10,
+      "returned_audio": 10,
+      "hyolyn_credited_tracks": 10,
+      "scope": "lead"
+    },
+    {
+      "release_id": "943678552",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1173726938",
+      "api_advertised_items": 6,
+      "returned_audio": 6,
+      "hyolyn_credited_tracks": 6,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1353706932",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "featured"
+    },
+    {
+      "release_id": "1527730978",
+      "api_advertised_items": 6,
+      "returned_audio": 6,
+      "hyolyn_credited_tracks": 6,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1634367274",
+      "api_advertised_items": 6,
+      "returned_audio": 6,
+      "hyolyn_credited_tracks": 6,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1069235072",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1226923682",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1033728113",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "503081521",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1426314046",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1253887518",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1464643545",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "503933872",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1604350230",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1619951910",
+      "api_advertised_items": 3,
+      "returned_audio": 3,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "955096611",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1171281787",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1625813105",
+      "api_advertised_items": 3,
+      "returned_audio": 3,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1579997340",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1048511148",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1762135850",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1169272605",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1601365789",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "6790724696",
+      "api_advertised_items": 7,
+      "returned_audio": 7,
+      "hyolyn_credited_tracks": 7,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1696075546",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1547794695",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1835628869",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "997205489",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1149171386",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1575325744",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1134799277",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1547794276",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1541584402",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1423062848",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1496926561",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1068339443",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1825091882",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1537075325",
+      "api_advertised_items": 3,
+      "returned_audio": 3,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1547793718",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1620514344",
+      "api_advertised_items": 4,
+      "returned_audio": 4,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "6838234593",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1860533731",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1719221851",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1607242796",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1334607539",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "691016457",
+      "api_advertised_items": 9,
+      "returned_audio": 8,
+      "hyolyn_credited_tracks": 2,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1649688515",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1347959112",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "featured"
+    },
+    {
+      "release_id": "1630347646",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1866811840",
+      "api_advertised_items": 3,
+      "returned_audio": 3,
+      "hyolyn_credited_tracks": 2,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1604724866",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "6817241761",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1610502978",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1608493323",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "6808607149",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1860415621",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1811624996",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "featured"
+    },
+    {
+      "release_id": "1895984959",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1857886470",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1721098727",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1740279609",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1896006687",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1782027253",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1781139679",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1859812235",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1448672486",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "lead"
+    },
+    {
+      "release_id": "1896006595",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    },
+    {
+      "release_id": "6766005264",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 1,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1612398800",
+      "api_advertised_items": 2,
+      "returned_audio": 2,
+      "hyolyn_credited_tracks": 2,
+      "scope": "joint_release"
+    },
+    {
+      "release_id": "1829925414",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "featured"
+    },
+    {
+      "release_id": "1764910296",
+      "api_advertised_items": 1,
+      "returned_audio": 1,
+      "hyolyn_credited_tracks": 1,
+      "scope": "lead"
+    }
+  ],
+  "exclusions": [
+    {
+      "provider_release_id": "1540944206",
+      "reason": "No audio rows returned from US Apple lookup; Spotify carries this track as a separately scoped source.",
+      "corroboration": "https://open.spotify.com/track/50yIFWjoSrru0xtWbvsQyz"
+    }
+  ],
+  "cross_checks": [
+    "https://www.melon.com/album/detail.htm?albumId=2217251",
+    "https://music.apple.com/us/album/love-hate/766141955"
+  ],
+  "scope_notes": [
+    "Group and solo primary credits are kept distinct, as are joint leads and explicitly featured appearances. Compilation track entries named only for other performers are not assigned to HYOLYN.",
+    "For Master's Sun Part 3 the U.S. lookup advertised 9 but returned 8 audio entries; only the two expressly credited to HYOLYN were included.",
+    "Album editions, alternate OST releases and instrumentals are release-track appearances rather than unique compositions."
+  ]
+}

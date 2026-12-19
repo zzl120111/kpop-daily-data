@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-19",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 176,
-  "track_count": 484,
+  "release_count": 247,
+  "track_count": 597,
   "records": [
     {
       "artist_id": "youra",
@@ -6642,6 +6642,2046 @@
           "url": "https://music.apple.com/us/song/1843595803"
         }
       ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN & Jooyoung",
+      "credit_scope": "joint_release",
+      "album_title": "Erase - Single",
+      "release_date": "2014-11-20",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "943678552",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/943678552",
+      "rights_credit": "℗ 2014 STARSHIP X,under license to Kakao Entertainment",
+      "coverage": "verified_artist_credited_tracks_within_release",
+      "tracks": [
+        {
+          "title": "Erase (feat. Iron)",
+          "credit": "HYOLYN & Jooyoung",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "943678564",
+          "url": "https://music.apple.com/us/song/943678564"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "It's Me - EP",
+      "release_date": "2016-11-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1173726938",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1173726938",
+      "rights_credit": "℗ 2016 Starship Entertainment,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Paradise",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1173726977",
+          "url": "https://music.apple.com/us/song/1173726977"
+        },
+        {
+          "title": "Love Like This (feat. Dok2)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1173726979",
+          "url": "https://music.apple.com/us/song/1173726979"
+        },
+        {
+          "title": "One Step (feat. Jay Park)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1173726980",
+          "url": "https://music.apple.com/us/song/1173726980"
+        },
+        {
+          "title": "꺼져 Go Away",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1173726981",
+          "url": "https://music.apple.com/us/song/1173726981"
+        },
+        {
+          "title": "Slow (feat. 주헌)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1173726982",
+          "url": "https://music.apple.com/us/song/1173726982"
+        },
+        {
+          "title": "Dope",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1173726983",
+          "url": "https://music.apple.com/us/song/1173726983"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "GOT7",
+      "credit_scope": "featured",
+      "album_title": "One and Only You (feat. Hyolyn) - Single",
+      "release_date": "2018-02-28",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1353706932",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1353706932",
+      "rights_credit": "℗ 2018 JYP Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "One and Only You (feat. Hyolyn)",
+          "credit": "GOT7",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1353706938",
+          "url": "https://music.apple.com/us/song/1353706938"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "SAY MY NAME - EP",
+      "release_date": "2020-08-19",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1527730978",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1527730978",
+      "rights_credit": "℗ 2020 (주)브리지",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Morning Call",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1527730979",
+          "url": "https://music.apple.com/us/song/1527730979"
+        },
+        {
+          "title": "SAY MY NAME",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1527730980",
+          "url": "https://music.apple.com/us/song/1527730980"
+        },
+        {
+          "title": "Dally (feat. GRAY)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1527730981",
+          "url": "https://music.apple.com/us/song/1527730981"
+        },
+        {
+          "title": "SEE SEA",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1527730982",
+          "url": "https://music.apple.com/us/song/1527730982"
+        },
+        {
+          "title": "BAE",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1527730983",
+          "url": "https://music.apple.com/us/song/1527730983"
+        },
+        {
+          "title": "9LIVES",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1527730984",
+          "url": "https://music.apple.com/us/song/1527730984"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "iCE - EP",
+      "release_date": "2022-07-18",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1634367274",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1634367274",
+      "rights_credit": "℗ 2022 브리지엔터테인먼트, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Over you",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1634367276",
+          "url": "https://music.apple.com/us/song/1634367276"
+        },
+        {
+          "title": "NO THANKS",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1634367277",
+          "url": "https://music.apple.com/us/song/1634367277"
+        },
+        {
+          "title": "BODY TALK",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1634367278",
+          "url": "https://music.apple.com/us/song/1634367278"
+        },
+        {
+          "title": "Ah yeah",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "1634367280",
+          "url": "https://music.apple.com/us/song/1634367280"
+        },
+        {
+          "title": "Layin' Low (feat. Jooyoung)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "1634367281",
+          "url": "https://music.apple.com/us/song/1634367281"
+        },
+        {
+          "title": "Waka Boom (feat. Lee Young Ji)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "1634367282",
+          "url": "https://music.apple.com/us/song/1634367282"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN, BUMKEY & Jooyoung",
+      "credit_scope": "joint_release",
+      "album_title": "Love Line - Single",
+      "release_date": "2015-12-18",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1069235072",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1069235072",
+      "rights_credit": "℗ Starship X(스타쉽 엑스),under license to Kakao M Corp.",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Love Line",
+          "credit": "HYOLYN, BUMKEY & Jooyoung",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1069235073",
+          "url": "https://music.apple.com/us/song/1069235073"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN & CHANGMO",
+      "credit_scope": "joint_release",
+      "album_title": "Blue Moon - Single",
+      "release_date": "2017-04-14",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1226923682",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1226923682",
+      "rights_credit": "℗ 2017 Starship Entertainment,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Blue Moon",
+          "credit": "HYOLYN & CHANGMO",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1226923909",
+          "url": "https://music.apple.com/us/song/1226923909"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN, ZICO & Paloalto",
+      "credit_scope": "joint_release",
+      "album_title": "Dark Panda - Single",
+      "release_date": "2015-08-26",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1033728113",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1033728113",
+      "rights_credit": "℗ 2015 STARSHIP X,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Dark Panda",
+          "credit": "HYOLYN, ZICO & Paloalto",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1033728116",
+          "url": "https://music.apple.com/us/song/1033728116"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "I Choose To Love You (From \"사랑을 보다2\") - Single",
+      "release_date": "2012-01-19",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "503081521",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/503081521",
+      "rights_credit": "℗ 2012 스타쉽엔터테인먼트 (Starship Ent.), under license to Loen Entertainment Inc.",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "I Choose To Love You (From \"사랑을 보다2\")",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "503081525",
+          "url": "https://music.apple.com/us/song/503081525"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "BAE - Single",
+      "release_date": "2018-08-16",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1426314046",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1426314046",
+      "rights_credit": "℗ 2018 ㈜브리지",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "BAE",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1426314295",
+          "url": "https://music.apple.com/us/song/1426314295"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN & Kisum",
+      "credit_scope": "joint_release",
+      "album_title": "Fruity - Single",
+      "release_date": "2017-06-29",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1253887518",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1253887518",
+      "rights_credit": "℗ 2017 Starship Entertainment,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Fruity",
+          "credit": "HYOLYN & Kisum",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1253887871",
+          "url": "https://music.apple.com/us/song/1253887871"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "youknowbetter - Single",
+      "release_date": "2019-05-22",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1464643545",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1464643545",
+      "rights_credit": "℗ 2019 ㈜브리지",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "youknowbetter",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1464643546",
+          "url": "https://music.apple.com/us/song/1464643546"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "Ailee, HYOLYN & Ji Yeon",
+      "credit_scope": "joint_release",
+      "album_title": "Super Star (From \"Dream High 2,\" Pt. 4) - Single",
+      "release_date": "2012-02-21",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "503933872",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/503933872",
+      "rights_credit": "℗ 2012 Holym",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Super Star (From \"Dream High 2,\" Pt. 4)",
+          "credit": "Ailee, HYOLYN & Ji Yeon",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "503933880",
+          "url": "https://music.apple.com/us/song/503933880"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Layin' Low (feat. Jooyoung) - Single",
+      "release_date": "2022-01-12",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1604350230",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1604350230",
+      "rights_credit": "℗ 2022 브리지엔터테인먼트, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Layin' Low (feat. Jooyoung)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1604350231",
+          "url": "https://music.apple.com/us/song/1604350231"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "VIVIZ, Kep1er & HYOLYN",
+      "credit_scope": "joint_release",
+      "album_title": "<Queendom>, Pt. 2-2 - Single",
+      "release_date": "2022-04-22",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1619951910",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1619951910",
+      "rights_credit": "℗ 2022 STONE MUSIC",
+      "coverage": "verified_artist_credited_tracks_within_release",
+      "tracks": [
+        {
+          "title": "So What",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1619952374",
+          "url": "https://music.apple.com/us/song/1619952374"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "San E & HYOLYN",
+      "credit_scope": "joint_release",
+      "album_title": "Coach Me (feat. Jooheon) - Single",
+      "release_date": "2015-01-02",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "955096611",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/955096611",
+      "rights_credit": "℗ 2015 Starship Entertainment,under license to Kakao Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Coach Me (feat. Jooheon)",
+          "credit": "San E & HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "955096612",
+          "url": "https://music.apple.com/us/song/955096612"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "One Step (feat. Jay Park) - Single",
+      "release_date": "2016-11-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1171281787",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1171281787",
+      "rights_credit": "℗ 스타쉽 엔터테인먼트(Starship Entertainment),under license to Kakao M Corp.",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "One Step (feat. Jay Park)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1171282016",
+          "url": "https://music.apple.com/us/song/1171282016"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "LOONA, Brave Girls & HYOLYN",
+      "credit_scope": "joint_release",
+      "album_title": "<Queendom2> FANtastic QUEENDOM, Pt. 1-2 - Single",
+      "release_date": "2022-05-26",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1625813105",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1625813105",
+      "rights_credit": "℗ 2022 STONE MUSIC",
+      "coverage": "verified_artist_credited_tracks_within_release",
+      "tracks": [
+        {
+          "title": "See Sea, BAE",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1625813415",
+          "url": "https://music.apple.com/us/song/1625813415"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN & Dasom",
+      "credit_scope": "joint_release",
+      "album_title": "Summer or Summer - Single",
+      "release_date": "2021-08-10",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1579997340",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1579997340",
+      "rights_credit": "℗ 2021 VIVO WAVE",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Summer or Summer",
+          "credit": "HYOLYN & Dasom",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1579997341",
+          "url": "https://music.apple.com/us/song/1579997341"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "사랑 할 때 아니야 (feat. 박재범 & 지구인) [From \"언프리티 랩스타 2 Track 5\"] - Single",
+      "release_date": "2015-10-10",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1048511148",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1048511148",
+      "rights_credit": "℗ CJ E&M",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Money (feat. Jay Park & Geegooin) [From “Unpretty Rapstar 2 Track 5”]",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1048511154",
+          "url": "https://music.apple.com/us/song/1048511154"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Wait - Single",
+      "release_date": "2024-08-12",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1762135850",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1762135850",
+      "rights_credit": "℗ 2024 브리지엔터테인먼트, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Wait",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1762135851",
+          "url": "https://music.apple.com/us/song/1762135851"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Love Like This (feat. Dok2) - Single",
+      "release_date": "2016-10-26",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1169272605",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1169272605",
+      "rights_credit": "℗ 스타쉽엔터테인먼트(Starship Entertainment),under license to Loen Entertainment Inc",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Love Like This (feat. Dok2)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1169272747",
+          "url": "https://music.apple.com/us/song/1169272747"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "A-Ha - Single",
+      "release_date": "2021-12-22",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1601365789",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1601365789",
+      "rights_credit": "℗ 2021 브리지엔터테인먼트, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "A-Ha",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1601365791",
+          "url": "https://music.apple.com/us/song/1601365791"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "OriginaLyn",
+      "release_date": "2026-07-22",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6790724696",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6790724696",
+      "rights_credit": "℗ 2026 알이에이치엔터테인먼트, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "ChecK",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6790724698",
+          "url": "https://music.apple.com/us/song/6790724698"
+        },
+        {
+          "title": "OFFLINE",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6790724700",
+          "url": "https://music.apple.com/us/song/6790724700"
+        },
+        {
+          "title": "SHOTTY",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "6790724701",
+          "url": "https://music.apple.com/us/song/6790724701"
+        },
+        {
+          "title": "Bon appétit",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "6790724702",
+          "url": "https://music.apple.com/us/song/6790724702"
+        },
+        {
+          "title": "What U Like",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "6790724703",
+          "url": "https://music.apple.com/us/song/6790724703"
+        },
+        {
+          "title": "YOU AND I",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "6790725066",
+          "url": "https://music.apple.com/us/song/6790725066"
+        },
+        {
+          "title": "Standing On The Edge",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 7,
+          "provider_id": "6790725067",
+          "url": "https://music.apple.com/us/song/6790725067"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "This love (feat. Paul Blanco) - Single",
+      "release_date": "2023-07-12",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1696075546",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1696075546",
+      "rights_credit": "℗ 2023 브리지엔터테인먼트, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "This love (feat. Paul Blanco)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1696075547",
+          "url": "https://music.apple.com/us/song/1696075547"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Dally (feat. GRAY) - Single",
+      "release_date": "2018-04-23",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1547794695",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1547794695",
+      "rights_credit": "℗ 2018 ㈜브리지, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Dally (feat. GRAY)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1547794697",
+          "url": "https://music.apple.com/us/song/1547794697"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "SHOTTY - Single",
+      "release_date": "2025-09-02",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1835628869",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1835628869",
+      "rights_credit": "℗ 2025 알이에이치엔터테인먼트, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "SHOTTY",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1835628871",
+          "url": "https://music.apple.com/us/song/1835628871"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Mendorong Totot (Original Television Soundtrack), Pt. 3 - Single",
+      "release_date": "2015-05-21",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "997205489",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/997205489",
+      "rights_credit": "℗ 본팩토리월드와이드(Bonfactory Worldwide),under license to Kakao M Corp.",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Come a Little Closer",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "997205490",
+          "url": "https://music.apple.com/us/song/997205490"
+        },
+        {
+          "title": "Come a Little Closer (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "997205492",
+          "url": "https://music.apple.com/us/song/997205492"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "Yang Da Il & HYOLYN",
+      "credit_scope": "joint_release",
+      "album_title": "And Then - Single",
+      "release_date": "2016-08-31",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1149171386",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1149171386",
+      "rights_credit": "℗ 브랜뉴뮤직(BRANDNEW MUSIC),under license to Kakao M Corp.",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "And Then",
+          "credit": "Yang Da Il & HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1149171506",
+          "url": "https://music.apple.com/us/song/1149171506"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "To Find a Reason (feat. Mad Clown & Kim Seungmin) - Single",
+      "release_date": "2021-07-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1575325744",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1575325744",
+      "rights_credit": "℗ 2021 ㈜브리지, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "To Find a Reason (feat. Mad Clown & Kim Seungmin)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1575325745",
+          "url": "https://music.apple.com/us/song/1575325745"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Uncontrollably Fond (Original Television Soundtrack), Pt. 5 - Single",
+      "release_date": "2016-07-15",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1134799277",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1134799277",
+      "rights_credit": "℗ Samhwa Networks, iHQ, Gazi Contents,under license to Kakao M Corp.",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "I Miss You",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1134799375",
+          "url": "https://music.apple.com/us/song/1134799375"
+        },
+        {
+          "title": "I Miss You (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1134799376",
+          "url": "https://music.apple.com/us/song/1134799376"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "SEE SEA - Single",
+      "release_date": "2018-07-20",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1547794276",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1547794276",
+      "rights_credit": "℗ 2018 ㈜브리지, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "SEE SEA",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1547794277",
+          "url": "https://music.apple.com/us/song/1547794277"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Spell - Single",
+      "release_date": "2020-11-23",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1541584402",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1541584402",
+      "rights_credit": "℗ 2020 퍼플스트로필름(purple Straw film),under license to Kakao M Corp.",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Spell",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1541584403",
+          "url": "https://music.apple.com/us/song/1541584403"
+        },
+        {
+          "title": "Spell (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1541584404",
+          "url": "https://music.apple.com/us/song/1541584404"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "30 But 17 (Original Soundtrack), Pt. 2 - Single",
+      "release_date": "2018-08-07",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1423062848",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1423062848",
+      "rights_credit": "℗ 2018 본팩토리(BON FACTORY),under license to Kakao M Corp.",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Just Stay",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1423063023",
+          "url": "https://music.apple.com/us/song/1423063023"
+        },
+        {
+          "title": "Just Stay (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1423063024",
+          "url": "https://music.apple.com/us/song/1423063024"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Hug Me Silently (feat. Crucial Star) - Single",
+      "release_date": "2020-01-31",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1496926561",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1496926561",
+      "rights_credit": "℗ 2020 ㈜브리지",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Hug Me Silently (feat. Crucial Star)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1496926562",
+          "url": "https://music.apple.com/us/song/1496926562"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "The Little Prince (Original Movie Soundtrack) - Turnaround - Single",
+      "release_date": "2015-12-16",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1068339443",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1068339443",
+      "rights_credit": "℗ 와이즈 앤 와이드 엔터테인먼트㈜(WISE&WIDE Entertainment),under license to Kakao M Corp.",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "The Little Prince (Original Movie Soundtrack) - Turnaround",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1068339449",
+          "url": "https://music.apple.com/us/song/1068339449"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "YOU AND I - Single",
+      "release_date": "2025-07-15",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1825091882",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1825091882",
+      "rights_credit": "℗ 2025 알이에이치엔터테인먼트, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "YOU AND I",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1825091883",
+          "url": "https://music.apple.com/us/song/1825091883"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "SUN, HYOLYN & Moon Kim",
+      "credit_scope": "joint_release",
+      "album_title": "Joker & Holly-Queen - Single",
+      "release_date": "2020-10-23",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1537075325",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1537075325",
+      "rights_credit": "℗ 2020 trapisgod Sound,under license to Kakao M Corp.",
+      "coverage": "verified_artist_credited_tracks_within_release",
+      "tracks": [
+        {
+          "title": "Joker & Holly-Queen",
+          "credit": "SUN & HYOLYN",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "1537075420",
+          "url": "https://music.apple.com/us/song/1537075420"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "To Do List - Single",
+      "release_date": "2018-02-06",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1547793718",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1547793718",
+      "rights_credit": "℗ 2018 ㈜브리지, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "To Do List",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1547793719",
+          "url": "https://music.apple.com/us/song/1547793719"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN, Heize, JENYER & KittiB",
+      "credit_scope": "joint_release",
+      "album_title": "Unpretty Rapstar 2 SEMI FINAL, Pt. 1 - EP",
+      "release_date": "2015-11-07",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1620514344",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1620514344",
+      "rights_credit": "℗ 2015 STONE MUSIC",
+      "coverage": "verified_artist_credited_tracks_within_release",
+      "tracks": [
+        {
+          "title": "My Love (feat. Basick)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1620514347",
+          "url": "https://music.apple.com/us/song/1620514347"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "My Santa - Single",
+      "release_date": "2026-11-30",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6838234593",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6838234593",
+      "rights_credit": "℗ 2026 알이에이치엔터테인먼트, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "My Santa",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6838234594",
+          "url": "https://music.apple.com/us/song/6838234594"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Standing On The Edge - Single",
+      "release_date": "2025-12-23",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1860533731",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1860533731",
+      "rights_credit": "℗ 2025 알이에이치엔터테인먼트, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Standing On The Edge",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1860533732",
+          "url": "https://music.apple.com/us/song/1860533732"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "MapleStory M : ADELE (Original Game Soundtrack) - Single",
+      "release_date": "2023-12-15",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1719221851",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1719221851",
+      "rights_credit": "℗ 2023 NECORD",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Noblesse",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1719221860",
+          "url": "https://music.apple.com/us/song/1719221860"
+        },
+        {
+          "title": "Noblesse (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1719221865",
+          "url": "https://music.apple.com/us/song/1719221865"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN & XIA",
+      "credit_scope": "joint_release",
+      "album_title": "Watcha Original <DOUBLE TROUBLE> EPISODE.3 SEXY 'Coming of age ceremony' - Single",
+      "release_date": "2022-01-28",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1607242796",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1607242796",
+      "rights_credit": "℗ 2022 (주)블렌딩",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Coming of age ceremony",
+          "credit": "HYOLYN & XIA",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1607242803",
+          "url": "https://music.apple.com/us/song/1607242803"
+        },
+        {
+          "title": "Coming of age ceremony (Instrumental)",
+          "credit": "HYOLYN & XIA",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1607243173",
+          "url": "https://music.apple.com/us/song/1607243173"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "돈꽃, Pt. 4 (Original Television Soundtrack) - Single",
+      "release_date": "2018-01-13",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1334607539",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1334607539",
+      "rights_credit": "℗ 2018 플랜비뮤직",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Dreamy Love",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1334607669",
+          "url": "https://music.apple.com/us/song/1334607669"
+        },
+        {
+          "title": "Dreamy Love (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1334607670",
+          "url": "https://music.apple.com/us/song/1334607670"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN & Oh Joon Sung",
+      "credit_scope": "joint_release",
+      "album_title": "Master's Sun (Original Television Soundtrack), Pt. 3",
+      "release_date": "2013-08-21",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "691016457",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/691016457",
+      "rights_credit": "℗ 본 팩토리,로엔엔터테인먼트(BON FACTORY,LOEN ENTERTAINMENT),under license to Loen Entertainment Inc",
+      "coverage": "verified_artist_credited_tracks_within_release",
+      "tracks": [
+        {
+          "title": "Crazy of You",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "691016523",
+          "url": "https://music.apple.com/us/song/691016523"
+        },
+        {
+          "title": "Crazy of You (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "691016524",
+          "url": "https://music.apple.com/us/song/691016524"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "GAUS Electronics (Original Soundtrack), Pt. 3 - Single",
+      "release_date": "2022-10-16",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1649688515",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1649688515",
+      "rights_credit": "℗ 2022 GENIE MUSIC, UPVOTE Entertainment under licence to Genie Music Corporation",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "BEGAN",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1649688516",
+          "url": "https://music.apple.com/us/song/1649688516"
+        },
+        {
+          "title": "BEGAN (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1649688745",
+          "url": "https://music.apple.com/us/song/1649688745"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "Justin Oh",
+      "credit_scope": "featured",
+      "album_title": "Jekyll & Hyde (feat. Hyolyn of Sistar) - Single",
+      "release_date": "2017-03-10",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1347959112",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1347959112",
+      "rights_credit": "℗ 2017 SpinninRecords.com",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Jekyll & Hyde (feat. Hyolyn of Sistar)",
+          "credit": "Justin Oh",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1347959563",
+          "url": "https://music.apple.com/us/song/1347959563"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "KASPER, Heize, Ash-B, HYOLYN, Gilme, Ahn Soo-min, Yezi, KittiB, Sua, Yubin & Truedy",
+      "credit_scope": "joint_release",
+      "album_title": "Unpretty Rapstar (Don't Stop) [From \"UNPRETTY RAPSTAR2,\" Pt. 1] - Single",
+      "release_date": "2015-09-12",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1630347646",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1630347646",
+      "rights_credit": "℗ 2015 STONE MUSIC",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Unpretty Rapstar (Don't Stop) [From \"UNPRETTY RAPSTAR2,\" Pt. 1]",
+          "credit": "KASPER, Heize, Ash-B, HYOLYN, Gilme, Ahn Soo-min, Yezi, KittiB, Sua, Yubin & Truedy",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1630347656",
+          "url": "https://music.apple.com/us/song/1630347656"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "LOST ARK & HYOLYN",
+      "credit_scope": "joint_release",
+      "album_title": "LOST ARK (Original Soundtrack): Dear Friends - Single",
+      "release_date": "2026-01-09",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1866811840",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1866811840",
+      "rights_credit": "℗ 2026 LOST ARK, under license to Dreamus",
+      "coverage": "verified_artist_credited_tracks_within_release",
+      "tracks": [
+        {
+          "title": "Dear Friends (Korean Version)",
+          "credit": "LOST ARK & HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1866811842",
+          "url": "https://music.apple.com/us/song/1866811842"
+        },
+        {
+          "title": "Dear Friends",
+          "credit": "LOST ARK & HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1866811843",
+          "url": "https://music.apple.com/us/song/1866811843"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN & TAEIL",
+      "credit_scope": "joint_release",
+      "album_title": "Watcha Original <DOUBLE TROUBLE> EPISODE.2 Crown ‘8282’ - Single",
+      "release_date": "2022-01-14",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1604724866",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1604724866",
+      "rights_credit": "℗ 2022 (주)블렌딩",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "8282",
+          "credit": "HYOLYN & TAEIL",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1604724868",
+          "url": "https://music.apple.com/us/song/1604724868"
+        },
+        {
+          "title": "8282 (Instrumental)",
+          "credit": "HYOLYN & TAEIL",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1604724872",
+          "url": "https://music.apple.com/us/song/1604724872"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "ONE SONG, ONE PEACE - Single",
+      "release_date": "2026-10-03",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6817241761",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6817241761",
+      "rights_credit": "℗ 2026 TRUSTORY Inc., under license to Dreamus",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Bon Voyage",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6817241792",
+          "url": "https://music.apple.com/us/song/6817241792"
+        },
+        {
+          "title": "Bon Voyage (Inst.)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6817241793",
+          "url": "https://music.apple.com/us/song/6817241793"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN & In Seong",
+      "credit_scope": "joint_release",
+      "album_title": "Watcha Original <DOUBLE TROUBLE> EPISODE.4 LEGEND DUET – 'My Lips Warm Coffee’ - Single",
+      "release_date": "2022-02-18",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1610502978",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1610502978",
+      "rights_credit": "℗ 2022 (주)블렌딩",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "My Lips Like Warm Coffee",
+          "credit": "HYOLYN & In Seong",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1610503128",
+          "url": "https://music.apple.com/us/song/1610503128"
+        },
+        {
+          "title": "My Lips Like Warm Coffee (Instrumental)",
+          "credit": "HYOLYN & In Seong",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1610503137",
+          "url": "https://music.apple.com/us/song/1610503137"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "흑기사 (Original Television Soundtrack), Pt. 3 - Single",
+      "release_date": "2017-12-20",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1608493323",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1608493323",
+      "rights_credit": "℗ 2017 MUSIC&NEW",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "태엽시계",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1608493658",
+          "url": "https://music.apple.com/us/song/1608493658"
+        },
+        {
+          "title": "태엽시계 (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1608493666",
+          "url": "https://music.apple.com/us/song/1608493666"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "ChecK (feat. Mad Clown) [Remix] - Single",
+      "release_date": "2026-09-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6808607149",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6808607149",
+      "rights_credit": "℗ 2026 알이에이치엔터테인먼트, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "ChecK (feat. Mad Clown) [Remix]",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6808607151",
+          "url": "https://music.apple.com/us/song/6808607151"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN, Jun Hyo Seong, HyunA, Nicole & Nana",
+      "credit_scope": "joint_release",
+      "album_title": "2012 SBS Gayo Daejeon The Color Of K-Pop 'Dazzling Red' - This Person - Single",
+      "release_date": "2012-12-27",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1860415621",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1860415621",
+      "rights_credit": "℗ 2012 Studio S Co.,Ltd under licence to Genie Music Corporation",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "2012 SBS Gayo Daejeon The Color Of K-Pop 'Dazzling Red' - This Person",
+          "credit": "HYOLYN, Jun Hyo Seong, HyunA, Nicole & Nana",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1860415622",
+          "url": "https://music.apple.com/us/song/1860415622"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "SangJunha",
+      "credit_scope": "featured",
+      "album_title": "Infinite Challenge - Yeongdong Expressway Song Festival - My Life (feat. HYOLYN) - Single",
+      "release_date": "2015-08-22",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1811624996",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1811624996",
+      "rights_credit": "℗ 2015 플랜비뮤직",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Infinite Challenge - Yeongdong Expressway Song Festival - My Life (feat. HYOLYN)",
+          "credit": "SangJunha",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1811624998",
+          "url": "https://music.apple.com/us/song/1811624998"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Mask Singer 471th - Single",
+      "release_date": "2024-11-10",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1895984959",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1895984959",
+      "rights_credit": "℗ 2024 오지큐 블렌딩",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "차마... (언더 더 씨)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6765537829",
+          "url": "https://music.apple.com/us/song/6765537829"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Live Up To Your Name, Dr. Heo, Pt. 2 (Original Television Soundtrack) - Single",
+      "release_date": "2017-08-27",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1857886470",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1857886470",
+      "rights_credit": "℗ 2017 STONE MUSIC",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "ALWAYS",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1857886473",
+          "url": "https://music.apple.com/us/song/1857886473"
+        },
+        {
+          "title": "ALWAYS (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1857886474",
+          "url": "https://music.apple.com/us/song/1857886474"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "My Dangerous Wife, Pt. 1 (Original Television Soundtrack) - Single",
+      "release_date": "2020-10-05",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1721098727",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1721098727",
+      "rights_credit": "℗ 2020 SLL 중앙주식회사",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Return",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1721098728",
+          "url": "https://music.apple.com/us/song/1721098728"
+        },
+        {
+          "title": "Return (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1721098730",
+          "url": "https://music.apple.com/us/song/1721098730"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "UNDER THE GUN (Original Television Soundtrack) Pt. 1 - Single",
+      "release_date": "2024-04-12",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1740279609",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1740279609",
+      "rights_credit": "℗ 2024 MUSIC&NEW",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Fade Away",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1740280198",
+          "url": "https://music.apple.com/us/song/1740280198"
+        },
+        {
+          "title": "Fade Away (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1740280202",
+          "url": "https://music.apple.com/us/song/1740280202"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Mask Singer 463th - Single",
+      "release_date": "2024-09-08",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1896006687",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1896006687",
+      "rights_credit": "℗ 2024 오지큐 블렌딩",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "말리꽃 (언더 더 씨)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6765603717",
+          "url": "https://music.apple.com/us/song/6765603717"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN, Ji Yeon & Ailee",
+      "credit_scope": "joint_release",
+      "album_title": "Super Star (From \"Dream High 2, Pt. 4 (Original Television Soundtrack)\") - Single",
+      "release_date": "2012-02-21",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1782027253",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1782027253",
+      "rights_credit": "℗ 2012 KEYEAST under licence to Genie Music Corporation",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Super Star (From \"Dream High 2, Pt. 4 (Original Television Soundtrack)\")",
+          "credit": "HYOLYN, Ji Yeon & Ailee",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1782027254",
+          "url": "https://music.apple.com/us/song/1782027254"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "HWARANG, Pt. 5 (Music from the Original TV Series) - Single",
+      "release_date": "2017-01-10",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1781139679",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1781139679",
+      "rights_credit": "℗ 2017 KEYEAST under licence to Genie Music Corporation",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Our Tears",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1781139680",
+          "url": "https://music.apple.com/us/song/1781139680"
+        },
+        {
+          "title": "Our Tears (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1781139681",
+          "url": "https://music.apple.com/us/song/1781139681"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "My Love From the Star (Original Soundtrack) Part 4 - Single",
+      "release_date": "2014-01-22",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1859812235",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1859812235",
+      "rights_credit": "℗ 2014 Studio S Co.,Ltd under licence to Genie Music Corporation",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Good bye",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1859812236",
+          "url": "https://music.apple.com/us/song/1859812236"
+        },
+        {
+          "title": "Good bye (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1859812240",
+          "url": "https://music.apple.com/us/song/1859812240"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "My Lawyer, Mr. Joe 2 : Crime and Punishment, Pt. 1 (Original Television Soundtrack) - Single",
+      "release_date": "2019-01-07",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1448672486",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1448672486",
+      "rights_credit": "℗ 2019 MUSIC&NEW",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Stay",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1448672487",
+          "url": "https://music.apple.com/us/song/1448672487"
+        },
+        {
+          "title": "Stay (Instrumental)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1448672488",
+          "url": "https://music.apple.com/us/song/1448672488"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Mask Singer 461th - Single",
+      "release_date": "2024-08-25",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1896006595",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1896006595",
+      "rights_credit": "℗ 2024 오지큐 블렌딩",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "안되는데 (언더 더 씨)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "6765603140",
+          "url": "https://music.apple.com/us/song/6765603140"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "So Soo Bin & HYOLYN",
+      "credit_scope": "joint_release",
+      "album_title": "Mask Singer 467th - Single",
+      "release_date": "2024-10-06",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "6766005264",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/6766005264",
+      "rights_credit": "℗ 2024 오지큐 블렌딩",
+      "coverage": "verified_artist_credited_tracks_within_release",
+      "tracks": [
+        {
+          "title": "천상연 (언더 더 씨)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "6766005268",
+          "url": "https://music.apple.com/us/song/6766005268"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN & KIM DONG HAN",
+      "credit_scope": "joint_release",
+      "album_title": "Watcha Original <DOUBLE TROUBLE> EPISODE.5 History – ‘The way this guy lives’ - Single",
+      "release_date": "2022-03-04",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1612398800",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1612398800",
+      "rights_credit": "℗ 2022 (주)블렌딩",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "The way this guy lives",
+          "credit": "HYOLYN & KIM DONG HAN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1612398806",
+          "url": "https://music.apple.com/us/song/1612398806"
+        },
+        {
+          "title": "The way this guy lives (Instrumental)",
+          "credit": "HYOLYN & KIM DONG HAN",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "1612398814",
+          "url": "https://music.apple.com/us/song/1612398814"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "Justin Oh",
+      "credit_scope": "featured",
+      "album_title": "Jekyll & Hyde (feat. Hyolyn of Sistar) [Extended Mix] - Single",
+      "release_date": "2017-03-10",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1829925414",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1829925414",
+      "rights_credit": "℗ 2017 SpinninRecords.com",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Jekyll & Hyde (feat. Hyolyn of Sistar) [Extended Mix]",
+          "credit": "Justin Oh",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1829925418",
+          "url": "https://music.apple.com/us/song/1829925418"
+        }
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "artist_credit": "HYOLYN",
+      "credit_scope": "lead",
+      "album_title": "Wait (Sped Up) - Single",
+      "release_date": "2024-08-27",
+      "release_date_scope": "apple_catalog_date",
+      "provider": "apple_music",
+      "provider_release_id": "1764910296",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/1764910296",
+      "rights_credit": "℗ 2024 브리지엔터테인먼트, under license to NHN Bugs Corp",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "tracks": [
+        {
+          "title": "Wait (Sped Up)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "1764910297",
+          "url": "https://music.apple.com/us/song/1764910297"
+        }
+      ]
     }
   ],
   "artist_catalog_checks": [
@@ -6904,6 +8944,70 @@
         "unlisted credits or other storefronts",
         "LOONA and subunit catalogue",
         "music videos and physical-only editions"
+      ]
+    },
+    {
+      "artist_id": "hyolyn",
+      "provider": "apple_music",
+      "storefront": "US",
+      "provider_artist_id": "766141963",
+      "catalog_source": "https://music.apple.com/us/artist/hyolyn/766141963",
+      "checked_on": "2026-12-19",
+      "coverage": "partial_lead_artist_albums_returned_in_this_storefront",
+      "release_ids": [
+        "766141955",
+        "1173726938",
+        "1527730978",
+        "1634367274",
+        "503081521",
+        "1426314046",
+        "1464643545",
+        "1604350230",
+        "1171281787",
+        "1048511148",
+        "1762135850",
+        "1169272605",
+        "1601365789",
+        "6790724696",
+        "1696075546",
+        "1547794695",
+        "1835628869",
+        "997205489",
+        "1575325744",
+        "1134799277",
+        "1547794276",
+        "1541584402",
+        "1423062848",
+        "1496926561",
+        "1068339443",
+        "1825091882",
+        "1547793718",
+        "6838234593",
+        "1860533731",
+        "1719221851",
+        "1334607539",
+        "1649688515",
+        "6817241761",
+        "1608493323",
+        "6808607149",
+        "1895984959",
+        "1857886470",
+        "1721098727",
+        "1740279609",
+        "1896006687",
+        "1781139679",
+        "1859812235",
+        "1448672486",
+        "1896006595",
+        "1764910296"
+      ],
+      "release_versions": 45,
+      "track_versions": 90,
+      "exclusions": [
+        "one identified US lead OST listing has no audio rows from the provider lookup",
+        "group and subunit catalogues",
+        "other storefronts and albums outside provider index",
+        "music videos"
       ]
     }
   ]
