@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 256,
-  "track_count": 686,
+  "release_count": 257,
+  "track_count": 695,
   "records": [
     {
       "artist_id": "youra",
@@ -9586,6 +9586,96 @@
           "number": 14,
           "provider_id": "854892876",
           "url": "https://music.apple.com/us/song/854892876"
+        }
+      ]
+    },
+    {
+      "artist_id": "apink",
+      "artist_credit": "Apink (에이핑크)",
+      "credit_scope": "lead",
+      "album_title": "Pink Revolution",
+      "release_date": "2016-09-26",
+      "release_date_scope": "melon_kr_digital_album_date",
+      "provider": "melon",
+      "provider_release_id": "10000879",
+      "source": "https://www.melon.com/album/detail.htm?albumId=10000879",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://apink-japan.com/musics/11972",
+        "https://music.amazon.com/albums/B0745TSML2"
+      ],
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "내가 설렐 수 있게",
+          "credit": "Apink (에이핑크)",
+          "provider_id": "30005102",
+          "url": "https://www.melon.com/song/detail.htm?songId=30005102"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "Oh Yes",
+          "credit": "Apink (에이핑크)",
+          "provider_id": "30005103",
+          "url": "https://www.melon.com/song/detail.htm?songId=30005103"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "Boom Pow Love",
+          "credit": "Apink (에이핑크)",
+          "provider_id": "30005104",
+          "url": "https://www.melon.com/song/detail.htm?songId=30005104"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "Fairy",
+          "credit": "Apink (에이핑크)",
+          "provider_id": "30005105",
+          "url": "https://www.melon.com/song/detail.htm?songId=30005105"
+        },
+        {
+          "number": 5,
+          "disc": 1,
+          "title": "Drummer Boy",
+          "credit": "Apink (에이핑크)",
+          "provider_id": "30005106",
+          "url": "https://www.melon.com/song/detail.htm?songId=30005106"
+        },
+        {
+          "number": 6,
+          "disc": 1,
+          "title": "To. Us",
+          "credit": "Apink (에이핑크)",
+          "provider_id": "30005107",
+          "url": "https://www.melon.com/song/detail.htm?songId=30005107"
+        },
+        {
+          "number": 7,
+          "disc": 1,
+          "title": "Ding Dong",
+          "credit": "Apink (에이핑크)",
+          "provider_id": "30005108",
+          "url": "https://www.melon.com/song/detail.htm?songId=30005108"
+        },
+        {
+          "number": 8,
+          "disc": 1,
+          "title": "Catch me",
+          "credit": "Apink (에이핑크)",
+          "provider_id": "30005109",
+          "url": "https://www.melon.com/song/detail.htm?songId=30005109"
+        },
+        {
+          "number": 9,
+          "disc": 1,
+          "title": "네가 손짓해주면",
+          "credit": "Apink (에이핑크)",
+          "provider_id": "30005110",
+          "url": "https://www.melon.com/song/detail.htm?songId=30005110"
         }
       ]
     }
