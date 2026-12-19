@@ -1,17 +1,17 @@
 {
   "schema": "k-pulse-public-artist-library-release.v1",
-  "version": "7.2.4",
+  "version": "7.2.5",
   "released_on": "2026-12-19",
   "source_version": 7,
-  "data_commit": "649448293e95b79e7242a1e977c5b6e59eb77fe8",
+  "data_commit": "f15a7f710779fa16299d097c4da726952f9c06f5",
   "members": {
     "path": "public/artist-library/member-profiles.json",
-    "count": 100,
-    "groups": 16,
-    "sha256": "28dfbdf1dccddd3bb8ae47e3b4da53fb7b4b69829b3d38d5a84aa1c8301d6c03"
+    "count": 131,
+    "groups": 22,
+    "sha256": "a463f7aa3f33adcf2209c466aa9027ea7871c60b7d6f69a6826442a7c535e6b7"
   },
   "tracks": 843,
   "note": "本版本为公开艺人资料库及已核实成员档案，不等同于日报快照版本。",
-  "verified_profiles": 57,
-  "verified_works": 57
+  "verified_profiles": 63,
+  "verified_works": 63
 }

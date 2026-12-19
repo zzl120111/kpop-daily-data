@@ -2106,6 +2106,248 @@
           "source": "https://music.apple.com/us/album/snow-in-summer-single/6848002950"
         }
       ]
+    },
+    {
+      "id": "wayf-boys",
+      "display_name": "WAYF BOYS",
+      "aliases": [
+        "웨이프 보이즈"
+      ],
+      "type": "男团",
+      "company_credit": null,
+      "date": "2026-08-07",
+      "date_precision": "day",
+      "verified_work": "WAYF BOYS DO",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://www.melon.com/artist/detail.htm?artistId=5161911",
+        "https://music.apple.com/us/album/wayf-boys-do-single/6795804703"
+      ],
+      "note": "项目代际按出道年份计算，与团体“Nu-Kpop 第一代”的自我定位分开。",
+      "profile_key": "wayf-boys",
+      "bk_key": "WAYF BOYS",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [
+        "RYAN",
+        "ANDERSON",
+        "ANDREW",
+        "SAMUEL",
+        "JUN MYEONG"
+      ],
+      "roster_source": "https://www.melon.com/artist/detail.htm?artistId=5161911",
+      "roster_label": "Melon 艺人资料公开阵容",
+      "verified_works": [
+        {
+          "date": "2026-08-07",
+          "title": "WAYF BOYS DO",
+          "source": "https://music.apple.com/us/album/wayf-boys-do-single/6795804703"
+        }
+      ]
+    },
+    {
+      "id": "s2it",
+      "display_name": "S2IT",
+      "aliases": [
+        "에스투잇"
+      ],
+      "type": "女团",
+      "company_credit": null,
+      "date": "2026-03-14",
+      "date_precision": "day",
+      "verified_work": "What I Want",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://www.melon.com/artist/detail.htm?artistId=4832420",
+        "https://music.apple.com/us/album/what-i-want-single/1884234709"
+      ],
+      "note": "仅保留来源可证的公开团体资料。",
+      "profile_key": "s2it",
+      "bk_key": "S2IT",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [
+        "HARU",
+        "YEONSOO",
+        "SEA",
+        "HYOBIN",
+        "SEUNGBI"
+      ],
+      "roster_source": "https://www.melon.com/artist/detail.htm?artistId=4832420",
+      "roster_label": "Melon 艺人资料公开阵容",
+      "verified_works": [
+        {
+          "date": "2026-03-14",
+          "title": "What I Want",
+          "source": "https://music.apple.com/us/album/what-i-want-single/1884234709"
+        }
+      ]
+    },
+    {
+      "id": "splayit",
+      "display_name": "Splayit",
+      "aliases": [
+        "에스플릿"
+      ],
+      "type": "乐队",
+      "company_credit": null,
+      "date": "2026-08-13",
+      "date_precision": "day",
+      "verified_work": "막차",
+      "gen_scope": "unverified",
+      "generation": null,
+      "sources": [
+        "https://www.melon.com/artist/detail.htm?artistId=5161788"
+      ],
+      "note": "五人乐队，单列，不自动套用偶像代际。",
+      "profile_key": "splayit",
+      "bk_key": "Splayit",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [
+        "YOONCHAN",
+        "EUNBIN",
+        "KYUNGUK",
+        "Aydn",
+        "EUNCHAN"
+      ],
+      "roster_source": "https://www.melon.com/artist/detail.htm?artistId=5161788",
+      "roster_label": "Melon 艺人资料公开阵容",
+      "verified_works": [
+        {
+          "date": "2026-08-13",
+          "title": "막차",
+          "source": "https://www.melon.com/artist/detail.htm?artistId=5161788"
+        }
+      ]
+    },
+    {
+      "id": "ourbirthday",
+      "display_name": "OURBIRTHDAY",
+      "aliases": [
+        "아워벌스데이"
+      ],
+      "type": "女团",
+      "company_credit": null,
+      "date": "2026-08-19",
+      "date_precision": "day",
+      "verified_work": "SQUEEZY",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://www.melon.com/artist/detail.htm?artistId=5033431"
+      ],
+      "note": "2026-07-22《HUNGRY (Side A)》为预发行，不当作正式出道。",
+      "profile_key": "ourbirthday",
+      "bk_key": "OURBIRTHDAY",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [
+        "국초록",
+        "신혜원",
+        "조혜진",
+        "유",
+        "베이비",
+        "아치라야",
+        "키라라"
+      ],
+      "roster_source": "https://www.melon.com/artist/detail.htm?artistId=5033431",
+      "roster_label": "Melon 艺人资料公开阵容",
+      "verified_works": [
+        {
+          "date": "2026-08-19",
+          "title": "SQUEEZY",
+          "source": "https://www.melon.com/artist/detail.htm?artistId=5033431"
+        }
+      ]
+    },
+    {
+      "id": "winkx",
+      "display_name": "WINKX",
+      "aliases": [
+        "윙스"
+      ],
+      "type": "虚拟男团",
+      "company_credit": null,
+      "date": "2026-11-27",
+      "date_precision": "day",
+      "verified_work": "HALO",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://www.melon.com/artist/detail.htm?artistId=5334892"
+      ],
+      "note": "仅收录公开虚拟舞台身份，不推断背后人员。",
+      "profile_key": "winkx",
+      "bk_key": "WINKX",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [
+        "차지온",
+        "미르",
+        "시후",
+        "레오"
+      ],
+      "roster_source": "https://www.melon.com/artist/detail.htm?artistId=5334892",
+      "roster_label": "Melon 艺人资料公开阵容",
+      "verified_works": [
+        {
+          "date": "2026-11-27",
+          "title": "HALO",
+          "source": "https://www.melon.com/artist/detail.htm?artistId=5334892"
+        }
+      ]
+    },
+    {
+      "id": "we-go-6",
+      "display_name": "WE GO-6",
+      "aliases": [],
+      "type": "虚拟男团",
+      "company_credit": null,
+      "date": "2026-10-26",
+      "date_precision": "day",
+      "verified_work": "Lucky Charm",
+      "gen_scope": "kpop_group",
+      "generation": 5,
+      "sources": [
+        "https://www.melon.com/artist/detail.htm?artistId=5201550",
+        "https://www.melon.com/album/detail.htm?albumId=14571642"
+      ],
+      "note": "《Monster》为序章；仅收录公开虚拟舞台身份，不推断背后人员。",
+      "profile_key": "we-go-6",
+      "bk_key": "WE GO-6",
+      "existing": {
+        "bk": [],
+        "prof": []
+      },
+      "official_roster": [
+        "시우",
+        "우연",
+        "제로",
+        "쿠우타",
+        "태강"
+      ],
+      "roster_source": "https://www.melon.com/artist/detail.htm?artistId=5201550",
+      "roster_label": "Melon 艺人资料公开阵容",
+      "verified_works": [
+        {
+          "date": "2026-10-26",
+          "title": "Lucky Charm",
+          "source": "https://www.melon.com/album/detail.htm?albumId=14571642"
+        }
+      ]
     }
   ],
   "duplicate_profiles": [

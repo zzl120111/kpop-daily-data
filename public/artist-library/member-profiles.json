@@ -1130,6 +1130,409 @@
       "publisher": "Melon",
       "source": "https://www.melon.com/artist/detail.htm?artistId=5333413",
       "aliases": []
+    },
+    {
+      "id": "wayf-boys-ryan",
+      "group_id": "wayf-boys",
+      "group": "WAYF BOYS",
+      "stage": "RYAN",
+      "native": "라이언",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5161911",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "wayf-boys-anderson",
+      "group_id": "wayf-boys",
+      "group": "WAYF BOYS",
+      "stage": "ANDERSON",
+      "native": "앤더슨",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5161911",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "wayf-boys-andrew",
+      "group_id": "wayf-boys",
+      "group": "WAYF BOYS",
+      "stage": "ANDREW",
+      "native": "앤드류",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5161911",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "wayf-boys-samuel",
+      "group_id": "wayf-boys",
+      "group": "WAYF BOYS",
+      "stage": "SAMUEL",
+      "native": "사무엘",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5161911",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "wayf-boys-jun-myeong",
+      "group_id": "wayf-boys",
+      "group": "WAYF BOYS",
+      "stage": "JUN MYEONG",
+      "native": "준명",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5161911",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "s2it-haru",
+      "group_id": "s2it",
+      "group": "S2IT",
+      "stage": "HARU",
+      "native": "하루",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=4832420",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "s2it-yeonsoo",
+      "group_id": "s2it",
+      "group": "S2IT",
+      "stage": "YEONSOO",
+      "native": "연수",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=4832420",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "s2it-sea",
+      "group_id": "s2it",
+      "group": "S2IT",
+      "stage": "SEA",
+      "native": "세아",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=4832420",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "s2it-hyobin",
+      "group_id": "s2it",
+      "group": "S2IT",
+      "stage": "HYOBIN",
+      "native": "효빈",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=4832420",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "s2it-seungbi",
+      "group_id": "s2it",
+      "group": "S2IT",
+      "stage": "SEUNGBI",
+      "native": "승비",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=4832420",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "splayit-yoonchan",
+      "group_id": "splayit",
+      "group": "Splayit",
+      "stage": "YOONCHAN",
+      "native": "윤찬",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5161788",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "splayit-eunbin",
+      "group_id": "splayit",
+      "group": "Splayit",
+      "stage": "EUNBIN",
+      "native": "은빈",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5161788",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "splayit-kyunguk",
+      "group_id": "splayit",
+      "group": "Splayit",
+      "stage": "KYUNGUK",
+      "native": "경욱",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5161788",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "splayit-aydn",
+      "group_id": "splayit",
+      "group": "Splayit",
+      "stage": "Aydn",
+      "native": "에이든",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5161788",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "splayit-eunchan",
+      "group_id": "splayit",
+      "group": "Splayit",
+      "stage": "EUNCHAN",
+      "native": "은찬",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5161788",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "ourbirthday-guk-chorok",
+      "group_id": "ourbirthday",
+      "group": "OURBIRTHDAY",
+      "stage": "국초록",
+      "native": "국초록",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5033431",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "ourbirthday-shin-hyewon",
+      "group_id": "ourbirthday",
+      "group": "OURBIRTHDAY",
+      "stage": "신혜원",
+      "native": "신혜원",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5033431",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "ourbirthday-jo-hyejin",
+      "group_id": "ourbirthday",
+      "group": "OURBIRTHDAY",
+      "stage": "조혜진",
+      "native": "조혜진",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5033431",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "ourbirthday-yu",
+      "group_id": "ourbirthday",
+      "group": "OURBIRTHDAY",
+      "stage": "유",
+      "native": "유",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5033431",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "ourbirthday-baby",
+      "group_id": "ourbirthday",
+      "group": "OURBIRTHDAY",
+      "stage": "베이비",
+      "native": "베이비",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5033431",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "ourbirthday-achiraya",
+      "group_id": "ourbirthday",
+      "group": "OURBIRTHDAY",
+      "stage": "아치라야",
+      "native": "아치라야",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5033431",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "ourbirthday-kirara",
+      "group_id": "ourbirthday",
+      "group": "OURBIRTHDAY",
+      "stage": "키라라",
+      "native": "키라라",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5033431",
+      "aliases": [],
+      "identity_type": "public_stage_identity"
+    },
+    {
+      "id": "winkx-cha-jion",
+      "group_id": "winkx",
+      "group": "WINKX",
+      "stage": "차지온",
+      "native": "차지온",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5334892",
+      "aliases": [],
+      "identity_type": "virtual_stage_identity"
+    },
+    {
+      "id": "winkx-mir",
+      "group_id": "winkx",
+      "group": "WINKX",
+      "stage": "미르",
+      "native": "미르",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5334892",
+      "aliases": [],
+      "identity_type": "virtual_stage_identity"
+    },
+    {
+      "id": "winkx-sihu",
+      "group_id": "winkx",
+      "group": "WINKX",
+      "stage": "시후",
+      "native": "시후",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5334892",
+      "aliases": [],
+      "identity_type": "virtual_stage_identity"
+    },
+    {
+      "id": "winkx-leo",
+      "group_id": "winkx",
+      "group": "WINKX",
+      "stage": "레오",
+      "native": "레오",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5334892",
+      "aliases": [],
+      "identity_type": "virtual_stage_identity"
+    },
+    {
+      "id": "we-go-6-siu",
+      "group_id": "we-go-6",
+      "group": "WE GO-6",
+      "stage": "시우",
+      "native": "시우",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5201550",
+      "aliases": [],
+      "identity_type": "virtual_stage_identity"
+    },
+    {
+      "id": "we-go-6-uyeon",
+      "group_id": "we-go-6",
+      "group": "WE GO-6",
+      "stage": "우연",
+      "native": "우연",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5201550",
+      "aliases": [],
+      "identity_type": "virtual_stage_identity"
+    },
+    {
+      "id": "we-go-6-zero",
+      "group_id": "we-go-6",
+      "group": "WE GO-6",
+      "stage": "제로",
+      "native": "제로",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5201550",
+      "aliases": [],
+      "identity_type": "virtual_stage_identity"
+    },
+    {
+      "id": "we-go-6-kuta",
+      "group_id": "we-go-6",
+      "group": "WE GO-6",
+      "stage": "쿠우타",
+      "native": "쿠우타",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5201550",
+      "aliases": [],
+      "identity_type": "virtual_stage_identity"
+    },
+    {
+      "id": "we-go-6-taegang",
+      "group_id": "we-go-6",
+      "group": "WE GO-6",
+      "stage": "태강",
+      "native": "태강",
+      "birthday": null,
+      "public_skill": null,
+      "publisher": "Melon",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5201550",
+      "aliases": [],
+      "identity_type": "virtual_stage_identity"
     }
   ],
   "groups": {
@@ -2276,6 +2679,130 @@
           "date": "2026-12-18",
           "title": "Snow in Summer",
           "source": "https://music.apple.com/us/album/snow-in-summer-single/6848002950"
+        }
+      ]
+    },
+    "wayf-boys": {
+      "group_id": "wayf-boys",
+      "name": "WAYF BOYS",
+      "aliases": [
+        "웨이프 보이즈"
+      ],
+      "anchor": "artist-wayf-boys",
+      "date": "2026-08-07",
+      "date_precision": "day",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5161911",
+      "publisher": "Melon",
+      "roster_source": "https://www.melon.com/artist/detail.htm?artistId=5161911",
+      "roster_label": "Melon 艺人资料公开阵容",
+      "works": [
+        {
+          "date": "2026-08-07",
+          "title": "WAYF BOYS DO",
+          "source": "https://music.apple.com/us/album/wayf-boys-do-single/6795804703"
+        }
+      ]
+    },
+    "s2it": {
+      "group_id": "s2it",
+      "name": "S2IT",
+      "aliases": [
+        "에스투잇"
+      ],
+      "anchor": "artist-s2it",
+      "date": "2026-03-14",
+      "date_precision": "day",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=4832420",
+      "publisher": "Melon",
+      "roster_source": "https://www.melon.com/artist/detail.htm?artistId=4832420",
+      "roster_label": "Melon 艺人资料公开阵容",
+      "works": [
+        {
+          "date": "2026-03-14",
+          "title": "What I Want",
+          "source": "https://music.apple.com/us/album/what-i-want-single/1884234709"
+        }
+      ]
+    },
+    "splayit": {
+      "group_id": "splayit",
+      "name": "Splayit",
+      "aliases": [
+        "에스플릿"
+      ],
+      "anchor": "artist-splayit",
+      "date": "2026-08-13",
+      "date_precision": "day",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5161788",
+      "publisher": "Melon",
+      "roster_source": "https://www.melon.com/artist/detail.htm?artistId=5161788",
+      "roster_label": "Melon 艺人资料公开阵容",
+      "works": [
+        {
+          "date": "2026-08-13",
+          "title": "막차",
+          "source": "https://www.melon.com/artist/detail.htm?artistId=5161788"
+        }
+      ]
+    },
+    "ourbirthday": {
+      "group_id": "ourbirthday",
+      "name": "OURBIRTHDAY",
+      "aliases": [
+        "아워벌스데이"
+      ],
+      "anchor": "artist-ourbirthday",
+      "date": "2026-08-19",
+      "date_precision": "day",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5033431",
+      "publisher": "Melon",
+      "roster_source": "https://www.melon.com/artist/detail.htm?artistId=5033431",
+      "roster_label": "Melon 艺人资料公开阵容",
+      "works": [
+        {
+          "date": "2026-08-19",
+          "title": "SQUEEZY",
+          "source": "https://www.melon.com/artist/detail.htm?artistId=5033431"
+        }
+      ]
+    },
+    "winkx": {
+      "group_id": "winkx",
+      "name": "WINKX",
+      "aliases": [
+        "윙스"
+      ],
+      "anchor": "artist-winkx",
+      "date": "2026-11-27",
+      "date_precision": "day",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5334892",
+      "publisher": "Melon",
+      "roster_source": "https://www.melon.com/artist/detail.htm?artistId=5334892",
+      "roster_label": "Melon 艺人资料公开阵容",
+      "works": [
+        {
+          "date": "2026-11-27",
+          "title": "HALO",
+          "source": "https://www.melon.com/artist/detail.htm?artistId=5334892"
+        }
+      ]
+    },
+    "we-go-6": {
+      "group_id": "we-go-6",
+      "name": "WE GO-6",
+      "aliases": [],
+      "anchor": "artist-we-go-6",
+      "date": "2026-10-26",
+      "date_precision": "day",
+      "source": "https://www.melon.com/artist/detail.htm?artistId=5201550",
+      "publisher": "Melon",
+      "roster_source": "https://www.melon.com/artist/detail.htm?artistId=5201550",
+      "roster_label": "Melon 艺人资料公开阵容",
+      "works": [
+        {
+          "date": "2026-10-26",
+          "title": "Lucky Charm",
+          "source": "https://www.melon.com/album/detail.htm?albumId=14571642"
         }
       ]
     }
