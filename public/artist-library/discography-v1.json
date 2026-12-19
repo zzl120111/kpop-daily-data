@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 252,
-  "track_count": 650,
+  "release_count": 253,
+  "track_count": 656,
   "records": [
     {
       "artist_id": "youra",
@@ -9218,6 +9218,74 @@
           "number": 10,
           "provider_id": "1052057290",
           "url": "https://music.apple.com/us/song/1052057290"
+        }
+      ]
+    },
+    {
+      "artist_id": "f(x)",
+      "artist_credit": "f(x)",
+      "credit_scope": "lead",
+      "album_title": "Electric Shock - EP",
+      "release_date": "2012-06-10",
+      "release_date_scope": "apple_us_digital_album_date",
+      "provider": "apple_music",
+      "provider_release_id": "854917461",
+      "storefront": "US",
+      "source": "https://music.apple.com/us/album/electric-shock-ep/854917461",
+      "rights_credit": "℗ 2012 SM Entertainment",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://open.spotify.com/album/7LVMjDwcyhVhDTHddKPjIs",
+        "https://music.amazon.com/tracks/B096YJ6V4V"
+      ],
+      "tracks": [
+        {
+          "title": "Electric Shock",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 1,
+          "provider_id": "854917495",
+          "url": "https://music.apple.com/us/song/854917495"
+        },
+        {
+          "title": "Jet",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 2,
+          "provider_id": "854917496",
+          "url": "https://music.apple.com/us/song/854917496"
+        },
+        {
+          "title": "Zig Zag",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 3,
+          "provider_id": "854917497",
+          "url": "https://music.apple.com/us/song/854917497"
+        },
+        {
+          "title": "Beautiful Stranger (feat. f[Amber+Luna+Krystal])",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 4,
+          "provider_id": "854917500",
+          "url": "https://music.apple.com/us/song/854917500"
+        },
+        {
+          "title": "Love Hate",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 5,
+          "provider_id": "854917501",
+          "url": "https://music.apple.com/us/song/854917501"
+        },
+        {
+          "title": "Let's Try",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 6,
+          "provider_id": "854917533",
+          "url": "https://music.apple.com/us/song/854917533"
         }
       ]
     }
