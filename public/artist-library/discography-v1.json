@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 262,
-  "track_count": 728,
+  "release_count": 263,
+  "track_count": 733,
   "records": [
     {
       "artist_id": "youra",
@@ -10029,6 +10029,64 @@
           "credit": "Apink",
           "provider_id": "2506028",
           "url": "https://music.bugs.co.kr/track/2506028"
+        }
+      ]
+    },
+    {
+      "artist_id": "apink",
+      "artist_credit": "Apink",
+      "credit_scope": "lead",
+      "album_title": "Seven springs of Apink",
+      "release_date": "2011-04-19",
+      "release_date_scope": "bugs_kr_album_release_date",
+      "provider": "bugs",
+      "provider_release_id": "278251",
+      "source": "https://music.bugs.co.kr/album/278251",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://apink-japan.com/musics/11965",
+        "https://music.apple.com/us/album/seven-springs-of-apink-ep/1004830623"
+      ],
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Seven springs of Apink",
+          "credit": "Apink",
+          "provider_id": "2309904",
+          "url": "https://music.bugs.co.kr/track/2309904"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "몰라요",
+          "credit": "Apink",
+          "provider_id": "2309905",
+          "url": "https://music.bugs.co.kr/track/2309905"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "It Girl",
+          "credit": "Apink",
+          "provider_id": "2309906",
+          "url": "https://music.bugs.co.kr/track/2309906"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "Wishlist",
+          "credit": "Apink",
+          "provider_id": "2309907",
+          "url": "https://music.bugs.co.kr/track/2309907"
+        },
+        {
+          "number": 5,
+          "disc": 1,
+          "title": "Boo",
+          "credit": "Apink",
+          "provider_id": "2309908",
+          "url": "https://music.bugs.co.kr/track/2309908"
         }
       ]
     }
