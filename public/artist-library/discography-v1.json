@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 257,
-  "track_count": 695,
+  "release_count": 258,
+  "track_count": 702,
   "records": [
     {
       "artist_id": "youra",
@@ -9676,6 +9676,80 @@
           "credit": "Apink (에이핑크)",
           "provider_id": "30005110",
           "url": "https://www.melon.com/song/detail.htm?songId=30005110"
+        }
+      ]
+    },
+    {
+      "artist_id": "apink",
+      "artist_credit": "Apink",
+      "credit_scope": "lead",
+      "album_title": "Pink Blossom",
+      "release_date": "2014-03-31",
+      "release_date_scope": "apple_music_us_digital_album_date",
+      "provider": "apple_music",
+      "provider_release_id": "854849858",
+      "source": "https://music.apple.com/us/album/pink-blossom/854849858",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://apink-japan.com/musics/11969",
+        "https://www.qobuz.com/gb-en/album/pink-blossom-apink/p1zq51tyuk8pa"
+      ],
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Sunday Monday",
+          "credit": "Apink",
+          "provider_id": "854855922",
+          "url": "https://music.apple.com/us/song/854855922"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "Mr. Chu (On Stage)",
+          "credit": "Apink",
+          "provider_id": "854855924",
+          "url": "https://music.apple.com/us/song/854855924"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "Crystal",
+          "credit": "Apink",
+          "provider_id": "854855926",
+          "url": "https://music.apple.com/us/song/854855926"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "Love Story",
+          "credit": "Apink",
+          "provider_id": "854855928",
+          "url": "https://music.apple.com/us/song/854855928"
+        },
+        {
+          "number": 5,
+          "disc": 1,
+          "title": "So Long",
+          "credit": "Apink",
+          "provider_id": "854855930",
+          "url": "https://music.apple.com/us/song/854855930"
+        },
+        {
+          "number": 6,
+          "disc": 1,
+          "title": "Mr. Chu",
+          "credit": "Apink",
+          "provider_id": "854855933",
+          "url": "https://music.apple.com/us/song/854855933"
+        },
+        {
+          "number": 7,
+          "disc": 1,
+          "title": "Mr. Chu (Instrumental)",
+          "credit": "Apink",
+          "provider_id": "854855934",
+          "url": "https://music.apple.com/us/song/854855934"
         }
       ]
     }
