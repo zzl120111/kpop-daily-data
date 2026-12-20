@@ -1,0 +1,92 @@
+{
+  "schema": "kpulse-preflight.v1",
+  "scheduled_sgt": "2026-12-20T23:00:00+08:00",
+  "target_korea_calendar_day": "2026-12-20",
+  "publish_window_sgt": "2026-12-21T00:00:00+08:00",
+  "home_issue_checked": {
+    "kpulse": "2026-12-19",
+    "trackline": "2026-12-19"
+  },
+  "flo": {
+    "closest_observation": "observations/charts/2026-12-20/flo-kr-rolling-2300-kst.json",
+    "source_header": "24 h to 11:00 PM KST, Dec 20 · updated hourly",
+    "exact_midnight_window_verified": false,
+    "official_status": "homepage and browse reachable; only explicit genre charts encountered, not a window-labeled combined chart",
+    "retry": "23:30 SGT and 00:00 SGT; never relabel later window as exact boundary"
+  },
+  "sources": [
+    {
+      "key": "melon",
+      "url": "https://www.melon.com/chart/day/index.htm?classCd=GN0000",
+      "status": "after boundary current page still stamped 2026.12.19; do not backfill 20th"
+    },
+    {
+      "key": "genie",
+      "url": "https://www.genie.co.kr/chart/top200",
+      "status": "after boundary default displays 2026.12.21; verified archive of 20th has 200 ranks",
+      "existing": "observations/charts/2026-12-20/genie-kr-daily-1900-sgt.json"
+    },
+    {
+      "key": "apple",
+      "url": "https://music.apple.com/kr/playlist/top-100-south-korea/pl.d3d10c32fbc540b38e266367dc8cb00c",
+      "status": "public and readable; platform page does not explicitly establish daily settlement date; treat as observation only"
+    },
+    {
+      "key": "spotify",
+      "url": "https://open.spotify.com/playlist/37i9dQZEVXbNxXF4SkHjF",
+      "status": "public playlist reachable; dated settlement not established"
+    },
+    {
+      "key": "bugs",
+      "url": "https://music.bugs.co.kr/chart/track/day/total",
+      "status": "HTTP 503 on daily endpoint at preflight; don't backfill"
+    },
+    {
+      "key": "vibe",
+      "url": "https://vibe.naver.com/chart/total",
+      "status": "site returned reachable shell; no chart period verified"
+    },
+    {
+      "key": "youtube",
+      "url": "https://charts.youtube.com/charts/TopSongs/kr/weekly",
+      "status": "weekly charts accessible; no official same-MV precise midnight cumulative pair verified"
+    },
+    {
+      "key": "circle",
+      "url": "https://circlechart.kr/page_chart/onoff.circle",
+      "status": "404 from this older endpoint; verify canonical Circle show source before release"
+    }
+  ],
+  "calendar_evidence": [
+    {
+      "artist": "LE SSERAFIM",
+      "title": "PUREFLOW 大阪场",
+      "date": "2026-12-20",
+      "time_kst": "16:00",
+      "source": "https://www.le-sserafim.jp/news/0fbf87ba1d6c",
+      "status": "official scheduled, KST and JST same offset; performance not independently confirmed"
+    },
+    {
+      "artist": "DAY6",
+      "title": "The Present 专场",
+      "date": "2026-12-20",
+      "time_kst": "17:00",
+      "source": "https://nol.yanolja.com/ticket/products/26016335",
+      "status": "official ticket schedule"
+    },
+    {
+      "artist": "wave to earth",
+      "title": "首尔专场",
+      "date": "2026-12-20",
+      "source": "https://nol.yanolja.com/ticket/products/26012666",
+      "status": "authorized ticket schedule marks 18–20 Dec"
+    },
+    {
+      "artist": "JUNGWOO",
+      "title": "Ding! : D_ing 专场",
+      "date": "2026-12-20",
+      "source": "https://nol.yanolja.com/ticket/products/26016018",
+      "status": "authorized ticket schedule marks 19–20 Dec"
+    }
+  ]
+}
