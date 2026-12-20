@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 267,
-  "track_count": 742,
+  "release_count": 268,
+  "track_count": 744,
   "records": [
     {
       "artist_id": "youra",
@@ -10247,6 +10247,40 @@
           "provider_id": "1105238612",
           "credit": "Apink",
           "url": "https://music.apple.com/us/song/1105238612"
+        }
+      ]
+    },
+    {
+      "artist_id": "apink",
+      "artist_credit": "Apink",
+      "credit_scope": "lead",
+      "album_title": "Always",
+      "release_date": "2017-04-19",
+      "release_date_scope": "bugs_kr_album_release_date",
+      "provider": "bugs",
+      "provider_release_id": "20093505",
+      "source": "https://music.bugs.co.kr/album/20093505?wl_ref=list_tr_11_mab",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://apink-japan.com/discography/digital",
+        "https://music.apple.com/us/album/always-single/1227994734"
+      ],
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Always",
+          "provider_id": "30628637",
+          "credit": "Apink",
+          "url": "https://music.bugs.co.kr/track/30628637"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "Always (Inst.)",
+          "provider_id": "30628638",
+          "credit": "Apink",
+          "url": "https://music.bugs.co.kr/track/30628638"
         }
       ]
     }
