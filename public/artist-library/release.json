@@ -1,9 +1,9 @@
 {
   "schema": "k-pulse-public-artist-library-release.v1",
-  "version": "7.2.30",
+  "version": "7.2.31",
   "released_on": "2026-12-20",
   "source_version": 7,
-  "data_commit": "e6b2b1d068b126c7832f73478275b847d9d2420f",
+  "data_commit": "3fc238e4ebfac1d628df88630a3ccc5ed1e70364",
   "members": {
     "path": "public/artist-library/member-profiles.json",
     "count": 131,
@@ -16,13 +16,13 @@
   "verified_works": 74,
   "discography": {
     "path": "public/artist-library/discography-v1.json",
-    "releases": 259,
-    "tracks": 708,
+    "releases": 260,
+    "tracks": 714,
     "scope": "verified_release_tracklists_not_artist_catalog_complete",
     "artists_with_provider_catalog_coverage": 9,
     "latest_verified_batch": {
       "releases": [
-        "944845614"
+        "1078504175"
       ],
       "tracklist_entries": 6,
       "full_artist_discography_verified": false

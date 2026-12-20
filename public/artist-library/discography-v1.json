@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 259,
-  "track_count": 708,
+  "release_count": 260,
+  "track_count": 714,
   "records": [
     {
       "artist_id": "youra",
@@ -9815,6 +9815,72 @@
           "credit": "Apink",
           "provider_id": "944845623",
           "url": "https://music.apple.com/us/song/944845623"
+        }
+      ]
+    },
+    {
+      "artist_id": "apink",
+      "artist_credit": "Apink",
+      "credit_scope": "lead",
+      "album_title": "Secret Garden",
+      "release_date": "2013-07-05",
+      "release_date_scope": "apple_music_us_digital_album_date",
+      "provider": "apple_music",
+      "provider_release_id": "1078504175",
+      "source": "https://music.apple.com/us/album/secret-garden-ep/1078504175",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://apink-japan.com/musics/11968",
+        "https://www.melon.com/album/detail.htm?albumId=2191397"
+      ],
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "U You",
+          "credit": "Apink",
+          "provider_id": "1078504361",
+          "url": "https://music.apple.com/us/song/1078504361"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "NoNoNo",
+          "credit": "Apink",
+          "provider_id": "1078504362",
+          "url": "https://music.apple.com/us/song/1078504362"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "Lovely Day",
+          "credit": "Apink",
+          "provider_id": "1078504363",
+          "url": "https://music.apple.com/us/song/1078504363"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "I Need You",
+          "credit": "Apink",
+          "provider_id": "1078504364",
+          "url": "https://music.apple.com/us/song/1078504364"
+        },
+        {
+          "number": 5,
+          "disc": 1,
+          "title": "Secret Garden",
+          "credit": "Apink",
+          "provider_id": "1078504365",
+          "url": "https://music.apple.com/us/song/1078504365"
+        },
+        {
+          "number": 6,
+          "disc": 1,
+          "title": "NoNoNo (Instrumental)",
+          "credit": "Apink",
+          "provider_id": "1078504366",
+          "url": "https://music.apple.com/us/song/1078504366"
         }
       ]
     }
