@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 261,
-  "track_count": 723,
+  "release_count": 262,
+  "track_count": 728,
   "records": [
     {
       "artist_id": "youra",
@@ -9971,6 +9971,64 @@
           "credit": "Apink",
           "provider_id": "2649802",
           "url": "https://music.bugs.co.kr/track/2649802"
+        }
+      ]
+    },
+    {
+      "artist_id": "apink",
+      "artist_credit": "Apink",
+      "credit_scope": "lead",
+      "album_title": "Snow Pink",
+      "release_date": "2011-11-22",
+      "release_date_scope": "bugs_kr_album_release_date",
+      "provider": "bugs",
+      "provider_release_id": "313419",
+      "source": "https://music.bugs.co.kr/album/313419",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://apink-japan.com/musics/11966",
+        "https://music.apple.com/us/album/snow-pink-ep/1004834141"
+      ],
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "He's My Baby",
+          "credit": "Apink",
+          "provider_id": "2506024",
+          "url": "https://music.bugs.co.kr/track/2506024"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "My My",
+          "credit": "Apink",
+          "provider_id": "2506025",
+          "url": "https://music.bugs.co.kr/track/2506025"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "Yeah",
+          "credit": "Apink",
+          "provider_id": "2506026",
+          "url": "https://music.bugs.co.kr/track/2506026"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "꿈결처럼",
+          "credit": "Apink",
+          "provider_id": "2506027",
+          "url": "https://music.bugs.co.kr/track/2506027"
+        },
+        {
+          "number": 5,
+          "disc": 1,
+          "title": "Prince",
+          "credit": "Apink",
+          "provider_id": "2506028",
+          "url": "https://music.bugs.co.kr/track/2506028"
         }
       ]
     }
