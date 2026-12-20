@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 260,
-  "track_count": 714,
+  "release_count": 261,
+  "track_count": 723,
   "records": [
     {
       "artist_id": "youra",
@@ -9881,6 +9881,96 @@
           "credit": "Apink",
           "provider_id": "1078504366",
           "url": "https://music.apple.com/us/song/1078504366"
+        }
+      ]
+    },
+    {
+      "artist_id": "apink",
+      "artist_credit": "Apink",
+      "credit_scope": "lead",
+      "album_title": "UNE ANNEE",
+      "release_date": "2012-05-09",
+      "release_date_scope": "bugs_kr_album_release_date",
+      "provider": "bugs",
+      "provider_release_id": "328921",
+      "source": "https://music.bugs.co.kr/album/328921",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://music.amazon.co.jp/albums/B0745Y26P7",
+        "https://www.youtube.com/watch?v=q-67jToInT0"
+      ],
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "UNE ANNEE",
+          "credit": "Apink",
+          "provider_id": "2649794",
+          "url": "https://music.bugs.co.kr/track/2649794"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "HUSH",
+          "credit": "Apink",
+          "provider_id": "2649795",
+          "url": "https://music.bugs.co.kr/track/2649795"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "고양이",
+          "credit": "Apink",
+          "provider_id": "2649796",
+          "url": "https://music.bugs.co.kr/track/2649796"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "4월 19일",
+          "credit": "Apink",
+          "provider_id": "2649797",
+          "url": "https://music.bugs.co.kr/track/2649797"
+        },
+        {
+          "number": 5,
+          "disc": 1,
+          "title": "BUBIBU",
+          "credit": "Apink",
+          "provider_id": "2649798",
+          "url": "https://music.bugs.co.kr/track/2649798"
+        },
+        {
+          "number": 6,
+          "disc": 1,
+          "title": "STEP",
+          "credit": "Apink",
+          "provider_id": "2649799",
+          "url": "https://music.bugs.co.kr/track/2649799"
+        },
+        {
+          "number": 7,
+          "disc": 1,
+          "title": "BOY",
+          "credit": "Apink",
+          "provider_id": "2649800",
+          "url": "https://music.bugs.co.kr/track/2649800"
+        },
+        {
+          "number": 8,
+          "disc": 1,
+          "title": "I GOT YOU",
+          "credit": "Apink",
+          "provider_id": "2649801",
+          "url": "https://music.bugs.co.kr/track/2649801"
+        },
+        {
+          "number": 9,
+          "disc": 1,
+          "title": "하늘 높이 (feat. Joker)",
+          "credit": "Apink",
+          "provider_id": "2649802",
+          "url": "https://music.bugs.co.kr/track/2649802"
         }
       ]
     }
