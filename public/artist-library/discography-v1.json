@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 266,
-  "track_count": 740,
+  "release_count": 267,
+  "track_count": 742,
   "records": [
     {
       "artist_id": "youra",
@@ -10207,6 +10207,46 @@
           "provider_id": "1075694391",
           "credit": "Apink",
           "url": "https://music.apple.com/us/song/1075694391"
+        }
+      ]
+    },
+    {
+      "artist_id": "apink",
+      "artist_credit": "Apink",
+      "credit_scope": "lead",
+      "album_title": "The Wave - Single",
+      "release_date": "2016-04-19",
+      "release_date_scope": "apple_music_us_album_release_date",
+      "provider": "apple_music",
+      "provider_release_id": "1105238435",
+      "source": "https://music.apple.com/us/album/the-wave-single/1105238435",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://apink-japan.com/discography/page/2",
+        "https://musicbrainz.org/release/f3315e8d-c5aa-4c48-8676-6108b755c106"
+      ],
+      "recording_credit": {
+        "role": "recording_copyright",
+        "name": "Plan A Entertainment",
+        "licensee": "Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/the-wave-single/1105238435"
+      },
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "The Wave",
+          "provider_id": "1105238611",
+          "credit": "Apink",
+          "url": "https://music.apple.com/us/song/1105238611"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "The Wave (Instrumental)",
+          "provider_id": "1105238612",
+          "credit": "Apink",
+          "url": "https://music.apple.com/us/song/1105238612"
         }
       ]
     }
