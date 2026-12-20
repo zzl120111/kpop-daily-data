@@ -1,0 +1,263 @@
+{
+  "schema": "kpulse-chart-observation.v1",
+  "source_url": "https://open.spotify.com/playlist/37i9dQZEVXbNxXF4SkHj9F",
+  "platform": "spotify_kr",
+  "market": "KR",
+  "chart_type": "official_playlist_snapshot",
+  "displayed_date": "2026-12-20",
+  "observed_at_utc": "2026-12-20T17:24:24.509Z",
+  "published_utc_streaming_day_verified": false,
+  "row_count": 50,
+  "rows": [
+    {
+      "rank": 1,
+      "title": "Love Options",
+      "artist": "BESTie"
+    },
+    {
+      "rank": 2,
+      "title": "You're Under Arrest",
+      "artist": "ILLIT"
+    },
+    {
+      "rank": 3,
+      "title": "NEON",
+      "artist": "A2O LITE, A2O"
+    },
+    {
+      "rank": 4,
+      "title": "The Adult I Dreamed Of",
+      "artist": "머무르"
+    },
+    {
+      "rank": 5,
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "artist": "CODE KUNST, Jung Kook"
+    },
+    {
+      "rank": 6,
+      "title": "REDRED",
+      "artist": "CORTIS"
+    },
+    {
+      "rank": 7,
+      "title": "With",
+      "artist": "RESCENE"
+    },
+    {
+      "rank": 8,
+      "title": "Who",
+      "artist": "Jimin"
+    },
+    {
+      "rank": 9,
+      "title": "LOVE ATTACK",
+      "artist": "RESCENE"
+    },
+    {
+      "rank": 10,
+      "title": "If I have you only (My love X Nerd Connection)",
+      "artist": "Nerd Connection"
+    },
+    {
+      "rank": 11,
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey"
+    },
+    {
+      "rank": 12,
+      "title": "KISS N TELL",
+      "artist": "aespa"
+    },
+    {
+      "rank": 13,
+      "title": "Forever Has Always Been",
+      "artist": "Redoor"
+    },
+    {
+      "rank": 14,
+      "title": "Inside Out",
+      "artist": "RESCENE"
+    },
+    {
+      "rank": 15,
+      "title": "It's Me",
+      "artist": "ILLIT"
+    },
+    {
+      "rank": 16,
+      "title": "RUDE!",
+      "artist": "Hearts2Hearts"
+    },
+    {
+      "rank": 17,
+      "title": "When I stop thinking",
+      "artist": "Choi Yu Ree"
+    },
+    {
+      "rank": 18,
+      "title": "BAD",
+      "artist": "ATEEZ"
+    },
+    {
+      "rank": 19,
+      "title": "Heavy Serenade",
+      "artist": "NMIXX"
+    },
+    {
+      "rank": 20,
+      "title": "Snowman",
+      "artist": "Sia"
+    },
+    {
+      "rank": 21,
+      "title": "Looks Can Kill",
+      "artist": "IVE"
+    },
+    {
+      "rank": 22,
+      "title": "Santa Tell Me",
+      "artist": "Ariana Grande"
+    },
+    {
+      "rank": 23,
+      "title": "When it snows(Feat.Heize)",
+      "artist": "LEE MU JIN, Heize"
+    },
+    {
+      "rank": 24,
+      "title": "Ling Ling",
+      "artist": "The Black Skirts"
+    },
+    {
+      "rank": 25,
+      "title": "0+0",
+      "artist": "HANRORO"
+    },
+    {
+      "rank": 26,
+      "title": "I’m gonna TOESA (feat. Kian84)",
+      "artist": "SOYEON, Kian84"
+    },
+    {
+      "rank": 27,
+      "title": "Pretty Girl",
+      "artist": "RESCENE"
+    },
+    {
+      "rank": 28,
+      "title": "Landing in Love",
+      "artist": "HANRORO"
+    },
+    {
+      "rank": 29,
+      "title": "Drowning",
+      "artist": "WOODZ"
+    },
+    {
+      "rank": 30,
+      "title": "LEMONADE",
+      "artist": "aespa"
+    },
+    {
+      "rank": 31,
+      "title": "Seven (feat. Latto) (Explicit Ver.)",
+      "artist": "Jung Kook, Latto"
+    },
+    {
+      "rank": 32,
+      "title": "NO FUCKERY (Feat. YANGHONGWON, ARAHEUN)",
+      "artist": "Sik-K, Lil Moshpit, YANGHONGWON, ARAHEUN"
+    },
+    {
+      "rank": 33,
+      "title": "Last Christmas",
+      "artist": "Wham!"
+    },
+    {
+      "rank": 34,
+      "title": "GiiiRIP",
+      "artist": "BIGBANG"
+    },
+    {
+      "rank": 35,
+      "title": "‎Good Night Good Dream",
+      "artist": "Nerd Connection"
+    },
+    {
+      "rank": 36,
+      "title": "Deja Vu",
+      "artist": "RESCENE"
+    },
+    {
+      "rank": 37,
+      "title": "Let Me Love My Youth",
+      "artist": "HANRORO"
+    },
+    {
+      "rank": 38,
+      "title": "Suddenly",
+      "artist": "I.O.I"
+    },
+    {
+      "rank": 39,
+      "title": "Catch Catch",
+      "artist": "YENA"
+    },
+    {
+      "rank": 40,
+      "title": "The End Of The World - From “Avengers: Doomsday”",
+      "artist": "SIENNA SPIRO"
+    },
+    {
+      "rank": 41,
+      "title": "yours",
+      "artist": "데이먼스 이어 Damons year"
+    },
+    {
+      "rank": 42,
+      "title": "We Are",
+      "artist": "Woo, Loco, GRAY"
+    },
+    {
+      "rank": 43,
+      "title": "How can I love the heartbreak, you're the one I love",
+      "artist": "AKMU"
+    },
+    {
+      "rank": 44,
+      "title": "for lovers who hesitate",
+      "artist": "JANNABI"
+    },
+    {
+      "rank": 45,
+      "title": "404 (New Era)",
+      "artist": "KiiiKiii"
+    },
+    {
+      "rank": 46,
+      "title": "A Letter For You",
+      "artist": "Kim Na Young"
+    },
+    {
+      "rank": 47,
+      "title": "seesaw (Feat. IU)",
+      "artist": "Crush, IU"
+    },
+    {
+      "rank": 48,
+      "title": "Every moment of you",
+      "artist": "Sung Si Kyung"
+    },
+    {
+      "rank": 49,
+      "title": "OK OK OK (Feat. ZICO)",
+      "artist": "Sik-K, Lil Moshpit, ZICO"
+    },
+    {
+      "rank": 50,
+      "title": "Sunflower - Spider-Man: Into the Spider-Verse",
+      "artist": "Post Malone, Swae Lee"
+    }
+  ]
+}
