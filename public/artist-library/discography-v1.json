@@ -8887,7 +8887,13 @@
           "provider_id": "1019999308",
           "url": "https://music.apple.com/us/song/1019999308"
         }
-      ]
+      ],
+      "recording_credit": {
+        "role": "recording_copyright",
+        "name": "A Cube Ent.",
+        "licensee": "Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/1019999290"
+      }
     },
     {
       "artist_id": "f(x)",
@@ -9751,7 +9757,13 @@
           "provider_id": "854855934",
           "url": "https://music.apple.com/us/song/854855934"
         }
-      ]
+      ],
+      "recording_credit": {
+        "role": "recording_copyright",
+        "name": "A Cube Ent.",
+        "licensee": "Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/pink-blossom/854849858"
+      }
     },
     {
       "artist_id": "apink",
@@ -9882,7 +9894,13 @@
           "provider_id": "1078504366",
           "url": "https://music.apple.com/us/song/1078504366"
         }
-      ]
+      ],
+      "recording_credit": {
+        "role": "recording_copyright",
+        "name": "A Cube Ent.",
+        "licensee": "Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/secret-garden-ep/1078504175"
+      }
     },
     {
       "artist_id": "apink",
