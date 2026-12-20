@@ -1,9 +1,9 @@
 {
   "schema": "k-pulse-public-artist-library-release.v1",
-  "version": "7.2.39",
+  "version": "7.2.40",
   "released_on": "2026-12-20",
   "source_version": 7,
-  "data_commit": "70978b2d75572fbee9f051b63d8e3df2bced6571",
+  "data_commit": "90fd791628bb9b7620ae3c320d7ea8eedcce4b7a",
   "members": {
     "path": "public/artist-library/member-profiles.json",
     "count": 131,
@@ -26,6 +26,16 @@
       ],
       "tracklist_entries": 2,
       "full_artist_discography_verified": false
+    },
+    "latest_credit_review": {
+      "provider": "apple_music",
+      "releases": [
+        "1019999290",
+        "854849858",
+        "1078504175"
+      ],
+      "records": 3,
+      "scope": "edition_recording_copyright_and_license_only"
     }
   },
   "membership_history": {
