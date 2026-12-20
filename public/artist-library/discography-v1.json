@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 263,
-  "track_count": 733,
+  "release_count": 264,
+  "track_count": 736,
   "records": [
     {
       "artist_id": "youra",
@@ -10087,6 +10087,47 @@
           "credit": "Apink",
           "provider_id": "2309908",
           "url": "https://music.bugs.co.kr/track/2309908"
+        }
+      ]
+    },
+    {
+      "artist_id": "apink",
+      "artist_credit": "Apink",
+      "credit_scope": "lead",
+      "album_title": "It Girl",
+      "release_date": "2011-06-23",
+      "release_date_scope": "bugs_kr_album_release_date",
+      "provider": "bugs",
+      "provider_release_id": "291011",
+      "source": "https://music.bugs.co.kr/album/291011",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://apink-japan.com/musics/11980"
+      ],
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "It Girl (Remix ver.)",
+          "credit": "Apink",
+          "provider_id": "2374652",
+          "url": "https://music.bugs.co.kr/track/2374652"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "It Girl (Original ver.)",
+          "credit": "Apink",
+          "provider_id": "2374653",
+          "url": "https://music.bugs.co.kr/track/2374653"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "It Girl (Remix ver.) (inst.)",
+          "credit": "Apink",
+          "provider_id": "2374654",
+          "url": "https://music.bugs.co.kr/track/2374654"
         }
       ]
     }
