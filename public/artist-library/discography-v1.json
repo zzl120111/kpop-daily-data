@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 265,
-  "track_count": 739,
+  "release_count": 266,
+  "track_count": 740,
   "records": [
     {
       "artist_id": "youra",
@@ -10175,6 +10175,38 @@
           "provider_id": "1075706388",
           "credit": "Apink",
           "url": "https://music.apple.com/us/song/bubibu-remix-ver-instrumental/1075706388"
+        }
+      ]
+    },
+    {
+      "artist_id": "apink",
+      "artist_credit": "Apink",
+      "credit_scope": "lead",
+      "album_title": "0419 - Single",
+      "release_date": "2012-04-19",
+      "release_date_scope": "apple_music_us_album_release_date",
+      "provider": "apple_music",
+      "provider_release_id": "1075694161",
+      "source": "https://music.apple.com/us/album/0419-single/1075694161",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://apink-japan.com/discography/digital",
+        "https://www.youtube.com/watch?v=Gpsu2M8nAVM"
+      ],
+      "recording_credit": {
+        "role": "recording_copyright",
+        "name": "A Cube Ent.",
+        "licensee": "Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/0419-single/1075694161"
+      },
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "0419",
+          "provider_id": "1075694391",
+          "credit": "Apink",
+          "url": "https://music.apple.com/us/song/1075694391"
         }
       ]
     }
