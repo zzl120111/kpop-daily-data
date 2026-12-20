@@ -1,0 +1,69 @@
+{
+  "schema": "kpulse-preflight-followup.v1",
+  "scheduled_sgt": "2026-12-20T23:30:00+08:00",
+  "report_date_kst": "2026-12-20",
+  "public_live_check": {
+    "K_PULSE": {
+      "issue": "2026-12-19",
+      "original_matrix": true,
+      "original_mv_navigation": true
+    },
+    "Trackline": {
+      "issue": "2026-12-19",
+      "same_site_nav": [
+        "charts",
+        "news",
+        "artists",
+        "calendar",
+        "history"
+      ],
+      "history_body_readable": true,
+      "following_14_days": true
+    }
+  },
+  "flo": {
+    "confirmed_full_calendar_day_window": false,
+    "most_recent_verified_usable_observation": "observations/charts/2026-12-20/flo-kr-rolling-2300-kst.json",
+    "retry_status": "backup web fetch rendered no ranking; bounded direct connection timed out; do not assume no midnight data exists; retain 23:00 KST observation independently"
+  },
+  "verified_news_sources": [
+    {
+      "id": "rescene-woni-channel-break",
+      "artist": "RESCENE",
+      "tag": "活动变动",
+      "report_kst": "2026-12-20T22:11:00+09:00",
+      "source": "https://www.osen.co.kr/article/G1112925651",
+      "publisher": "OSEN",
+      "summary_zh": "WONI 在 20 日发布的视频中说，因为档期紧，个人 YouTube 节目将暂时休更。制作方表示休更是共同决定，不代表她暂停团体活动。"
+    },
+    {
+      "id": "82major-us-tour-wrap",
+      "artist": "82MAJOR",
+      "tag": "演出",
+      "report_kst": "2026-12-20T18:30:55+09:00",
+      "source": "https://sports.donga.com/ent/article/all/20261220/135234066/1",
+      "corroboration": "https://enter.etoday.co.kr/news/view/306960",
+      "publisher": "Sports Donga · BizEnter",
+      "summary_zh": "两家韩媒 20 日报道，82MAJOR 完成约一个月的美国巡演；报道提到纽约、达拉斯等场次售罄，接下来将转向亚洲行程。"
+    },
+    {
+      "id": "rescene-cu-anniversary-collab",
+      "artist": "RESCENE",
+      "tag": "合作",
+      "report_kst": "2026-12-20",
+      "source": "https://www.etnews.com/20261220000027",
+      "publisher": "电子新闻",
+      "summary_zh": "电子新闻报道，韩国便利店 CU 为 RESCENE 出道 1000 天推出合作食品，计划分批发布 14 款；不是当日已经全部发售。"
+    },
+    {
+      "id": "kim-jaejoong-kbs-review",
+      "artist": "KIM JAE JOONG",
+      "tag": "年末舞台",
+      "report_kst": "2026-12-20T10:29:00+09:00",
+      "source": "https://sports.khan.co.kr/article/202612201029003?pt=nv",
+      "publisher": "Sports Kyunghyang",
+      "summary_zh": "韩媒 20 日回顾金在中重返 KBS 年末《歌谣大祝祭》的舞台，称这是他时隔约 20 年回归该活动。这是 20 日报道，不是说演出在 20 日举行。"
+    }
+  ],
+  "write_gate": "Do not modify published home before 00:00 SGT; reuse validated preflight evidence and re-check current window at publication."
+}
