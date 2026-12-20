@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 264,
-  "track_count": 736,
+  "release_count": 265,
+  "track_count": 739,
   "records": [
     {
       "artist_id": "youra",
@@ -10128,6 +10128,53 @@
           "credit": "Apink",
           "provider_id": "2374654",
           "url": "https://music.bugs.co.kr/track/2374654"
+        }
+      ]
+    },
+    {
+      "artist_id": "apink",
+      "artist_credit": "Apink",
+      "credit_scope": "lead",
+      "album_title": "BUBIBU - Single",
+      "release_date": "2012-07-06",
+      "release_date_scope": "apple_music_us_album_release_date",
+      "provider": "apple_music",
+      "provider_release_id": "1075706382",
+      "source": "https://music.apple.com/us/album/bubibu-single/1075706382",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://apink-japan.com/discography/digital"
+      ],
+      "recording_credit": {
+        "role": "recording_copyright",
+        "name": "A Cube Ent.",
+        "licensee": "Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/bubibu-single/1075706382"
+      },
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "BUBIBU (Remix Ver.)",
+          "provider_id": "1075706386",
+          "credit": "Apink",
+          "url": "https://music.apple.com/us/song/bubibu-remix-ver/1075706386"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "BUBIBU",
+          "provider_id": "1075706387",
+          "credit": "Apink",
+          "url": "https://music.apple.com/us/song/bubibu/1075706387"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "BUBIBU (Remix Ver.) [Instrumental]",
+          "provider_id": "1075706388",
+          "credit": "Apink",
+          "url": "https://music.apple.com/us/song/bubibu-remix-ver-instrumental/1075706388"
         }
       ]
     }
