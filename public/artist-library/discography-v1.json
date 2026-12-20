@@ -2,8 +2,8 @@
   "schema": "kpulse-sourced-discography.v1",
   "updated": "2026-12-20",
   "scope": "verified_releases_only_not_full_artist_discographies",
-  "release_count": 258,
-  "track_count": 702,
+  "release_count": 259,
+  "track_count": 708,
   "records": [
     {
       "artist_id": "youra",
@@ -9750,6 +9750,71 @@
           "credit": "Apink",
           "provider_id": "854855934",
           "url": "https://music.apple.com/us/song/854855934"
+        }
+      ]
+    },
+    {
+      "artist_id": "apink",
+      "artist_credit": "Apink",
+      "credit_scope": "lead",
+      "album_title": "Pink LUV",
+      "release_date": "2014-11-24",
+      "release_date_scope": "apple_music_us_digital_album_date",
+      "provider": "apple_music",
+      "provider_release_id": "944845614",
+      "source": "https://music.apple.com/us/album/pink-luv-ep/944845614",
+      "coverage": "verified_full_tracklist_of_this_release",
+      "corroborating_sources": [
+        "https://apink-japan.com/musics/11970"
+      ],
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "Luv",
+          "credit": "Apink",
+          "provider_id": "944845618",
+          "url": "https://music.apple.com/us/song/944845618"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "Wanna Be",
+          "credit": "Apink",
+          "provider_id": "944845619",
+          "url": "https://music.apple.com/us/song/944845619"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "Secret",
+          "credit": "Apink",
+          "provider_id": "944845620",
+          "url": "https://music.apple.com/us/song/944845620"
+        },
+        {
+          "number": 4,
+          "disc": 1,
+          "title": "I'm Not an Angel",
+          "credit": "Apink",
+          "provider_id": "944845621",
+          "url": "https://music.apple.com/us/song/944845621"
+        },
+        {
+          "number": 5,
+          "disc": 1,
+          "title": "Once Upon a Time",
+          "credit": "Apink",
+          "provider_id": "944845622",
+          "url": "https://music.apple.com/us/song/944845622"
+        },
+        {
+          "number": 6,
+          "disc": 1,
+          "title": "Luv (Instrumental)",
+          "credit": "Apink",
+          "provider_id": "944845623",
+          "url": "https://music.apple.com/us/song/944845623"
         }
       ]
     }
