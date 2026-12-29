@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-29T00:02:04.575590+00:00",
+  "updated_at": "2026-12-29T09:43:53.375898+00:00",
   "files": [
     {
       "path": "archive/2026-12-29.jsonl",
@@ -16,7 +16,7 @@
     {
       "path": "2026/12/apple_music_kr.jsonl",
       "platform_id": "apple_music_kr",
-      "records": 2358,
+      "records": 2429,
       "min_date": "2026-12-14",
       "max_date": "2026-12-29",
       "metrics": [
